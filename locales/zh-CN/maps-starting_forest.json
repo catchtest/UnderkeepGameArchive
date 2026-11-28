@@ -334,7 +334,6 @@
   "maps.points.starting_forest.dialogue-97": "「等等……里面有生命。」（队伍有麋鹿、仅可选一次）",
   "maps.points.starting_forest.dialogue-98": "「用蛮力，狠狠踢这堆石头一脚。」（队伍有战士、仅可选一次）",
   "maps.points.starting_forest.dialogue-99": "对话选项（蛇已离开树洞）",
-  "maps.points.starting_forest.e13.detail": "依关卡或剧情进度触发",
   "maps.points.starting_forest.f01.detail": "踩上（22, -54）的感应板，在「商人遇险」选择救他，或用职业专属选项出手。",
   "maps.points.starting_forest.f29.detail": "毒囊（20%）",
   "maps.points.starting_forest.f29.detail.item-links": "[[0,2,\"item_venom_sac\"]]",

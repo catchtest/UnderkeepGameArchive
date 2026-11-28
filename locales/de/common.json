@@ -134,6 +134,8 @@
   "common.overview": "Übersicht",
   "common.party": "Partei",
   "common.party-enters-tile": "Die Gruppe betritt dieses Feld",
+  "common.party-enters-trigger-tile": "Die Gruppe betritt das Feld {tiles}",
+  "common.party-enters-any-trigger-tile": "Die Gruppe betritt eines der Felder {tiles}",
   "common.party-or-mechanism-object": "Parteiorganisation oder mechanisches Objekt",
   "common.passive": "Passiv",
   "common.physical-attack": "Körperliche Attacke",

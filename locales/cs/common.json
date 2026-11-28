@@ -134,6 +134,8 @@
   "common.overview": "Přehled",
   "common.party": "Skupina",
   "common.party-enters-tile": "Družina vstoupí na toto pole",
+  "common.party-enters-trigger-tile": "Družina vstoupí na pole {tiles}",
+  "common.party-enters-any-trigger-tile": "Družina vstoupí na některé z polí {tiles}",
   "common.party-or-mechanism-object": "Objekt skupiny nebo mechanismu",
   "common.passive": "Pasivní",
   "common.physical-attack": "Fyzická úderová úder",

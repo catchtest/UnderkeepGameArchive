@@ -548,14 +548,26 @@ function mountUnderkeepAtlas(signal, loadDetails) {
   }
 
   function pointDetails(point) {
-    if (point.questGuide) return { {{t:common.trigger-condition|key}}: point.detail['{{t:common.trigger-condition|sq}}'] };
+    const triggerField = '{{t:common.trigger-condition|sq}}';
+    if (point.questGuide) return { [triggerField]: point.detail[triggerField] };
     const groundPickup = point.type === 'item' && point.detail['{{t:common.available-items|sq}}'] === point.title;
     const repeatedHint = point.detail['{{t:common.interaction-hint|sq}}'] && point.detail['{{t:common.interaction-hint|sq}}'] === point.detail['{{t:common.post-interaction-hint|sq}}'];
+    const optionsField = '{{t:common.conditional-options|sq}}';
+    const repeatedOptions = point.detail[optionsField] && point.dialogue?.some(([, , choices]) => choices.length);
     const landing = /^(-?\d+),\s*(-?\d+)$/.exec(point.detail['{{t:common.landing|sq}}'] ?? '');
-    if (!groundPickup && !repeatedHint && !landing) return point.detail;
+    if (!groundPickup && !repeatedHint && !repeatedOptions && !landing && !point.triggerTiles) return point.detail;
     const details = groundPickup ? { {{t:common.acquire-method|key}}: '{{t:common.ground-pickup|sq}}', ...point.detail } : { ...point.detail };
+    if (point.triggerTiles) {
+      const [, ...requirements] = details[triggerField].split('\n');
+      const positions = point.triggerTiles.map(underkeepCoordinates).join('{{t:common.punctuation.list-separator|sq}}');
+      const trigger = point.triggerTiles.length === 1
+        ? '{{t:common.party-enters-trigger-tile|sq}}'
+        : '{{t:common.party-enters-any-trigger-tile|sq}}';
+      details[triggerField] = [trigger.replace('{tiles}', positions), ...requirements].join('\n');
+    }
     if (groundPickup) delete details['{{t:common.available-items|sq}}'];
     if (repeatedHint) delete details['{{t:common.post-interaction-hint|sq}}'];
+    if (repeatedOptions) delete details[optionsField];
     if (landing) details['{{t:common.landing|sq}}'] = underkeepCoordinates(landing.slice(1));
     return details;
   }

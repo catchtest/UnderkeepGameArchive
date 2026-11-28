@@ -9,7 +9,7 @@
   "maps.points.swamp_dungeon1.detail-6": "それを渡すグルグラの魚 (ホールディング) グルグラの魚)",
   "maps.points.swamp_dungeon1.detail-6.item-links": "[[5,11,\"item_grgla_fish\"],[22,28,\"item_grgla_fish\"]]",
   "maps.points.swamp_dungeon1.detail-7": "その生き物はプールから立ち上がり、命のない触手を見つめます。",
-  "maps.points.swamp_dungeon1.detail-8": "(-10, -2) トリガー条件で、特定の敵を倒さなければなりません。",
+  "maps.points.swamp_dungeon1.detail-8": "戦闘の第1段階で触手を6本すべて倒す。",
   "maps.points.swamp_dungeon1.detail-9": "「グルグラの魚」と「グルグラの魚」を付ける。\n投げるグルグラの魚..(待ってください)グルグラの魚\nピースを投げる虚無の欠片.(それを保持します) 虚無の欠片)\nボトルを投げる毒ポーション.(それを保持します)毒ポーション)\nボトルを投げる回復ポーション.(それを保持します) 回復ポーション)\n投げる正体不明のチンキ..(待ってください)正体不明のチンキ\n投げる赤いキノコ.(それを持ってください。)赤いキノコ\nびんを投げる鉄肌のポーション.(それを持ってください)鉄肌のポーション\n投げるダンジョントースト..(それを持ってください。)ダンジョントースト",
   "maps.points.swamp_dungeon1.detail-9.item-links": "[[1,7,\"item_grgla_fish\"],[10,16,\"item_grgla_fish\"],[26,32,\"item_grgla_fish\"],[43,49,\"item_grgla_fish\"],[57,62,\"item_voidshard\"],[74,79,\"item_voidshard\"],[88,94,\"item_potion_poison\"],[105,111,\"item_potion_poison\"],[120,127,\"item_heal_potion\"],[139,146,\"item_heal_potion\"],[151,159,\"item_torren_tincture\"],[170,178,\"item_torren_tincture\"],[182,187,\"item_mushroom_red\"],[201,206,\"item_mushroom_red\"],[213,221,\"item_armor_potion\"],[234,242,\"item_armor_potion\"],[246,255,\"item_food_toast\"],[270,279,\"item_food_toast\"]]",
   "maps.points.swamp_dungeon1.detail.item-links": "[[0,5,\"item_drakkan_potion_unstun\"],[7,14,\"item_mana_potion\"],[16,21,\"item_resist_potion\"]]",

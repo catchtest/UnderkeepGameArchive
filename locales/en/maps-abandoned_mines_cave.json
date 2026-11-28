@@ -5,7 +5,7 @@
   "maps.points.abandoned_mines_cave.detail-3": "Your foot catches a thin wire stretched across the tunnel.",
   "maps.points.abandoned_mines_cave.detail-5": "There are no thieves in the team\nParty member required: Thief",
   "maps.points.abandoned_mines_cave.detail-6": "A sharp snap cuts through the tunnel as the tripwire stretched across the tunnel triggers.",
-  "maps.points.abandoned_mines_cave.detail-7": "At (13, -35) Enemies have stepped on it",
+  "maps.points.abandoned_mines_cave.detail-7": "An enemy steps onto the pressure plate at (13, -35).",
   "maps.points.abandoned_mines_cave.detail-8": "Deep in the cavern, you discover a small pool filled with an unnatural blue liquid. Its perfectly still surface reflects no light.",
   "maps.points.abandoned_mines_cave.detail-9": "Interaction with the cave pool (19, -28)",
   "maps.points.abandoned_mines_cave.dialogue": "Event opening (There are no thieves in the team)",

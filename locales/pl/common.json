@@ -134,6 +134,8 @@
   "common.overview": "Przegląd",
   "common.party": "Grupa",
   "common.party-enters-tile": "Drużyna wchodzi na to pole",
+  "common.party-enters-trigger-tile": "Drużyna wchodzi na pole {tiles}",
+  "common.party-enters-any-trigger-tile": "Drużyna wchodzi na jedno z pól: {tiles}",
   "common.party-or-mechanism-object": "Przedmiot typu grupa lub mechanizm",
   "common.passive": "Umiejętność pasywna",
   "common.physical-attack": "Atak fizyczny",

@@ -5,7 +5,7 @@
   "maps.points.abandoned_mines_cave.detail-3": "你的腳勾到一條橫在坑道裡的細線。",
   "maps.points.abandoned_mines_cave.detail-5": "隊伍沒有盜賊\n隊伍有盜賊",
   "maps.points.abandoned_mines_cave.detail-6": "橫在坑道裡的絆線被觸發，一聲清脆的響聲劃破坑道。",
-  "maps.points.abandoned_mines_cave.detail-7": "在（13, -35）敵人踩踏",
+  "maps.points.abandoned_mines_cave.detail-7": "敵人踩上 (13, -35) 的感應板。",
   "maps.points.abandoned_mines_cave.detail-8": "在洞穴深處，你們發現了一個小水池，裡面裝滿了不自然的藍色液體。水面完全靜止，沒有反射任何光線。",
   "maps.points.abandoned_mines_cave.detail-9": "與洞窟水潭互動（19, -28）",
   "maps.points.abandoned_mines_cave.dialogue": "事件開場（隊伍沒有盜賊）",

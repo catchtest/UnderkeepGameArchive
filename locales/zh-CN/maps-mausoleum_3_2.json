@@ -60,7 +60,6 @@
   "maps.points.mausoleum_3_2.l13.detail": "100% · 第五回声卷轴\n40% · 灰烬\n30% · 金币 ×1–3\n20% · 断裂的骨头\n10% · 骨头",
   "maps.points.mausoleum_3_2.l13.detail.item-links": "[[7,13,\"item_scroll_riddle_hint2\"],[20,22,\"item_generic_ash\"],[29,31,\"item_coins\"],[43,48,\"item_bones01\"],[55,57,\"item_bones03\"]]",
   "maps.points.mausoleum_3_2.n01.detail": "这个布局也许值得标在地图上。",
-  "maps.points.mausoleum_3_2.n01.detail-2": "由格位内容下方的相关来源启用。",
   "maps.points.mausoleum_3_2.title": "源头事件结局",
   "maps.points.mausoleum_3_2.title-2": "源头战后",
   "maps.points.mausoleum_3_2.title-3": "伊克萨里昂离队",

@@ -8,7 +8,7 @@
   "maps.points.underkeep_surroundings.detail-11": "Controls “Mechanism” (28, -19)",
   "maps.points.underkeep_surroundings.detail-12": "White feathers When you touch the tomb, the wind stops. A gentle light turns it into a kind Sad feather.",
   "maps.points.underkeep_surroundings.detail-12.item-links": "[[0,14,\"item_generic_white_feather\"],[92,104,\"item_feather_of_mercy\"]]",
-  "maps.points.underkeep_surroundings.detail-13": "At (31, -31) Trigger, place the required items in the designated positions",
+  "maps.points.underkeep_surroundings.detail-13": "Place a white feather on the grave at (29, -31).",
   "maps.points.underkeep_surroundings.detail-14": "Receive Feather of Mercy",
   "maps.points.underkeep_surroundings.detail-14.item-links": "[[8,24,\"item_feather_of_mercy\"]]",
   "maps.points.underkeep_surroundings.detail-15": "The path ends at a wall of rough palisades surrounding an Orc camp. Firelight flickers between the sharpened logs.",

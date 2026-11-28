@@ -334,7 +334,6 @@
   "maps.points.starting_forest.dialogue-97": "\"Espera... hay vida dentro.\" (Miembro del partido requerido: Elk, Disponible una vez)",
   "maps.points.starting_forest.dialogue-98": "\"Usa la fuerza bruta y dale una buena patada al montón de rocas..\" (Requiere un guerrero, Disponible una vez)",
   "maps.points.starting_forest.dialogue-99": "Opciones de diálogo (Serpiente ha dejado la cueva)",
-  "maps.points.starting_forest.e13.detail": "Activado por nivel o progresión de la historia",
   "maps.points.starting_forest.f01.detail": "Presione el sensor en (22, -54), elija salvarlo en \"Merchant in Trouble\", o venderlo utilizando opciones específicas de la profesión.",
   "maps.points.starting_forest.f29.detail": "Saco de veneno (20%)",
   "maps.points.starting_forest.f29.detail.item-links": "[[0,14,\"item_venom_sac\"]]",

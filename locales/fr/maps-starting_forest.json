@@ -334,7 +334,6 @@
   "maps.points.starting_forest.dialogue-97": "\"Attendez... il y a de la vie là-dedans.\" (Membre de la partie requis : Sylvain, Seulement une fois possible)",
   "maps.points.starting_forest.dialogue-98": "Utiliser la force brute et donner un vrai coup de pied au tas de roches. (Exige un guerrier, Seulement une fois possible)",
   "maps.points.starting_forest.dialogue-99": "Options de dialogue (le serpent est parti du tunnel)",
-  "maps.points.starting_forest.e13.detail": "Activation en fonction du niveau ou du déroulement de l'histoire",
   "maps.points.starting_forest.f01.detail": "Se placer sur la panneau de détection situé à (22, -54). Dans la situation de “Marchand en détresse”, choisissez de le sauver, ou vendez-le avec les options spécifiques à votre profession.",
   "maps.points.starting_forest.f29.detail": "Sac de venin (20%)",
   "maps.points.starting_forest.f29.detail.item-links": "[[0,12,\"item_venom_sac\"]]",

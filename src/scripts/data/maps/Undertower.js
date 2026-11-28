@@ -10,7 +10,7 @@ registerUnderkeepMap({
 {"id":158,"key":"encounter_wizard_first_contact","xy":[14,-18],"code":"E01","detail":{"{{t:common.trigger-condition}}":"{{t:maps.points.undertower.e01.detail}}"},"detailOrder":["{{t:common.related-quest}}","{{t:common.event-content}}","{{t:common.trigger-condition}}","{{t:common.conditional-options}}"],"sources":[[159,["toggle"]]],"displayXY":[14,-19]},
 {"id":157,"key":"encounter_torren_killed_regular","xy":[-2,-15],"code":"E02","sources":[[156,["trigger"]]],"displayXY":[-1,-11]},
 {"id":160,"key":"encounter_torren_pushed_portal","xy":[1,-15],"code":"E03","targets":[[156,["disable"]],[168,[]]],"sources":[[163,["toggle"]]],"displayXY":[-1,-12]},
-{"id":25,"key":"encounter_toren_malik_final","xy":[-2,0],"code":"E04","targets":[[23,["enable","disable"]],[156,["enable"]],[45,["enable"]],[72,["enable"]],[30,["enable"]],[71,["enable"]],[55,["enable"]],[58,["enable"]],[59,["enable"]],[54,["enable"]],[153,["enable"]],[154,["enable"]],[155,["enable"]],[67,[]]],"sources":[[138,["toggle"]]]},
+{"id":25,"key":"encounter_toren_malik_final","xy":[-2,0],"code":"E04","triggerTiles":[[-2,2]],"targets":[[23,["enable","disable"]],[156,["enable"]],[45,["enable"]],[72,["enable"]],[30,["enable"]],[71,["enable"]],[55,["enable"]],[58,["enable"]],[59,["enable"]],[54,["enable"]],[153,["enable"]],[154,["enable"]],[155,["enable"]],[67,[]]],"sources":[[138,["toggle"]]]},
 {"id":156,"key":"torren_npc_unfriendly","xy":[-1,-11],"code":"B01","targets":[[157,["trigger"]]],"sources":[[25,["enable"]],[160,["disable"]]]},
 {"id":147,"key":"blocker","xy":[-1,-12],"code":"M01"},
 {"id":146,"key":"tower_surroundings_gate_door","xy":[-1,2],"code":"M02","rotation":0,"nativeRotation":0},

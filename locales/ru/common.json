@@ -134,6 +134,8 @@
   "common.overview": "Обзор",
   "common.party": "Группа",
   "common.party-enters-tile": "Отряд входит в эту клетку",
+  "common.party-enters-trigger-tile": "Отряд входит в клетку {tiles}",
+  "common.party-enters-any-trigger-tile": "Отряд входит в одну из клеток: {tiles}",
   "common.party-or-mechanism-object": "Объект группы или механизма",
   "common.passive": "Пассивное",
   "common.physical-attack": "Физическое нападение",

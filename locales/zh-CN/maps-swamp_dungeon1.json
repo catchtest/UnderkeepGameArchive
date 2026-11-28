@@ -9,7 +9,7 @@
   "maps.points.swamp_dungeon1.detail-6": "把格尔格拉的鱼扔给它。（持有 格尔格拉的鱼）",
   "maps.points.swamp_dungeon1.detail-6.item-links": "[[1,7,\"item_grgla_fish\"],[15,21,\"item_grgla_fish\"]]",
   "maps.points.swamp_dungeon1.detail-7": "那生物从池中升起，盯着无生气的触须。",
-  "maps.points.swamp_dungeon1.detail-8": "在（-10, -2）触发，需击败指定敌人",
+  "maps.points.swamp_dungeon1.detail-8": "击败战斗第一阶段的六条触手。",
   "maps.points.swamp_dungeon1.detail-9": "给它格尔格拉的鱼。（持有 格尔格拉的鱼）\n扔格尔格拉的鱼。（持有 格尔格拉的鱼）\n扔一块虚空碎片。（持有 虚空碎片）\n扔一瓶毒药水。（持有 毒药水）\n扔一瓶治疗药水。（持有 治疗药水）\n扔不明酊剂。（持有 不明酊剂）\n扔一朵红蘑菇。（持有 红蘑菇）\n扔一瓶铁皮药水。（持有 铁皮药水）\n扔一份吐司。（持有 地牢吐司）",
   "maps.points.swamp_dungeon1.detail-9.item-links": "[[2,8,\"item_grgla_fish\"],[13,19,\"item_grgla_fish\"],[22,28,\"item_grgla_fish\"],[33,39,\"item_grgla_fish\"],[44,48,\"item_voidshard\"],[53,57,\"item_voidshard\"],[62,65,\"item_potion_poison\"],[70,73,\"item_potion_poison\"],[78,82,\"item_heal_potion\"],[87,91,\"item_heal_potion\"],[94,98,\"item_torren_tincture\"],[103,107,\"item_torren_tincture\"],[112,115,\"item_mushroom_red\"],[120,123,\"item_mushroom_red\"],[128,132,\"item_armor_potion\"],[137,141,\"item_armor_potion\"],[144,148,\"item_food_toast\"],[153,157,\"item_food_toast\"]]",
   "maps.points.swamp_dungeon1.detail.item-links": "[[0,4,\"item_drakkan_potion_unstun\"],[5,9,\"item_mana_potion\"],[10,14,\"item_resist_potion\"]]",

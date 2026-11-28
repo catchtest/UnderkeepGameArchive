@@ -10,10 +10,10 @@ registerUnderkeepMap({
 {"id":211,"key":"wall_sign","xy":[-3,-9],"detail":{"{{t:common.displayed-text}}":"{{t:maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_02}}"}},
 {"id":212,"key":"red_mausoleum_stairs_up","xy":[-9,-4],"code":"A01","title":"{{t:maps.points.mausoleum_3.a01.title}}","detail":{"{{t:common.landing}}":"12, -4","{{t:common.entrance-direction}}":"{{t:common.east}}"},"destination":{"map":"Mausoleum_2","xy":[12,-4],"id":304,"name":"{{t:maps.names.mausoleum_2}}"},"rotation":90,"nativeRotation":90},
 {"id":258,"key":"red_mausoleum_stairs_up","xy":[-3,0],"code":"A02","title":"{{t:maps.points.mausoleum_2.a02.title}}","detail":{"{{t:common.landing}}":"15, 1","{{t:common.entrance-direction}}":"{{t:common.east}}"},"destination":{"map":"Mausoleum","xy":[15,1],"id":513,"name":"{{t:maps.names.mausoleum}}"},"rotation":90,"nativeRotation":90},
-{"id":179,"key":"encounter_enter_last_mausoleum","xy":[-8,-3],"code":"E01","sources":[[180,["toggle"]]],"displayXY":[-8,-4]},
+{"id":179,"key":"encounter_enter_last_mausoleum","xy":[-8,-3],"code":"E01","triggerTiles":[[-8,-4]],"sources":[[180,["toggle"]]],"displayXY":[-8,-4]},
 {"id":178,"key":"encounter_source_after_fight","xy":[7,0],"code":"E02","targets":[[177,["disable"]],[160,[]],[161,[]],[159,[]],[163,["enable","open"]],[257,["open"]]],"sources":[[177,["trigger"]]],"displayXY":[5,0]},
-{"id":353,"key":"encounter_ixarion_leaves_final","xy":[-2,1],"code":"E03","sources":[[352,["toggle","trigger"]]],"displayXY":[-1,0]},
-{"id":171,"key":"encounter_source_ending","xy":[0,2],"code":"E04","targets":[[160,["enable","enrage"]],[159,["enable","enrage"]],[161,["enable","enrage"]],[172,["teleport_party_to"]],[163,["close","disable"]]],"sources":[[170,["toggle"]]],"displayXY":[1,0]},
+{"id":353,"key":"encounter_ixarion_leaves_final","xy":[-2,1],"code":"E03","triggerTiles":[[-1,0]],"sources":[[352,["toggle","trigger"]]],"displayXY":[-1,0]},
+{"id":171,"key":"encounter_source_ending","xy":[0,2],"code":"E04","triggerTiles":[[1,0]],"targets":[[160,["enable","enrage"]],[159,["enable","enrage"]],[161,["enable","enrage"]],[172,["teleport_party_to"]],[163,["close","disable"]]],"sources":[[170,["toggle"]]],"displayXY":[1,0]},
 {"id":217,"key":"mausoleum_red_secret_wall","xy":[7,-9],"code":"S01","sources":[[260,["open"]]]},
 {"id":218,"key":"mausoleum_red_secret_wall","xy":[8,-9],"code":"S02","sources":[[260,["open"]]]},
 {"id":259,"key":"trigger_play_sound_secret","xy":[8,-9],"code":"S03"},
@@ -74,7 +74,7 @@ registerUnderkeepMap({
 {"id":352,"key":"invisible_pressure_plate","xy":[-1,0],"code":"X04","detail":{"{{t:common.trigger-target}}":"{{t:common.party}}"},"targets":[[353,["toggle","trigger"]]]},
 {"id":170,"key":"invisible_pressure_plate","xy":[1,0],"code":"X05","detail":{"{{t:common.trigger-target}}":"{{t:common.party-or-mechanism-object}}"},"targets":[[171,["toggle"]]]},
 {"id":172,"key":"scriptor","xy":[1,0],"code":"X06","title":"{{t:common.trigger-point}}","sources":[[171,["teleport_party_to"]]]},
-{"id":364,"key":"tutorial_hint","xy":[-1,-11],"code":"N01","detail":{"{{t:common.displayed-text}}":"{{t:maps.points.mausoleum_3_2.n01.detail}}","{{t:common.trigger-condition}}":"{{t:maps.points.mausoleum_3_2.n01.detail-2}}"},"detailOrder":["{{t:common.displayed-text}}","{{t:common.trigger-count}}","{{t:common.trigger-condition}}"],"sources":[[365,["toggle","disable"]]]},
+{"id":364,"key":"tutorial_hint","xy":[-1,-11],"code":"N01","detail":{"{{t:common.displayed-text}}":"{{t:maps.points.mausoleum_3_2.n01.detail}}","{{t:common.trigger-condition}}":"{{t:common.party-enters-tile}}"},"detailOrder":["{{t:common.displayed-text}}","{{t:common.trigger-count}}","{{t:common.trigger-condition}}"],"sources":[[365,["toggle","disable"]]]},
 {"id":413,"key":"mausoleum_alcove","xy":[5,-2],"code":"L16","detail":{"{{t:common.loot}}":"{{t:guide.item_respec_potion}}"},"nativeRotation":270,"itemLinks":{"{{t:common.loot}}":[[0,{{t:guide.item_respec_potion|length}},"item_respec_potion"]]}}
 ],
 "objects": {

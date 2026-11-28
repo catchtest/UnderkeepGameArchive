@@ -334,7 +334,6 @@
   "maps.points.starting_forest.dialogue-97": "\"Погоди... там внутри что-то живое.\" (Требуется член партии: Элк, Применяется только один раз)",
   "maps.points.starting_forest.dialogue-98": "\"А ну-ка, силой! Врежь этой куче камней как следует.\" (Требуется воин, Применяется только один раз)",
   "maps.points.starting_forest.dialogue-99": "Диалог (Змея покинула пещеру)",
-  "maps.points.starting_forest.e13.detail": "Возбужденные по уровню или прогрессии сюжетной линии",
   "maps.points.starting_forest.f01.detail": "Нажмите датчик на (22, -54), выберите, чтобы сохранить его в \"Торговец в беде\", или продать его с использованием специальных вариантов.",
   "maps.points.starting_forest.f29.detail": "Ядовитая железа (20%)",
   "maps.points.starting_forest.f29.detail.item-links": "[[0,15,\"item_venom_sac\"]]",

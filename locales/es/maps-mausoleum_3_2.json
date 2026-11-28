@@ -60,7 +60,6 @@
   "maps.points.mausoleum_3_2.l13.detail": "100% · Pergamino del quinto eco\n40% · Ceniza\n30% · Monedas de oro ×1–3\n20% · Hueso roto\n10% · Hueso",
   "maps.points.mausoleum_3_2.l13.detail.item-links": "[[7,31,\"item_scroll_riddle_hint2\"],[38,44,\"item_generic_ash\"],[51,65,\"item_coins\"],[77,87,\"item_bones01\"],[94,99,\"item_bones03\"]]",
   "maps.points.mausoleum_3_2.n01.detail": "Esta disposición podría ser conveniente marcarla en el mapa.",
-  "maps.points.mausoleum_3_2.n01.detail-2": "Activado por la fuente pertinente por debajo del contenido de la red.",
   "maps.points.mausoleum_3_2.title": "El final del \"evento fuente\"",
   "maps.points.mausoleum_3_2.title-2": "Después de la guerra, en la fuente",
   "maps.points.mausoleum_3_2.title-3": "Ikasarion deja el equipo",

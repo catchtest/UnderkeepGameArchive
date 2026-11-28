@@ -8,7 +8,7 @@
   "maps.points.underkeep_surroundings.detail-11": "(28, -19) の「仕掛け」を操作する",
   "maps.points.underkeep_surroundings.detail-12": "白い羽根 墓に触ると風が止まります。優しい光がそれを種類に変える慈悲の羽根",
   "maps.points.underkeep_surroundings.detail-12.item-links": "[[0,4,\"item_generic_white_feather\"],[32,37,\"item_feather_of_mercy\"]]",
-  "maps.points.underkeep_surroundings.detail-13": "(31, -31) トリガーで、必要なアイテムを指定された位置に配置します。",
+  "maps.points.underkeep_surroundings.detail-13": "(29, -31) の墓に白い羽根を置く。",
   "maps.points.underkeep_surroundings.detail-14": "慈悲の羽根 を受け取ります。",
   "maps.points.underkeep_surroundings.detail-14.item-links": "[[0,5,\"item_feather_of_mercy\"]]",
   "maps.points.underkeep_surroundings.detail-15": "小道の先は、オークの野営地を囲む粗末な木の柵で行き止まりになっている。尖らせた丸太の隙間で火明かりが揺れている。",

@@ -134,6 +134,8 @@
   "common.overview": "总览",
   "common.party": "队伍",
   "common.party-enters-tile": "队伍进入此格",
+  "common.party-enters-trigger-tile": "队伍进入 {tiles} 格",
+  "common.party-enters-any-trigger-tile": "队伍进入以下任一格：{tiles}",
   "common.party-or-mechanism-object": "队伍、可触发机关的物件",
   "common.passive": "被动",
   "common.physical-attack": "物理攻击",

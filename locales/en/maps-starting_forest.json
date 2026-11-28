@@ -334,7 +334,6 @@
   "maps.points.starting_forest.dialogue-97": "\"Wait... there's life inside.\" (Party member required: Elk, Available once)",
   "maps.points.starting_forest.dialogue-98": "\"Use brute force and give the rock pile a proper kick.\" (Requires a Warrior, Available once)",
   "maps.points.starting_forest.dialogue-99": "Dialogue options (Snake has left the cave)",
-  "maps.points.starting_forest.e13.detail": "Triggered by level or storyline progression",
   "maps.points.starting_forest.f01.detail": "Press the sensor at (22, -54), choose to save him in \"Merchant in Trouble\", or sell him using profession-specific options.",
   "maps.points.starting_forest.f29.detail": "Venom Sac (20%)",
   "maps.points.starting_forest.f29.detail.item-links": "[[0,9,\"item_venom_sac\"]]",
