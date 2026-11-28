@@ -171,7 +171,7 @@
 .dialog-body .enemy-detail dd { color: var(--name); margin: 0; font-weight: 600; }
 .dialog-body .enemy-detail dd.stat-positive { color: #a2c0a5; }
 .dialog-body .enemy-detail dd.stat-negative { color: #d3a7a1; }
-.dialog-body .enemy-detail summary { color: var(--source-accent); font-weight: 600; cursor: pointer; }
+.dialog-body .enemy-detail [data-method] > h4 { color: var(--source-accent); margin: 11px 0 0; font-weight: 600; }
 .dialog-body .enemy-detail .locations { display: flex; flex-wrap: wrap; gap: 7px; margin: 8px 0; }
 .dialog-body .enemy-detail .links { display: flex; flex-wrap: wrap; gap: 5px 15px; margin: 0; }
 .dialog-body .enemy-detail :is(.locations, .links) :is(a, button) {
