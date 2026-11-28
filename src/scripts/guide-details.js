@@ -179,14 +179,14 @@ const guideDetails = (() => {
     return '#' + group + (entry ? '/' + entry.id : '');
   }
 
-  function placeLabel(mid, id) {
+  function placeLabel(mid, id, omitTitle) {
     const [name] = underkeepMapNames[mid];
     if (Array.isArray(id)) return [name, underkeepCoordinates(id)];
     const [title, xy] = guide.mapPoints[mid][id];
-    return [name + ' · ' + title, underkeepCoordinates(xy)];
+    return [title === omitTitle ? name : name + ' · ' + title, underkeepCoordinates(xy)];
   }
 
-  function sources(parent, r, title, sourceRoute, { guideUrl = '', mapHref, detailButton, acquisition = false, staticGroups = false } = {}) {
+  function sources(parent, r, title, sourceRoute, { guideUrl = '', mapHref, detailButton, acquisition = false, staticGroups = false, omitLocationTitle } = {}) {
     const locationHref = mapHref || ((mid, id) => '?view=map&guide=' + encodeURIComponent(sourceRoute.slice(1)) + '#' + mid + '@' + id);
     const article = acquisition ? node('details', undefined, 'acquisition') : parent;
     if (acquisition) parent.append(article);
@@ -220,12 +220,13 @@ const guideDetails = (() => {
       }
       const locations = node('div', undefined, 'locations');
       for (const [mid, id] of entries) {
-        const [name] = placeLabel(mid, id);
+        const [name, coordinates] = placeLabel(mid, id, omitLocationTitle);
         const link = node('a', name);
         link.href = locationHref(mid, id);
+        if (omitLocationTitle) link.title = coordinates;
         locations.append(link);
       }
-      if (how === title) article.append(locations);
+      if (how === title || how === '{{t:common.enemy-location|sq}}') article.append(locations);
       else appendMethod(how, locations, entries.length);
     }
     if (r.enemyDrops?.length) {
@@ -546,7 +547,11 @@ const guideDetails = (() => {
       sheet.append(node('h3', '{{t:guide.ui.enemy-sheet-3|sq}}'), traits);
     }
     sheet.append(enemyAttacks(r.attacks));
-    if (r.sources.length || !r.spawnCondition) sources(sheet, r, '{{t:guide.ui.enemy-sheet-4|sq}}', detailRoute, options);
+    if (r.sources.length || !r.spawnCondition) {
+      sources(sheet, r, '{{t:guide.ui.enemy-sheet-4|sq}}', detailRoute, {
+        ...options, staticGroups: true, omitLocationTitle: r.name
+      });
+    }
     if (r.lootIds.length) entryLinks(sheet, '{{t:guide.ui.enemy-sheet-5|sq}}', 'items', r.lootIds.map(id => itemsById.get(id)), { ...options, showIcons: true });
     return sheet;
   }

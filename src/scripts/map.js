@@ -555,9 +555,12 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     const optionsField = '{{t:common.conditional-options|sq}}';
     const repeatedOptions = point.detail[optionsField] && point.dialogue?.some(([, , choices]) => choices.length);
     const landing = /^(-?\d+),\s*(-?\d+)$/.exec(point.detail['{{t:common.landing|sq}}'] ?? '');
-    if (!groundPickup && !repeatedHint && !repeatedOptions && !landing && !point.triggerTiles) return point.detail;
+    const [triggerTile] = point.triggerTiles ?? [];
+    const [x, y] = plot(point);
+    const showTriggerCoordinates = triggerTile && (point.triggerTiles.length > 1 || triggerTile[0] !== x || triggerTile[1] !== y);
+    if (!groundPickup && !repeatedHint && !repeatedOptions && !landing && !showTriggerCoordinates) return point.detail;
     const details = groundPickup ? { {{t:common.acquire-method|key}}: '{{t:common.ground-pickup|sq}}', ...point.detail } : { ...point.detail };
-    if (point.triggerTiles) {
+    if (showTriggerCoordinates) {
       const [, ...requirements] = details[triggerField].split('\n');
       const positions = point.triggerTiles.map(underkeepCoordinates).join('{{t:common.punctuation.list-separator|sq}}');
       const trigger = point.triggerTiles.length === 1
