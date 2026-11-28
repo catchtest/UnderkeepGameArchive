@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "栅门",
   "maps.objects.encounter_wizard_first_contact": "法师初次现身",
   "maps.objects.encounter_wizard_first_contact.detail": "石室巨大。墙上覆满古老符文。",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "扔出格尔格拉的鱼。（持有 格尔格拉的鱼）\n扔出托伦的药水。（持有 不明酊剂）\n询问守护者。\n问是谁在幕后。\n问必须做什么。\n拒绝参与。",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[2,8,\"item_grgla_fish\"],[13,19,\"item_grgla_fish\"],[23,28,\"item_torren_tincture\"],[33,37,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "祭坛立在中央。上方，法师一动不动地悬在空中。",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "石室墙上的符文闪烁，节奏断裂。一声深长的裂响在高塔中回荡。",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "法师在祭坛上方升得更高，空气在他周围绷紧。",

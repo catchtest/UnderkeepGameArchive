@@ -3,7 +3,6 @@
   "maps.points.mausoleum.a02.title": "Geh nach unten . → Die Zellen der Vergessenen",
   "maps.points.mausoleum.a04.title": "Geh nach unten . → Kammern des endlosen Schlafs",
   "maps.points.mausoleum.detail": "Ihr betretet eine Kammer, die im Vergleich zum Rest des Mausoleums von einer beunruhigenden Ordnung ist. Ein Tisch voller Schriftrollen, ein an die Wand geschmiegtes Bett und eine staubige Bibliothek stehen in unheimlichem Kontrast zu dem Verfall ringsum.",
-  "maps.points.mausoleum.detail-10": "\"Das Gleichgewicht hier stimmt nicht.\" (Benötigt: Elk)\n\"Alte Runen. Lasst mich ihren Fluss lesen.\" (Benötigt: Zauberer)\n\"Ein Beschwörungskreis. Vielleicht aus der Hölle.\" (Benötigt: Blutmagier)",
   "maps.points.mausoleum.detail-11": "Halten Sie die Schriftrolle der Bindung und betätigen Sie den Magiekreis des Pentagramms mit (10, -16). Solange der Magiekreis nicht gebrochen ist, wählen Sie \"Versuchen Sie, dieses Buch zu lesen\", dann wählen Sie \"Füllen Sie das Ritual.",
   "maps.points.mausoleum.detail-12": "Goldener Schlüssel von Maltherion, Karmesin-Ring, Stab der Eiskristalle, Goldmünzen ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,33,\"item_key_hc1_gold\"],[35,48,\"item_crimson_ring\"],[50,71,\"item_staff_of_ice_crystals\"],[73,83,\"item_coins\"]]",

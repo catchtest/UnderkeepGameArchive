@@ -6,7 +6,6 @@
   "maps.points.swamp.detail-14": "踩上（31, 33）的感应板，在「遇见格尔格拉」事件中继续对话至战斗开始。",
   "maps.points.swamp.detail-2": "“格尔格拉……躲……”",
   "maps.points.swamp.detail-3": "操作「格尔格拉」（32, 33）",
-  "maps.points.swamp.detail-4": "你知道雾中迷宫的事吗？（已抵达迷雾迷宫、尚未走出迷雾迷宫）\n你还会再和我们一起走吗？\n我们见过这个奇怪的生物。",
   "maps.points.swamp.detail-5": "仍有敌人存活（邪恶树人）\n击败敌人（邪恶树人）",
   "maps.points.swamp.detail-6": "直接获得 格尔格拉的鱼（选项「你知道雾中迷宫的事吗？」、已抵达迷雾迷宫、尚未走出迷雾迷宫）",
   "maps.points.swamp.detail-6.item-links": "[[5,11,\"item_grgla_fish\"]]",

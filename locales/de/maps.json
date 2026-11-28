@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "Tor",
   "maps.objects.encounter_wizard_first_contact": "Der erste Auftritt des Zaubers",
   "maps.objects.encounter_wizard_first_contact.detail": "Die Kammer ist gewaltig. Uralte Runen bedecken ihre Wände.",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "Werfen Sie sie raus Grgla's Fisch- Halten Sie es Grgla's Fisch)\nWerfen Sie sie raus Torens Potion- Halten Sie es Unbekannte Tinktur)\nNach den Wächtern fragen.\nFragen, wer dahintersteckt.\nFragen, was getan werden muss.\nEuch weigern, mitzumachen.",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[20,33,\"item_grgla_fish\"],[49,62,\"item_grgla_fish\"],[84,97,\"item_torren_tincture\"],[113,131,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "Ein Altar steht in ihrer Mitte. Darüber schwebt der Zauberer regungslos in der Luft.",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "Die Runen entlang der Kammerwände flackern, ihr Rhythmus bricht. Ein tiefes Krachen hallt durch den Turm.",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "Der Zauberer steigt höher über den Altar, während sich die Luft um ihn herum verdichtet.",

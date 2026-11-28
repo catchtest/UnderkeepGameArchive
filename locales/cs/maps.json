@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "Brána",
   "maps.objects.encounter_wizard_first_contact": "Čaroděj se poprvé objevil",
   "maps.objects.encounter_wizard_first_contact.detail": "Síň je rozlehlá. Její stěny pokrývají prastaré runy.",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "Vyhoďte ho Grglova ryba- Drž ho Grglova ryba)\nVyhoďte ho Torenův nápoj- Drž ho Neznámá tinktura)\nZeptat se na strážce.\nZeptat se, kdo stojí za problémy.\nZeptat se, co je třeba udělat.\nOdmítnout se do toho zaplést.",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[11,23,\"item_grgla_fish\"],[32,44,\"item_grgla_fish\"],[57,70,\"item_torren_tincture\"],[79,95,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "Uprostřed stojí oltář. Nad ním se ve vzduchu nehybně vznáší čaroděj.",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "Runy na stěnách síně zablikají a jejich pravidelný rytmus se rozpadne. Věží se rozlehne hluboké zapraskání.",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "Čaroděj se vznese výš nad oltář. Vzduch kolem něj zhoustne.",

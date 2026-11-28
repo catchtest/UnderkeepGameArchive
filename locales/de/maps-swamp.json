@@ -6,7 +6,6 @@
   "maps.points.swamp.detail-14": "Steigen Sie auf den Sensor bei (31, 33), führen Sie den Dialog fort, bis die Schlacht im Event \"Meeting Gielgra\" beginnt.",
   "maps.points.swamp.detail-2": "\"Grgla ... verstecken ...\"",
   "maps.points.swamp.detail-3": "Steuerung “Gielgra” (32, 33)",
-  "maps.points.swamp.detail-4": "Weißt du etwas über das Nebel-Labyrinth? (Wir sind im Nebellabyrinth angekommen, Noch nicht aus dem Nebellabyrinth)\nWirst du dich uns wieder anschließen?\nWir sind dieser seltsamen Kreatur begegnet.",
   "maps.points.swamp.detail-5": "Es gibt noch Feinde am Leben (Böser Ent)\nFeind besiegt (Böser Ent)",
   "maps.points.swamp.detail-6": "Empfangen Grgla's Fisch(Option: \"Weißt du etwas über das Nebellabyrinth?\", sind in das Nebellabyrinth angekommen, haben das Nebellabyrinth noch nicht verlassen)",
   "maps.points.swamp.detail-6.item-links": "[[10,23,\"item_grgla_fish\"]]",

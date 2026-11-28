@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "Brama",
   "maps.objects.encounter_wizard_first_contact": "Pierwsze pojawienie się czarodzieja",
   "maps.objects.encounter_wizard_first_contact.detail": "Ogromna komnata rozciąga się przed tobą. Jej ściany pokrywają pradawne runy.",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "Wyrzuć Ryba od Grgli- Trzymaj Ryba od Grgli)\nWyrzuć Pocja Torena- Trzymaj Nieznana Nalewka)\nZapytaj o strażników.\nZapytaj, kto za tym wszystkim stoi.\nZapytaj, co należy zrobić.\nOdmów udziału.",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[7,20,\"item_grgla_fish\"],[30,43,\"item_grgla_fish\"],[52,64,\"item_torren_tincture\"],[74,90,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "Pośrodku stoi ołtarz. Nad nim czarodziej unosi się bez ruchu.",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "Runy na ścianach komnaty migoczą, tracąc swój rytm. Przez wieżę przetacza się głęboki trzask.",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "Czarodziej unosi się jeszcze wyżej nad ołtarzem, a powietrze wokół niego zdaje się zaciskać.",

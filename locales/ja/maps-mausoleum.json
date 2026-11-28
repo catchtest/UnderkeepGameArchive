@@ -3,7 +3,6 @@
   "maps.points.mausoleum.a02.title": "下りる → 忘れられし者の牢獄",
   "maps.points.mausoleum.a04.title": "下りる → 永き眠りの間",
   "maps.points.mausoleum.detail": "足を踏み入れたのは、霊廟の他の場所とは不気味なほど対照的に整然とした部屋だった。巻物に覆われた机、壁際に寄せられた寝台、埃をかぶった書棚が、周囲の荒廃とは異様な対比をなしている。",
-  "maps.points.mausoleum.detail-10": "「ここでの残高は間違っている」 (エルクが必要な)\n「古びたルネ。流れを読ませてください」 (ウィザードが必要な)\n「呼び出す円です たぶん」 (ブラッドメイジ)",
   "maps.points.mausoleum.detail-11": "束縛の巻物を保持すると、(10, -16)でペンタグラムの魔法の円を操作します。魔法の円が壊れていない限り、「その本を読んでみよう」を選択し、「儀式を完了する」を選択します。イカサリオンを召喚する。",
   "maps.points.mausoleum.detail-12": "マルセリオンの金の鍵、深紅の指輪、氷晶の杖、コイン ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,10,\"item_key_hc1_gold\"],[11,16,\"item_crimson_ring\"],[17,21,\"item_staff_of_ice_crystals\"],[22,25,\"item_coins\"]]",

@@ -3,7 +3,6 @@
   "maps.points.mausoleum.a02.title": "Go downstairs → Cells of the Forgotten",
   "maps.points.mausoleum.a04.title": "Go downstairs → Chambers of Endless Sleep",
   "maps.points.mausoleum.detail": "You step into a chamber disturbingly orderly compared to the rest of the mausoleum. A table covered in scrolls, a bed tucked against the wall, and a dusty library stand in eerie contrast to the surrounding decay.",
-  "maps.points.mausoleum.detail-10": "\"The balance here is wrong.\" (Requires Elk)\n\"Old runes. Let me read their flow.\" (Requires Wizard)\n\"A summoning circle. Hell's, maybe.\" (Requires Blood Mage)",
   "maps.points.mausoleum.detail-11": "Holding the Scroll of Binding, operate the pentagram magic circle at (10, -16). As long as the magic circle is not broken, select \"Try to read that book,\" then select \"Complete the ritual. Summon Iksarion.\"",
   "maps.points.mausoleum.detail-12": "Golden Key of Maltherion, Crimson Ring, Staff of Ice Crystals, Golden Coins ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,24,\"item_key_hc1_gold\"],[26,38,\"item_crimson_ring\"],[40,61,\"item_staff_of_ice_crystals\"],[63,75,\"item_coins\"]]",

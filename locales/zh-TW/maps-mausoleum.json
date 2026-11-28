@@ -3,7 +3,6 @@
   "maps.points.mausoleum.a02.title": "下樓 → 遺忘者牢房",
   "maps.points.mausoleum.a04.title": "下樓 → 永眠之間",
   "maps.points.mausoleum.detail": "你走進一個房間，跟陵墓的其他地方比起來，這裡整齊得令人不安。一張堆滿卷軸的桌子、一張靠牆的床，還有一座積滿灰塵的書架，與周圍的腐朽形成詭異的對比。",
-  "maps.points.mausoleum.detail-10": "“這裡的平衡不對。”（隊伍有麋鹿）\n“古老符文。讓我讀讀它們的流向。”（隊伍有法師）\n“一個召喚法陣。也許是地獄的。”（隊伍有血法師）",
   "maps.points.mausoleum.detail-11": "持有束縛卷軸，在（10, -16）操作五芒星法陣。法陣尚未被破壞時，選「試著讀那本書」，再選「完成儀式。召喚伊克薩利昂」。",
   "maps.points.mausoleum.detail-12": "瑪瑟瑞昂的金鑰匙、緋紅戒指、冰晶法杖、金幣 ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,8,\"item_key_hc1_gold\"],[9,13,\"item_crimson_ring\"],[14,18,\"item_staff_of_ice_crystals\"],[19,21,\"item_coins\"]]",
