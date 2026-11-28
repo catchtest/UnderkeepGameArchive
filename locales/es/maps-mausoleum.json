@@ -3,7 +3,6 @@
   "maps.points.mausoleum.a02.title": "Baja abajo . → Celdas de los olvidados",
   "maps.points.mausoleum.a04.title": "Baja abajo . → Cámaras del sueño eterno",
   "maps.points.mausoleum.detail": "Entras en una cámara inquietantemente ordenada en comparación con el resto del mausoleo. Una mesa cubierta de pergaminos, una cama arrimada a la pared y una biblioteca polvorienta contrastan de forma escalofriante con la decadencia que la rodea.",
-  "maps.points.mausoleum.detail-10": "\"Aquí el equilibrio es incorrecto.\" (Requiere: Elk)\n\"Antiguas runas. Déjame leer su flujo.\" (Requiere: Mago)\n\"Un círculo de invocación. Quizás el del infierno.\" (Requiere: Mago de Sangre)",
   "maps.points.mausoleum.detail-11": "Manteniendo el Roll of Binding, opera el círculo mágico del pentagrama en (10, -16). Mientras el círculo mágico no se rompa, seleccione \"Intente leer ese libro\", luego seleccione \"Completar el ritual. Invoque Iksarion\".",
   "maps.points.mausoleum.detail-12": "Llave dorada de Maltherion, Anillo carmesí, Báculo de cristales de hielo, Monedas de oro ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,26,\"item_key_hc1_gold\"],[28,42,\"item_crimson_ring\"],[44,72,\"item_staff_of_ice_crystals\"],[74,88,\"item_coins\"]]",

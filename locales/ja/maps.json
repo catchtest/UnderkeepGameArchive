@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "門",
   "maps.objects.encounter_wizard_first_contact": "ウィザードの初登場",
   "maps.objects.encounter_wizard_first_contact.detail": "広大な部屋だ。古代のルーンが壁一面を覆っている。",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "投げ捨てるグルグラの魚.. (それを保持します。) グルグラの魚)\n投げ捨てる正体不明のチンキ.. (それを保持します。) 正体不明のチンキ)\n保護者について尋ねなさい。\n誰がこの背後にいるか尋ねなさい。\n何をしなければならないか尋ねなさい。\n参加はお断りします。",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[5,11,\"item_grgla_fish\"],[26,32,\"item_grgla_fish\"],[39,47,\"item_torren_tincture\"],[62,70,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "中央には祭壇があり、その上に魔術師が微動だにせず宙に浮かんでいる。",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "部屋の壁に沿ったルーンが明滅し、その律動が乱れる。深い亀裂の音が塔中に響き渡る。",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "魔術師は祭壇の上へとさらに高く昇り、周囲の空気が張り詰める。",

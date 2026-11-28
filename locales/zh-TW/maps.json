@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "柵門",
   "maps.objects.encounter_wizard_first_contact": "法師初次現身",
   "maps.objects.encounter_wizard_first_contact.detail": "這座洞室非常廣大。古老的符文覆蓋了牆壁。",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "扔出咕魯拉的魚。（持有 咕魯拉的魚）\n扔出托倫的藥水。（持有 不明酊劑）\n詢問守護者。\n問是誰在幕後。\n問必須做什麼。\n拒絕參與。",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[2,7,\"item_grgla_fish\"],[12,17,\"item_grgla_fish\"],[21,26,\"item_torren_tincture\"],[31,35,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "中央立著一座祭壇。祭壇上方，大法師一動也不動地懸浮在空中。",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "洞室牆上的符文閃爍不定，節奏被打亂了。一道深沉的碎裂聲在塔中迴盪。",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "大法師在祭壇上方升得更高，周圍的空氣緊繃起來。",

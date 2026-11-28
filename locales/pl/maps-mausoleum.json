@@ -3,7 +3,6 @@
   "maps.points.mausoleum.a02.title": "Idź na dół. → Cele Zapomnianych",
   "maps.points.mausoleum.a04.title": "Idź na dół. → Komnaty Wiecznego Snu",
   "maps.points.mausoleum.detail": "Wkraczasz do komnaty, która na tle reszty mauzoleum jest wręcz niepokojąco uporządkowana. Stół zasłany zwojami, łóżko przy ścianie i zakurzona biblioteka tworzą upiorny kontrast z otaczającym je rozkładem.",
-  "maps.points.mausoleum.detail-10": "\"Coś mi tu nie pasuje... Sprawdzę to.\" (Wymaga: Elk)\n\"Stare runy. Sprawdzę ich pochodzenie.\" (Wymaga: Czarodziej)\n\"Krąg przywołania. Piekielny, jeśli mam zgadywać.\" (Wymaga: Krwawy Mag)",
   "maps.points.mausoleum.detail-11": "Trzymając zwrot wiązania, uruchamiaj magiczny krąg pentagramów na (10, -16).",
   "maps.points.mausoleum.detail-12": "Złoty Klucz Maltheriona, Szkarłatny Pierścień, Kostur Lodowych Kryształów, Złote Monety ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,23,\"item_key_hc1_gold\"],[25,45,\"item_crimson_ring\"],[47,73,\"item_staff_of_ice_crystals\"],[75,87,\"item_coins\"]]",

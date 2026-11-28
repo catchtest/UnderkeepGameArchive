@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "Ворота",
   "maps.objects.encounter_wizard_first_contact": "Первое появление Волшебника",
   "maps.objects.encounter_wizard_first_contact.detail": "Перед вами раскинулся огромный зал. Его стены покрыты древними рунами.",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "Выбросьте Рыба Грглы Держись Рыба Грглы)\nВыбросьте Торенский отрог Держись Неизвестная настойка)\nпросить о Хранителях.\nСпросить, кто за этим стоит.\nСпросить, что нужно сделать.\nОтветить отказом.",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[10,20,\"item_grgla_fish\"],[29,39,\"item_grgla_fish\"],[51,66,\"item_torren_tincture\"],[75,95,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "В центре стоит алтарь. Над ним неподвижно висит в воздухе маг.",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "Руны на стенах зала вспыхивают и гаснут, их ровный ритм рушится. Глубокий треск прокатывается по всей башне.",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "Маг возносится всё выше над алтарём. Сам воздух вокруг него напрягается.",

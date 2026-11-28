@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "Gate",
   "maps.objects.encounter_wizard_first_contact": "Wizard's first appearance",
   "maps.objects.encounter_wizard_first_contact.detail": "The chamber is vast. Ancient runes cover its walls.",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "Throw out Grgla's Fish. (Hold it.) Grgla's Fish)\nThrow out Toren's potion. (Hold it.) Unknown tincture)\nAsk about the guardians.\nAsk who is behind this.\nAsk what must be done.\nRefuse to take part.",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[10,22,\"item_grgla_fish\"],[35,47,\"item_grgla_fish\"],[59,73,\"item_torren_tincture\"],[86,102,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "An altar stands at its center. Above it, the wizard hangs motionless in the air.",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "The runes along the chamber walls flicker, their rhythm breaking. A deep crack echoes through the tower.",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "The wizard rises higher above the altar, the air tightening around him.",

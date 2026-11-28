@@ -6,7 +6,6 @@
   "maps.points.swamp.detail-14": "(31, 33) の感圧板を踏み、「グルグラとの出会い」の会話を戦闘が始まるまで進める。",
   "maps.points.swamp.detail-2": "「グルグラ…………かくれる…………」",
   "maps.points.swamp.detail-3": "(32, 33) の「グルグラ」を操作する",
-  "maps.points.swamp.detail-4": "霧の迷路について何か知っていますか?(霧の迷路)に着き、まだ霧の迷路を離れていない\nまた参加していただけますか。\n私たちはこの奇妙な生き物に会った。",
   "maps.points.swamp.detail-5": "まだ敵が生きています(邪悪なエント年)\n敵敗(邪悪なエント)",
   "maps.points.swamp.detail-6": "「霧の迷路に詳しいか？」を選ぶと、グルグラの魚を受け取る。霧の迷路に到達したあと、まだそこから出ていない場合に選べる。",
   "maps.points.swamp.detail-6.item-links": "[[17,23,\"item_grgla_fish\"]]",

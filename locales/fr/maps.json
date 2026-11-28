@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "Porte de clôture",
   "maps.objects.encounter_wizard_first_contact": "Première apparition du sorcier",
   "maps.objects.encounter_wizard_first_contact.detail": "La chambre est vaste. D'anciennes runes recouvrent ses murs.",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "Lancer Poisson de Grgla (Possédé) Poisson de Grgla)\nLancer Elixir de Toron (Possédé) Teinture inconnue)\nDemander des information sur les gardiens.\nDemander qui est derrière tout cela.\nDemander ce qui doit être fait.\nRefuser de participer.",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[7,23,\"item_grgla_fish\"],[34,50,\"item_grgla_fish\"],[59,74,\"item_torren_tincture\"],[85,102,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "Un autel se tient en son centre. Au-dessus, le sorcier flotte immobile dans les airs.",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "Les runes le long des murs vacillent, leur cadence se brisant. Une profonde fissure résonne dans la tour.",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "Le sorcier s'élève plus haut au-dessus de l'autel, l'air se resserrant autour de lui.",

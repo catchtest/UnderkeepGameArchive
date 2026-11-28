@@ -69,8 +69,6 @@
   "maps.objects.dung_metal_grate_door": "Puerta",
   "maps.objects.encounter_wizard_first_contact": "La primera aparición del mago",
   "maps.objects.encounter_wizard_first_contact.detail": "La cámara es inmensa. Antiguas runas cubren sus paredes.",
-  "maps.objects.encounter_wizard_first_contact.detail-2": "Arrojarlo Pescado de Grgla- ¿Por qué no lo haces? Pescado de Grgla)\nArrojarlo La poción de Toren- ¿Por qué no lo haces? Tintura desconocida)\nPregunta por los guardianes.\nPregunta quién está detrás de esto.\nPregunta qué hay que hacer.\nNiega participar.",
-  "maps.objects.encounter_wizard_first_contact.detail-2.item-links": "[[10,26,\"item_grgla_fish\"],[50,66,\"item_grgla_fish\"],[78,96,\"item_torren_tincture\"],[120,139,\"item_torren_tincture\"]]",
   "maps.objects.encounter_wizard_first_contact.dialogue": "En el centro se alza un altar. Sobre él, el mago permanece inmóvil en el aire.",
   "maps.objects.encounter_wizard_first_contact.dialogue-10": "Las runas en las paredes de la cámara parpadean, su ritmo se rompe. Un profundo crujido resuena en la torre.",
   "maps.objects.encounter_wizard_first_contact.dialogue-11": "El mago se eleva más alto sobre el altar, mientras el aire se vuelve más denso a su alrededor.",

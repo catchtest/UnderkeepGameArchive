@@ -3,7 +3,6 @@
   "maps.points.mausoleum.a02.title": "Montez les escaliers → Cellules des Oubliés",
   "maps.points.mausoleum.a04.title": "Montez les escaliers → Chambres du Sommeil Éternel",
   "maps.points.mausoleum.detail": "Vous entrez dans une chambre étrangement ordonnée comparée au reste du mausolée. Une table couverte de parchemins, un lit contre le mur, et une bibliothèque poussiéreuse contrastent avec le délabrement environnant.",
-  "maps.points.mausoleum.detail-10": "\"L'équilibre ici est mauvais.\" (Nécessite : Sylvain)\n\"Vieilles runes. Laissez-moi lire leur flux.\" (Nécessite : Sorcier)\n\"Un cercle d'invocation. Infernal, peut-être.\" (Nécessite : Sang-mage)",
   "maps.points.mausoleum.detail-11": "Possédant le Parchemin de Liaison, manipule le pentacle à (10, -16). Tant que le pentacle n'est pas détruit, sélectionnez « Essayez de lire ce livre », puis « Terminer l'incantation. Invoquez Iksarion ».",
   "maps.points.mausoleum.detail-12": "Clé dorée de Maltherion, Anneau cramoisi, Bâton de cristaux de glace, Pièces d'or ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,23,\"item_key_hc1_gold\"],[25,40,\"item_crimson_ring\"],[42,68,\"item_staff_of_ice_crystals\"],[70,81,\"item_coins\"]]",

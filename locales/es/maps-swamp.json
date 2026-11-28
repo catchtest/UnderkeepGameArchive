@@ -6,7 +6,6 @@
   "maps.points.swamp.detail-14": "Ponga el sensor en (31, 33), continúa el diálogo hasta que comience la batalla en el evento \"Meeting Gielgra\".",
   "maps.points.swamp.detail-2": "\"Grgla... esconde...\"",
   "maps.points.swamp.detail-3": "Controles “Gielgra” (32, 33)",
-  "maps.points.swamp.detail-4": "¿Sabes algo sobre el laberinto de niebla? (Hemos llegado al laberinto nublado, Todavía no han salido del Labirinto Nuboso)\n¿Te unirás a nosotros de nuevo?\nNos hemos encontrado con esta extraña criatura.",
   "maps.points.swamp.detail-5": "Todavía hay enemigos vivos (Ent Malvado)\nEnemigo derrotado (Ent Malvado)",
   "maps.points.swamp.detail-6": "Recibir Pescado de Grgla(Opción: \"¿Sabes algo sobre el Labirinto de la Niebla?\", han llegado al Labirinto de la Niebla, aún no han salido del Labirinto de la Niebla)",
   "maps.points.swamp.detail-6.item-links": "[[8,24,\"item_grgla_fish\"]]",

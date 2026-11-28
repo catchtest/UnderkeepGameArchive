@@ -6,7 +6,6 @@
   "maps.points.swamp.detail-14": "Se placer sur la plaque de détection de (31, 33), poursuivre le dialogue jusqu'à l'attaque en cas de rencontre avec Gergla.",
   "maps.points.swamp.detail-2": "\"Grgla... cache...\"",
   "maps.points.swamp.detail-3": "Contrôles “Gergla” (32, 33)",
-  "maps.points.swamp.detail-4": "Tu sais quelque chose sur le labyrinthe de brume ? (Arrivé dans le labyrinthe brumeux, Pas encore sorti du labyrinthe brumeux)\nViendrais-tu encore avec nous ?\nNous avons rencontré cette étrange créature.",
   "maps.points.swamp.detail-5": "Des ennemis survivent toujours (Ent maléfique)\nEnnemi vaincu (Ent maléfique)",
   "maps.points.swamp.detail-6": "Reçoivez Poisson de Grgla(Option : “Sais-tu quelque chose sur le labyrinthe brumeux ?”, Arrivé dans le labyrinthe brumeux, Pas encore sorti du labyrinthe brumeux)",
   "maps.points.swamp.detail-6.item-links": "[[9,25,\"item_grgla_fish\"]]",

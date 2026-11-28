@@ -6,7 +6,6 @@
   "maps.points.swamp.detail-14": "Step on the sensor at (31, 33), continue the dialogue until the battle begins in the \"Meeting Gielgra\" event.",
   "maps.points.swamp.detail-2": "\"Grgla... hide...\"",
   "maps.points.swamp.detail-3": "Controls “Gielgra” (32, 33)",
-  "maps.points.swamp.detail-4": "Do you know anything about the fog maze? (Have arrived at the Misty Maze, Have not yet left the Misty Maze)\nWill you join us again?\nWe have met this strange creature.",
   "maps.points.swamp.detail-5": "There are still enemies alive (Evil Ent)\nEnemy defeated (Evil Ent)",
   "maps.points.swamp.detail-6": "Receive Grgla's Fish(Option: \"Do you know anything about the Misty Maze?\", Have arrived at the Misty Maze, Have not yet left the Misty Maze)",
   "maps.points.swamp.detail-6.item-links": "[[8,20,\"item_grgla_fish\"]]",
