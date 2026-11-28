@@ -1,0 +1,9 @@
+{
+  "maps.points.swamp_dungeon2.a01.title": "上る → 泥沼の心臓",
+  "maps.points.swamp_dungeon2.detail": "最後の根が砕かれると、何か暗い力が薄れて消えていくのを感じる。",
+  "maps.points.swamp_dungeon2.detail-2": "(-7, -14)トリガで",
+  "maps.points.swamp_dungeon2.f10.detail": "(-7, 5)で攻撃する触手の根。",
+  "maps.points.swamp_dungeon2.l02.detail": "解毒ポーション × 2、 心泉の霊薬、 蘇生ポーション",
+  "maps.points.swamp_dungeon2.l02.detail.item-links": "[[0,7,\"item_potion_cure_poison\"],[13,18,\"item_potion_heal_and_mana\"],[20,27,\"item_potion_resurrection\"]]",
+  "maps.points.swamp_dungeon2.title": "沼地をなくす触手の根."
+}

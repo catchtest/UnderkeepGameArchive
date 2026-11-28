@@ -1,0 +1,11 @@
+{
+  "maps.points.swamp_lost_city.detail": "頭蓋骨、 陽光花、 毒袋",
+  "maps.points.swamp_lost_city.detail-2": "ラススピナーが現れます",
+  "maps.points.swamp_lost_city.detail.item-links": "[[0,3,\"item_bones05\"],[5,8,\"item_flower_solarbloom\"],[10,12,\"item_venom_sac\"]]",
+  "maps.points.swamp_lost_city.l01.detail": "鉄肌のポーション × 2、 囁きの指輪",
+  "maps.points.swamp_lost_city.l01.detail.item-links": "[[0,8,\"item_armor_potion\"],[14,19,\"item_ring_of_whisper\"]]",
+  "maps.points.swamp_lost_city.l03.detail": "灰 ×2、錆びた短剣",
+  "maps.points.swamp_lost_city.l03.detail.item-links": "[[0,1,\"item_generic_ash\"],[5,10,\"item_rusty_dagger\"]]",
+  "maps.points.swamp_lost_city.l14.detail": "折れた骨、熾鋼の手袋、灰",
+  "maps.points.swamp_lost_city.l14.detail.item-links": "[[0,4,\"item_bones01\"],[5,10,\"item_ember_gloves\"],[11,12,\"item_generic_ash\"]]"
+}

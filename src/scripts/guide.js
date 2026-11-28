@@ -611,7 +611,9 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
       const link = node('a', undefined, 'stock-item');
       link.href = route('shops', r) + '/' + id;
       link.setAttribute('aria-haspopup', 'dialog');
-      link.append(inventoryIcon(item.icon), node('b', item.name), coinPrice(price),
+      const name = node('span', undefined, 'stock-name');
+      name.append(node('b', item.name));
+      link.append(inventoryIcon(item.icon), name, coinPrice(price),
         node('small', stock < 0 ? '{{t:guide.ui.show-shop-3|sq}}' : '{{t:guide.ui.show-shop-4|sq}} ' + stock));
       grid.append(link);
     }

@@ -1,0 +1,23 @@
+{
+  "maps.points.tower_level3.wall-sign.tower3_1": "画廊",
+  "maps.points.tower_level3.wall-sign.tower3_2": "暗室",
+  "maps.points.tower_level3.a01.title": "上る → 塔・第4層",
+  "maps.points.tower_level3.a03.title": "下りる → 塔・第2層",
+  "maps.points.tower_level3.b01.detail": "2つのウィザード像を(1, -11)と(5, -11)でセンサーの外側に押します。(2, -11)と(4, -11)で2つの騎士像をセンサーの内側に押します。隠れドアを開けなさい。",
+  "maps.points.tower_level3.detail": "暗い森にいる狼たちを描いた絵だ。一瞬、狼たちがほとんど生きているかのように見える。その下の床の血痕が、この光景の不気味さをいっそう際立たせている。",
+  "maps.points.tower_level3.detail-2": "絵のオオカミパックと対話する(1, -9)。",
+  "maps.points.tower_level3.detail-3": "石室は湿った腐った匂いで満たされています。古い粘液が床にしがみついて、石の間に暗い染みが広がります。",
+  "maps.points.tower_level3.dialogue": "部屋には湿った腐臭が立ちこめている。古いぬめりが床にこびりつき、黒い染みが石の上を這うように広がっている。",
+  "maps.points.tower_level3.dialogue-2": "それでも、壁は絵で埋め尽くされている。青白い空の下の沼地。黒い水、葦、遠くの丘。中には驚くほど見事なものもある。",
+  "maps.points.tower_level3.dialogue-3": "見慣れた幻影が、絵のあいだに形をとる。",
+  "maps.points.tower_level3.dialogue-4": "「これは、我が造ったものだ」",
+  "maps.points.tower_level3.dialogue-5": "「肉と魔法に、我が手で形を与えた」",
+  "maps.points.tower_level3.dialogue-6": "彼の視線が絵の上をなぞっていく。",
+  "maps.points.tower_level3.dialogue-7": "「だがあれは、我が何ひとつ美を与えなかったところに、美を見いだした」",
+  "maps.points.tower_level3.dialogue-8": "「やがて、我はあれを沼へ送った」",
+  "maps.points.tower_level3.dialogue-9": "「あれはそこで、鍵のひとつを見守り続けた」",
+  "maps.points.tower_level3.l01.detail": "このボックスには固定コンテンツはありません。",
+  "maps.points.tower_level3.title": "氏の絵を見る",
+  "maps.points.tower_level3.title-2": "沼の怪物の記憶",
+  "maps.points.tower_level3.title-3": "ウルフ・クラン絵画"
+}

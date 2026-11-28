@@ -1,0 +1,14 @@
+{
+  "maps.points.wolf_den.l01.detail": "スタミナポーション、回復ポーション、雄牛の兜",
+  "maps.points.wolf_den.l01.loot-links": "[[0,9,\"item_endurance_potion\"],[10,17,\"item_heal_potion\"],[18,22,\"item_helm_of_bull\"]]",
+  "maps.points.wolf_den.n01.detail": "ケアリンの森 (23, -45)",
+  "maps.points.wolf_den.n02.detail": "ケアリンの森 (16, -44)",
+  "maps.points.wolf_den.n03.detail": "ケアリンの森 (12, -43)",
+  "maps.points.wolf_den.n04.detail": "ケアリンの森 (14, -42)",
+  "maps.points.wolf_den.n05.detail": "ケアリンの森 (18, -42)",
+  "maps.points.wolf_den.n06.detail": "ケアリンの森 (11, -41)",
+  "maps.points.wolf_den.n07.detail": "ケアリンの森 (12, -41)",
+  "maps.points.wolf_den.n09.detail": "ケアリンの森 (13, -40)",
+  "maps.points.wolf_den.n10.detail": "ケアリンの森 (11, -39)",
+  "maps.points.wolf_den.n11.detail": "ケアリンの森 (9, -38)"
+}
