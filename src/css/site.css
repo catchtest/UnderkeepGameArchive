@@ -2,6 +2,8 @@
   color-scheme: dark; background: #161915; scrollbar-width: thin; scrollbar-color: #82745a transparent;
   --font-ui: "Segoe UI", "Microsoft JhengHei UI", sans-serif;
 }
+:root:lang(ja), #site-language option:lang(ja) { --font-ui: "Segoe UI", "Yu Gothic UI", Meiryo, sans-serif; }
+#site-language option:lang(ja) { font-family: var(--font-ui); }
 * { box-sizing: border-box; }
 /* Keep the shared layout at viewport width when the page scrollbar appears. */
 body { margin: 0; width: 100vw; overflow-x: clip; }
@@ -190,6 +192,7 @@ dialog > header > form { align-self: flex-start; flex: none; margin-inline-start
 }
 .archive-links a:hover { border-color: #ab8851; background: #2c2d22; }
 .archive-links strong { font: 700 1.12rem/1.4 "Microsoft JhengHei", "Microsoft JhengHei UI", sans-serif; }
+:lang(ja) .archive-links strong { font-family: var(--font-ui); }
 .archive-links span:not(.link-arrow) { color: #d3cabb; }
 .link-arrow { position: absolute; inset-inline-end: 17px; top: 14px; }
 @media (min-width: 701px) {

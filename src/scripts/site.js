@@ -45,8 +45,9 @@ function underkeepXp(value, withUnit = true) {
   const amount = typeof value === 'number' ? value.toLocaleString('{{t:site.number-locale|sq}}') : String(value);
   span.className = 'choice-xp';
   if (withUnit) {
-    span.lang = 'en';
-    span.textContent = amount.replace(/^\+/, '') + ' XP';
+    const format = '{{site:xp-amount}}';
+    if (format === '{n} XP') span.lang = 'en';
+    span.textContent = format.replace('{n}', () => amount.replace(/^\+/, ''));
   } else {
     span.textContent = amount;
   }

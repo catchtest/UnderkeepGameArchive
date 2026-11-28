@@ -8,10 +8,11 @@ const start = performance.now();
 const BATCH_SIZE = 32;
 const root = fileURLToPath(new URL('../', import.meta.url));
 const source = join(root, 'src');
-const output = join(root, 'dist');
 const { values } = parseArgs({ options: {
   'default-locale': { type: 'string', default: 'en' },
-  minify: { type: 'boolean' }
+  minify: { type: 'boolean' },
+  serve: { type: 'boolean' },
+  open: { type: 'boolean' }
 } });
 const defaultLocale = values['default-locale'];
 const localeRoot = join(root, 'locales');
@@ -143,8 +144,9 @@ const formats = {
 };
 
 function messageFor({ code, messages }, key, file) {
-  if (!messages.has(key)) throw new Error(`Missing ${code} text for ${key} in ${file}`);
-  return messages.get(key);
+  const message = messages.get(key);
+  if (message === undefined) throw new Error(`Missing ${code} text for ${key} in ${file}`);
+  return message;
 }
 
 function languageMenu(current, directory) {
@@ -153,36 +155,130 @@ function languageMenu(current, directory) {
     const name = markupText(messageFor(locale, 'site.language-name', 'index.html'));
     const path = posix.relative(directory, locale.code);
     const url = path ? path + '/' : './';
-    return '<option lang="' + locale.code + '" value="' + url + '"' + (locale === current ? ' selected' : '') + '>' + name + '</option>';
+    return '<option lang="' + locale.code + '" value="' + url + '"' +
+      (locale === current ? ' selected' : '') + '>' + name + '</option>';
   });
   if (locales.length === 1) return '';
   return '  <select id="site-language" aria-label="' + label + '">' + options.join('') + '</select>\n';
 }
 
-function translationCredit(locale) {
-  const key = 'site.home.translator';
-  if (!locale.messages.has(key)) return '';
-  const translator = markupText(messageFor(locale, key, 'index.html'));
-  const after = markupText(messageFor(locale, 'site.home.credit-after-link', 'index.html'));
-  return '<a href="https://www.bilibili.com/video/BV1tS4n6CET2/" lang="zh-Hans">' + translator + '</a>' + after;
+function languageAttribute(language) {
+  return language ? ' lang="' + formats.attr(language) + '"' : '';
 }
 
-// Widen the diagram's horizontal coordinates for translations, keeping fonts,
-// corner radii, arrowheads and vertical spacing in their original pixel units.
+function footerCredit(locale) {
+  const before = markupText(messageFor(locale, 'site.home.credit-before-link', 'index.html'));
+  const paragraph = '<p' + languageAttribute(locale.messages.get('site.home.credit-language')) + '>' + before;
+  const key = 'site.home.translator';
+  if (!locale.messages.has(key)) return paragraph + '</p>';
+  const translator = markupText(messageFor(locale, key, 'index.html'));
+  const after = markupText(messageFor(locale, 'site.home.credit-after-link', 'index.html'));
+  const url = formats.attr(messageFor(locale, 'site.home.translator-url', 'index.html'));
+  const lang = languageAttribute(locale.messages.get('site.home.translator-language'));
+  return paragraph + '<a href="' + url + '"' + lang + '>' + translator + '</a>' + after + '</p>';
+}
+
+const flowTextStyles = `
+  .flow-copy {
+    display: flex; flex-direction: column; justify-content: center;
+    height: 100%; box-sizing: border-box; padding: 0 8px;
+    color: #dce4e7; font: 16px/18px "Segoe UI", "Microsoft JhengHei UI", sans-serif;
+    text-align: center; overflow-wrap: anywhere;
+  }
+  .flow-copy .detail { color: #c2d0d2; font-size: 14px; }
+  .hub .flow-copy > :first-child, .decision .flow-copy > * { font-weight: 600; }
+  .goal .flow-copy > :first-child { color: #f0ce91; font-weight: 600; }
+  .labels .flow-copy { padding: 0; color: #c2d0d2; font-size: 14px; line-height: 16px; }
+  .flow-label {
+    box-sizing: border-box; min-height: 24px; padding: 3px 7px;
+    border: 1px solid #486169; border-radius: 12px; background: #15222a;
+  }
+`;
+
+const flowBoxes = /(<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"[^>]*\/>)(\s*(?:<text\b[^>]*>[^<]*<\/text>\s*)+)/g;
+
+function flowRows(drawing) {
+  const nodeStart = drawing.indexOf('<g class="nodes">');
+  const boxes = Array.from(drawing.matchAll(flowBoxes), box => {
+    const top = Number(box[3]);
+    const height = Number(box[5]);
+    const lines = [...box[6].matchAll(/<text\b/g)].length;
+    const minHeight = box.index < nodeStart ? height : Math.max(height, 38 + 22 * lines);
+    return { top, bottom: top + height, scale: minHeight / height };
+  }).sort((a, b) => a.top - b.top);
+
+  // Keep boxes sharing a vertical band aligned, and take the extra room from the gaps.
+  const rows = [];
+  for (const box of boxes) {
+    const last = rows.at(-1);
+    if (last && box.top <= last.bottom) {
+      last.bottom = Math.max(last.bottom, box.bottom);
+      last.scale = Math.max(last.scale, box.scale);
+    } else {
+      rows.push(box);
+    }
+  }
+  return rows;
+}
+
+function flowY(rows, y) {
+  let before = 0;
+  let after = 0;
+  for (const { top, bottom, scale } of rows) {
+    const gap = top - before;
+    const shortened = Math.min(gap, Math.max(32, gap * .48));
+    if (y <= top) return after + (gap ? shortened * (y - before) / gap : 0);
+    after += shortened;
+    if (y <= bottom) return after + (y - top) * scale;
+    after += (bottom - top) * scale;
+    before = bottom;
+  }
+  return after + y - before;
+}
+
+// Keep the source connectors aligned and wrap longer translations inside each box.
 function layoutFlowchart(svg) {
   const [header, drawing] = svg.split('</defs>');
-  const width = Number(header.match(/<svg\b[^>]*\bwidth="(\d+)"/)[1]);
-  const viewBox = /(<svg\b[^>]*\bviewBox="0 0 )(\d+)/;
-  const originalWidth = Number(header.match(viewBox)[2]);
-  if (width === originalWidth) return svg;
+  const intrinsicWidth = /(<svg\b[^>]*\bwidth=")(\d+)"/;
+  const translatedWidth = Number(header.match(intrinsicWidth)[2]);
+  const viewBox = /(<svg\b[^>]*\bviewBox="0 0 )(\d+) (\d+)/;
+  const [, , baseWidth, baseHeight] = header.match(viewBox);
+  const originalWidth = Number(baseWidth);
+  if (translatedWidth === originalWidth) return svg;
+  const width = Math.min(translatedWidth, 1264, Math.round(originalWidth * 1.5));
+  const rows = flowRows(drawing);
   const scaleX = x => Number((Number(x) * width / originalWidth).toFixed(3));
-  const positioned = drawing.replace(/<(?:rect|text|path|g)\b[^>]*>/g, tag => tag
+  const scaleY = y => Number(flowY(rows, Number(y)).toFixed(3));
+  const height = Math.ceil(scaleY(baseHeight));
+  const positioned = drawing.replace(/<(?:rect|path|g)\b[^>]*>/g, tag => tag
     .replace(/\b(x|width)="(-?[\d.]+)"/g, (_, attr, x) => `${attr}="${scaleX(x)}"`)
+    .replace(/\by="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/g, (_, y, boxWidth, boxHeight) =>
+      `y="${scaleY(y)}" width="${boxWidth}" height="${(scaleY(Number(y) + Number(boxHeight)) - scaleY(y)).toFixed(3)}"`)
     .replace(/translate\((-?[\d.]+) /g, (_, x) => `translate(${scaleX(x)} `)
-    // The connectors use absolute M/H/V commands. V has no x coordinate.
+    // All connectors use absolute M/H/V commands.
     .replace(/\bd="([^"]+)"/g, (_, path) => 'd="' +
-      path.replace(/([MH])\s*(-?[\d.]+)/g, (_, command, x) => command + scaleX(x)) + '"'));
-  return header.replace(viewBox, (_, start) => start + width) + '</defs>' + positioned;
+      path.replace(/M\s*(-?[\d.]+)\s+(-?[\d.]+)/g, (_, x, y) => `M${scaleX(x)} ${scaleY(y)}`)
+        .replace(/([HV])\s*(-?[\d.]+)/g, (_, command, value) =>
+          command + (command === 'H' ? scaleX(value) : scaleY(value))) + '"'));
+  const [labels, nodes] = positioned.split('<g class="nodes">');
+  function wrapBoxes(layer, isLabel) {
+    return layer.replace(flowBoxes, (_, rect, x, y, width, height, texts) => {
+      const lines = texts.trim().replace(/<text\b([^>]*)>([^<]*)<\/text>/g, (_, attrs, text) =>
+        (attrs.includes('class="detail"') ? '<div class="detail">' : '<div>') + text + '</div>');
+      const copyWidth = isLabel ? Math.max(100, Number(width)) : Number(width);
+      const copyHeight = isLabel ? Math.max(80, Number(height)) : Number(height);
+      const left = Number(x) + (Number(width) - copyWidth) / 2;
+      const top = Number(y) + (Number(height) - copyHeight) / 2;
+      const copy = isLabel ? `<div class="flow-label">${lines}</div>` : lines;
+      return (isLabel ? '' : rect) + `<foreignObject x="${left}" y="${top}" width="${copyWidth}" height="${copyHeight}">` +
+        `<div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy">${copy}</div></foreignObject>`;
+    });
+  }
+  return header.replace(intrinsicWidth, (_, start) => start + width + '"')
+    .replace(/(<svg\b[^>]*\bheight=")\d+"/, (_, start) => start + height + '"')
+    .replace(viewBox, (_, start) => start + width + ' ' + height)
+    .replace('</style>', flowTextStyles + '</style>') +
+    '</defs>' + wrapBoxes(labels, true) + '<g class="nodes">' + wrapBoxes(nodes, false);
 }
 
 function render(text, file, locale, menu, directory = locale.code) {
@@ -198,7 +294,8 @@ function render(text, file, locale, menu, directory = locale.code) {
     .replaceAll('{{site:bundle}}', directory ? '' : locale.code + '/')
     .replace('{{site:alternate-links}}', alternateLinks)
     .replace('{{site:language-menu}}', () => menu)
-    .replace('{{site:translation-credit}}', () => translationCredit(locale))
+    .replace('{{site:footer-credit}}', () => footerCredit(locale))
+    .replace('{{site:xp-amount}}', () => singleQuoted(locale.messages.get('site.xp-amount') ?? '{n} XP'))
     .replace('{{site:map-image-revisions}}', () => mapImageRevisions)
     .replace(/\{\{rev:([\w./-]+)\}\}/g, (_, asset) => {
       const revision = assetRevisions.get(asset) ?? assetRevisions.get(locale.code + '/' + asset);
@@ -259,38 +356,47 @@ files.set('shared-cache.js', await compile('shared-cache.js', cacheWorker.replac
 const verificationFile = 'google2bb38367b58a7b42.html';
 files.set(verificationFile, await readFile(join(root, verificationFile)));
 
-const previousOutput = await lstat(output).catch(error => {
-  if (error.code !== 'ENOENT') throw error;
-});
-if (previousOutput && !previousOutput.isDirectory()) throw new Error('Expected dist/ to be a directory');
-await mkdir(output, { recursive: true });
-const directories = new Set();
-for (const file of files.keys()) {
-  for (let dir = dirname(file); dir !== '.' && !directories.has(dir); dir = dirname(dir)) directories.add(dir);
+if (values.serve) {
+  const { servePreview } = await import('./preview.mjs');
+  servePreview(new Map([...files].map(([file, content]) => [webPath(file), content])), values.open);
+} else {
+  await writeOutput();
+  const elapsed = ((performance.now() - start) / 1000).toFixed(1);
+  console.log(`Built ${locales.map(locale => locale.code).join(', ')} in dist/ (${files.size} files, ${elapsed}s).`);
 }
-const existing = new Set();
-async function cleanDirectory(dir) {
-  const entries = await readdir(join(output, dir), { withFileTypes: true });
-  await Promise.all(entries.map(async entry => {
-    const file = join(dir, entry.name);
-    if (entry.isDirectory() && directories.has(file)) {
-      directories.delete(file);
-      await cleanDirectory(file);
-    } else if (entry.isFile() && files.has(file)) existing.add(file);
-    else {
-      const target = resolve(output, file);
-      if (!target.startsWith(output + sep)) throw new Error('Unexpected output path: ' + target);
-      await rm(target, { recursive: entry.isDirectory(), force: true });
-    }
-  }));
-}
-if (previousOutput) await cleanDirectory('.');
-await mapBatches([...directories], dir => mkdir(join(output, dir), { recursive: true }));
-await mapBatches([...files], async ([file, content]) => {
-  const destination = join(output, file);
-  if (existing.has(file) && (await readFile(destination)).equals(content)) return;
-  await writeFile(destination, content);
-});
 
-const elapsed = ((performance.now() - start) / 1000).toFixed(1);
-console.log(`Built ${locales.map(locale => locale.code).join(', ')} in dist/ (${files.size} files, ${elapsed}s).`);
+async function writeOutput() {
+  const output = join(root, 'dist');
+  const previousOutput = await lstat(output).catch(error => {
+    if (error.code !== 'ENOENT') throw error;
+  });
+  if (previousOutput && !previousOutput.isDirectory()) throw new Error('Expected dist/ to be a directory');
+  await mkdir(output, { recursive: true });
+  const directories = new Set();
+  for (const file of files.keys()) {
+    for (let dir = dirname(file); dir !== '.' && !directories.has(dir); dir = dirname(dir)) directories.add(dir);
+  }
+  const existing = new Set();
+  async function cleanDirectory(dir) {
+    const entries = await readdir(join(output, dir), { withFileTypes: true });
+    await Promise.all(entries.map(async entry => {
+      const file = join(dir, entry.name);
+      if (entry.isDirectory() && directories.has(file)) {
+        directories.delete(file);
+        await cleanDirectory(file);
+      } else if (entry.isFile() && files.has(file)) existing.add(file);
+      else {
+        const target = resolve(output, file);
+        if (!target.startsWith(output + sep)) throw new Error('Unexpected output path: ' + target);
+        await rm(target, { recursive: entry.isDirectory(), force: true });
+      }
+    }));
+  }
+  if (previousOutput) await cleanDirectory('.');
+  await mapBatches([...directories], dir => mkdir(join(output, dir), { recursive: true }));
+  await mapBatches([...files], async ([file, content]) => {
+    const destination = join(output, file);
+    if (existing.has(file) && (await readFile(destination)).equals(content)) return;
+    await writeFile(destination, content);
+  });
+}

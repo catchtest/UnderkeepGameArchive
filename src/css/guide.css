@@ -87,12 +87,19 @@ body:is([data-section="races"],[data-section="classes"]) #detail { display: grid
 }
 .guide-action:hover { background: #403b2c; border-color: var(--gold); }
 .race-stats td { color: var(--name); }
-.skill-board { margin-top: 18px; }
+.skill-board { margin-top: 18px; container: skill-board / inline-size; }
 .skill-group h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 9px; }
 .skill-group h3::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg,#716447,transparent); }
 .skill-group + .skill-group { margin-top: 16px; }
-.skill-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(76px,1fr)); gap: 5px; }
-.skill-tile { text-align: center; overflow-wrap: anywhere; color: var(--ink); text-decoration: none; display: flex; align-items: center; flex-direction: column; border: 1px solid transparent; padding: 4px 1px; line-height: 1.4; font-size: 1rem; }
+.skill-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 5px; }
+@container skill-board (min-width: 22rem) {
+  .skill-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@container skill-board (min-width: 29rem) {
+  .skill-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+}
+.skill-tile { text-align: center; color: var(--ink); text-decoration: none; display: flex; align-items: center; flex-direction: column; border: 1px solid transparent; padding: 4px 2px; line-height: 1.4; font-size: .9375rem; }
+.skill-tile > span:not(.skill-art) { max-inline-size: 100%; overflow-wrap: anywhere; hyphens: auto; text-wrap: balance; }
 .skill-tile small { color: var(--muted); font: .9rem/1.45 Georgia,serif; }
 .skill-tile[aria-current] { border-color: #b49a5e; background: #403c2f; box-shadow: inset 0 -3px #bd985b; }
 @media (hover: hover) {
@@ -101,6 +108,7 @@ body:is([data-section="races"],[data-section="classes"]) #detail { display: grid
 .skill-detail .entry-heading h3 { margin-bottom: 0; }
 .skill-detail .entry-heading .skill-art { zoom: 2; }
 .kind { margin-left: auto; color: var(--link); border: 1px solid #665b43; padding: 1px 8px; font-size: 1rem; }
+:is(.class-summary,.skill-detail) .facts { overflow-wrap: anywhere; hyphens: auto; }
 .skill-detail .facts { grid-template-columns: repeat(auto-fit,minmax(100px,1fr)); }
 .notes { margin-block: 13px; color: var(--muted); font-size: 1rem; }
 details { padding: 7px 0; }
@@ -290,11 +298,25 @@ body[data-section="shops"] .chapter { flex: 1 0 auto; white-space: nowrap; text-
   width: min(100%, 122px); height: 96px;
 }
 .enemy-thumb img { flex: none; image-rendering: pixelated; }
-.stock-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(130px,1fr)); gap: 6px; }
-.stock-item { display: flex; flex-direction: column; align-items: center; justify-content: end; text-align: center; padding: 12px 5px; background: #1c211d; border: 1px solid var(--line); text-decoration: none; }
+.stock-grid {
+  --stock-gap: 6px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(8.75rem, (100% - 7 * var(--stock-gap)) / 8)), 1fr));
+  gap: var(--stock-gap);
+}
+.stock-item {
+  display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0;
+  align-items: start; justify-items: center;
+  text-align: center; padding: 12px 4px;
+  background: #1c211d; border: 1px solid var(--line); text-decoration: none;
+}
 .stock-item:hover { border-color: var(--gold); }
-.stock-item b { color: var(--ink); margin-top: 6px; }
-.stock-item small { color: var(--muted); }
+.stock-name { inline-size: 100%; container-type: inline-size; margin-top: 6px; }
+.stock-name b {
+  display: block; color: var(--ink);
+  font-size: clamp(.875rem, 10.75cqi, 1rem); overflow-wrap: break-word;
+}
+.stock-item small { color: var(--muted); max-inline-size: 100%; overflow-wrap: break-word; }
 .shop-detail > p { margin-top: 8px; }
 @media (max-width: 1150px) {
   body:is([data-section="races"],[data-section="classes"]) #choices:not([hidden]) {
@@ -304,7 +326,6 @@ body[data-section="shops"] .chapter { flex: 1 0 auto; white-space: nowrap; text-
     flex-direction: column; text-align: center; padding: 9px 7px; gap: 4px; margin: 0;
   }
   .character-name { text-wrap: balance; }
-  .skill-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
 }
 @media (max-width: 820px) {
   body[data-section="recipes"] #workspace { grid-template-columns: minmax(0,1fr); gap: 10px; }
@@ -331,7 +352,7 @@ body[data-section="shops"] .chapter { flex: 1 0 auto; white-space: nowrap; text-
 }
 @media (max-width: 480px) {
   .item-sort select { font-size: .9rem; }
-  .skill-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  :is(.class-summary,.skill-detail) .facts { grid-template-columns: repeat(auto-fit,minmax(min(100%,9rem),1fr)); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .character,.skill-tile { transition: border-color .15s,background-color .15s; }

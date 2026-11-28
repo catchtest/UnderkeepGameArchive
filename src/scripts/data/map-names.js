@@ -32,7 +32,7 @@ const underkeepMapNames = {
   Under_Abandoned_Cave: ["{{t:maps.names.under_abandoned_cave}}","Abandoned Cave"],
   Underkeep_Cemetery: ["{{t:maps.names.underkeep_cemetery}}","Underkeep Cemetery"],
   Underkeep_Surroundings: ["{{t:maps.names.underkeep_surroundings}}","Roots of Underkeep"],
-  Undertower: ["Underkeep","Underkeep"],
+  Undertower: ["{{t:maps.names.undertower}}","Underkeep"],
   Village_of_Underkeep: ["{{t:maps.names.village_of_underkeep}}","Village of Underkeep"],
   West_Dungeon_1: ["{{t:maps.names.west_dungeon_1}}","Soulforge - Outer Halls"],
   West_Dungeon_2: ["{{t:maps.names.west_dungeon_2}}","The Silent Riddles"],

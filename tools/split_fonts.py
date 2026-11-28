@@ -41,7 +41,7 @@ def write_subset(source, destination, codepoints, options):
         font.save(destination)
 
 
-def split_font(stem, sheet):
+def split_font(stem, sheet, extra_common=()):
     source = sheet.parent / f'{stem}.woff2'
     face_rule = re.compile(r'@font-face\s*\{[^{}]*' + re.escape(source.name) + r'[^{}]*\}')
     text = sheet.read_text(encoding='utf-8')
@@ -53,7 +53,7 @@ def split_font(stem, sheet):
     with TTFont(source) as font:
         supported = set(font.getBestCmap())
     heading_chars = Path(__file__).with_name('guide-font-common.txt').read_text(encoding='utf-8')
-    common = supported & (set(map(ord, heading_chars)) | set(range(32, 127)))
+    common = supported & set(map(ord, heading_chars)).union(range(32, 127), extra_common)
     detail = sorted(supported - common)
     groups = [('common', common)]
     for index in range(DETAIL_SUBSETS):
@@ -84,7 +84,7 @@ if __name__ == '__main__':
     if not sheet.is_file():
         raise RuntimeError('Build the website before splitting its fonts.')
     supported = set()
-    for filename in re.findall(r'url\("([^"?]+)(?:\?[^"]*)?"\)', sheet.read_text(encoding='utf-8')):
+    for filename in re.findall(r'url\("?([\w.-]+\.woff2)(?:\?[^)"\s]*)?"?\)', sheet.read_text(encoding='utf-8')):
         with TTFont(sheet.parent / filename) as font:
             supported.update(font.getBestCmap())
     for code, characters in locale_characters().items():

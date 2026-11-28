@@ -1,4 +1,4 @@
-"""Rebuild the WOFF2s from google/fonts ofl/{notoserif,notoseriftc,notoserifsc}."""
+"""Rebuild the WOFF2s from google/fonts ofl/{notoserif,notoserifjp,notoseriftc,notoserifsc}."""
 
 import argparse
 import shutil
@@ -35,7 +35,8 @@ if __name__ == '__main__':
     parser.add_argument('directory', type=Path, help='Directory containing the original TTFs')
     directory = parser.parse_args().directory
     locales = locale_characters()
-    western = set(range(32, 127)).union(*(chars for code, chars in locales.items() if not code.startswith('zh-')))
+    western = set(range(32, 127)).union(*(chars for code, chars in locales.items()
+                                         if code != 'ja' and not code.startswith('zh-')))
     with TemporaryDirectory() as temp:
         output = Path(temp)
         sheet = output / 'headings.css'
@@ -44,9 +45,10 @@ if __name__ == '__main__':
         sheet.write_text(template.replace('{{western-range}}', unicode_range(latin)), encoding='utf-8', newline='\n')
         supported = latin.copy()
         for code, stem, filename in [('zh-TW', 'noto-serif-tc', 'NotoSerifTC[wght].ttf'),
-                                     ('zh-CN', 'noto-serif-sc', 'NotoSerifSC[wght].ttf')]:
+                                     ('zh-CN', 'noto-serif-sc', 'NotoSerifSC[wght].ttf'),
+                                     ('ja', 'noto-serif-jp', 'NotoSerifJP[wght].ttf')]:
             supported.update(prepare(directory / filename, output / f'{stem}.woff2', western | locales[code]))
-            split_font(stem, sheet)
+            split_font(stem, sheet, range(0x3040, 0x3100) if code == 'ja' else ())
         for code, chars in locales.items():
             if chars - supported:
                 raise ValueError(f'{code} needs more heading glyphs: {unicode_range(chars - supported)}')

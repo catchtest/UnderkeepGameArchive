@@ -1,0 +1,10 @@
+{
+  "maps.points.basilisk_den.l01.detail": "星のメイス、 戦血の強壮剤（レシピ）",
+  "maps.points.basilisk_den.l01.detail.item-links": "[[0,5,\"item_mace_of_stars\"],[7,18,\"item_recipe_potion_heal_and_endurance\"]]",
+  "maps.points.basilisk_den.l02.detail": "錆びたチェインブーツ、錆びたスケイルヘルム",
+  "maps.points.basilisk_den.l02.detail.item-links": "[[0,10,\"item_rusty_chain_boots\"],[11,21,\"item_rusty_scale_helmet\"]]",
+  "maps.points.basilisk_den.l03.detail": "雷醒の水薬、 空のフラスコ、 回復ポーション",
+  "maps.points.basilisk_den.l03.detail.item-links": "[[0,5,\"item_drakkan_potion_unstun\"],[7,13,\"item_empty_flask\"],[15,22,\"item_heal_potion\"]]",
+  "maps.points.basilisk_den.x01.detail": "メカニズムまたはゲームステータスによって決定される",
+  "maps.points.basilisk_den.x01.title": "ピット"
+}

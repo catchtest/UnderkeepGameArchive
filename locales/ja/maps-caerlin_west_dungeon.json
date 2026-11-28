@@ -1,0 +1,14 @@
+{
+  "maps.points.caerlin_west_dungeon.f02.detail": "(14, -59)で祭壇上のを検索します。",
+  "maps.points.caerlin_west_dungeon.f06.detail": "(3, -53) の石棺を操作する。",
+  "maps.points.caerlin_west_dungeon.h01.title": "金貨 × 12",
+  "maps.points.caerlin_west_dungeon.l01.detail": "稲妻の冠、アメジスト、よろめきのメイス",
+  "maps.points.caerlin_west_dungeon.l01.detail.item-links": "[[0,4,\"item_crown_of_lightning\"],[5,10,\"item_diamond_purple\"],[11,19,\"item_mace_stagger\"]]",
+  "maps.points.caerlin_west_dungeon.l02.detail": "亡者の剣士』の登場です。",
+  "maps.points.caerlin_west_dungeon.l03.detail": "登場 フロストラース, 冬の帽子",
+  "maps.points.caerlin_west_dungeon.l03.detail.item-links": "[[12,16,\"item_hat_of_winter\"]]",
+  "maps.points.caerlin_west_dungeon.l04.detail": "塵と骨、頭蓋骨",
+  "maps.points.caerlin_west_dungeon.l04.detail.item-links": "[[0,3,\"item_bones02\"],[4,7,\"item_bones05\"]]",
+  "maps.points.caerlin_west_dungeon.wall-sign.ac_wall_sign_01": "王冠は壊れており、火は消されています。\n髪だけ残っています。",
+  "maps.points.caerlin_west_dungeon.x11.detail": "謎を解いた。"
+}

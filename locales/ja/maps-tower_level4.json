@@ -1,0 +1,21 @@
+{
+  "maps.points.tower_level4.a02.title": "下りる → 塔・第3層",
+  "maps.points.tower_level4.detail": "見慣れた幻影が目の前に形をとる。",
+  "maps.points.tower_level4.dialogue": "「我が友のうち、あれほど忠実な者はいなかった」",
+  "maps.points.tower_level4.dialogue-2": "「卵から、我が育て上げたのだ」",
+  "maps.points.tower_level4.dialogue-3": "「長年、あれは我が傍らにあった」",
+  "maps.points.tower_level4.dialogue-4": "「だが我が魔法をもってしても、竜の本性を飼い慣らすことはできなかった」",
+  "maps.points.tower_level4.dialogue-5": "「ゆえに我は、あれを山へ解き放った」",
+  "maps.points.tower_level4.dialogue-6": "「そこで、あれは最後の鍵を守ることになった」",
+  "maps.points.tower_level4.dialogue-7": "「あれが安らぎを見いだすことを願った…………そして、誰にも煩わされぬことを」",
+  "maps.points.tower_level4.l01.detail": "ケアリンの青い花、 琥珀薔薇 × 3、 深紅塔の実、 月花弁、 陽光花 × 2、 ミミックの心臓",
+  "maps.points.tower_level4.l01.detail.item-links": "[[0,8,\"item_caerlin_blue_flowers\"],[10,14,\"item_flower_amberrose\"],[20,25,\"item_flower_crimsonspire_berries\"],[27,30,\"item_flower_moonpetal\"],[32,35,\"item_flower_solarbloom\"],[41,48,\"item_ingredient_mimic_heart\"]]",
+  "maps.points.tower_level4.l02.detail": "慈悲の羽根、バルドゥランの勲章、特大回復ポーション、忘却のポーション",
+  "maps.points.tower_level4.l02.detail.item-links": "[[0,5,\"item_feather_of_mercy\"],[6,15,\"item_generic_balduran_medail\"],[16,25,\"item_mega_heal_potion\"],[26,34,\"item_respec_potion\"]]",
+  "maps.points.tower_level4.n01.detail": "1 × 1 グリッド",
+  "maps.points.tower_level4.name": "マップ上のドロップポイント",
+  "maps.points.tower_level4.title": "巨大竜の記憶",
+  "maps.points.tower_level4.title-2": "2階に行く → 塔・第5層",
+  "maps.points.tower_level4.w01.detail": "着陸時の向き",
+  "maps.points.tower_level4.wall-sign.tower4_1": "時には前に進む必要があるので、最初に一歩戻らなければなりません。"
+}
