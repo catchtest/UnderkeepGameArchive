@@ -16,14 +16,14 @@ registerUnderkeepMap({
 {"id":1403,"key":"fast_travel_portal","xy":[-13,-29],"code":"W01","title":"{{t:maps.points.west_woods.w01.title}}"},
 {"id":1402,"key":"fast_travel_portal","xy":[-1,15],"code":"W02","title":"{{t:maps.points.west_woods.w02.title}}"},
 {"id":1381,"key":"encounter_lantern_finale","xy":[26,-32],"code":"E01","targets":[[804,["disable"]],[1383,["enable","set_hp"]],[1374,["trigger_event"]]],"sources":[[1380,["toggle"]]],"displayXY":[26,-28]},
-{"id":1376,"key":"encounter_lantern_glade_enter","xy":[26,-29],"code":"E02","sources":[[1377,["toggle"]]],"displayXY":[26,-28]},
+{"id":1376,"key":"encounter_lantern_glade_enter","xy":[26,-29],"code":"E02","triggerTiles":[[26,-28]],"sources":[[1377,["toggle"]]],"displayXY":[26,-28]},
 {"id":1375,"key":"encounter_lantern_glade_interact","xy":[23,-28],"code":"E03","targets":[[1041,["enable"]],[1378,[]],[1374,["disable_interact","trigger_event"]]],"sources":[[1374,["trigger"]]],"displayXY":[24,-28]},
-{"id":1039,"key":"encounter_westwood_enter","xy":[38,-25],"code":"E04","sources":[[1040,["toggle"]]],"displayXY":[37,-27]},
-{"id":1029,"key":"encounter_westwood_dragon_first_meadow","xy":[20,-17],"code":"E05","targets":[[1031,["disable"]],[1030,["disable"]]],"sources":[[1030,["toggle"]],[1031,["toggle"]]]},
+{"id":1039,"key":"encounter_westwood_enter","xy":[38,-25],"code":"E04","triggerTiles":[[37,-27]],"sources":[[1040,["toggle"]]],"displayXY":[37,-27]},
+{"id":1029,"key":"encounter_westwood_dragon_first_meadow","xy":[20,-17],"code":"E05","triggerTiles":[[17,-16],[19,-15]],"targets":[[1031,["disable"]],[1030,["disable"]]],"sources":[[1030,["toggle"]],[1031,["toggle"]]]},
 {"id":1379,"key":"encounter_burned_grave","xy":[32,-16],"code":"E06","targets":[[804,["enable","add_status_effect"]],[1384,["enable"]],[1374,["disable_interact"]]],"sources":[[802,["trigger"]]],"displayXY":[31,-16]},
 {"id":422,"key":"encounter_duskhollow_guard_gate","xy":[1,1],"code":"E07","targets":[[19,["set_hostility","disable"]],[48,["set_sprite_state","set_is_solid","disable"]],[54,["set_sprite_state","set_is_solid","disable"]],[423,["teleport_party_to"]],[425,["teleport_party_to"]],[731,["enable","set_hostility"]]],"sources":[[19,["trigger"]]],"displayXY":[0,3]},
 {"id":462,"key":"encounter_korr_camp","xy":[-14,4],"code":"E08","targets":[[492,["teleport_party_to"]],[491,["enable","disable"]],[493,["enable","disable"]],[488,["disable"]],[487,["disable"]],[494,["trigger_event"]],[495,["enable"]],[474,["set_is_solid"]],[496,["disable"]]],"sources":[[21,["trigger"]]],"displayXY":[-12,4]},
-{"id":1042,"key":"encounter_dwarf_camp_enter","xy":[3,4],"code":"E09","sources":[[1043,["toggle"]]],"displayXY":[2,4]},
+{"id":1042,"key":"encounter_dwarf_camp_enter","xy":[3,4],"code":"E09","triggerTiles":[[2,4]],"sources":[[1043,["toggle"]]],"displayXY":[2,4]},
 {"id":427,"key":"encounter_duskhollow_brenna","xy":[-4,5],"code":"E10","sources":[[537,["trigger"]]],"displayXY":[-3,6],
  "questGuide": [
   ["{{t:guide.mushroom_brew}}", [
@@ -41,7 +41,7 @@ registerUnderkeepMap({
   ]]
  ]},
 {"id":464,"key":"encounter_durok_ruins","xy":[-13,9],"code":"E11","targets":[[28,["disable"]],[20,[]]],"sources":[[20,["trigger"]]],"displayXY":[-11,9]},
-{"id":1319,"key":"encounter_durok_victory","xy":[-17,10],"code":"E12","targets":[[1317,["disable"]],[20,["disable"]],[21,["disable"]],[23,["disable"]],[25,["disable"]],[27,["disable"]],[731,["disable"]],[18,["disable"]],[1320,["disable"]],[1271,["trigger_event"]],[127,["trigger_event"]],[1270,["trigger_event"]],[126,["trigger_event"]],[125,["trigger_event"]],[1354,["trigger_event"]]],"sources":[[1317,["toggle","trigger"]]],"displayXY":[-11,10]},
+{"id":1319,"key":"encounter_durok_victory","xy":[-17,10],"code":"E12","triggerTiles":[[-11,10]],"targets":[[1317,["disable"]],[20,["disable"]],[21,["disable"]],[23,["disable"]],[25,["disable"]],[27,["disable"]],[731,["disable"]],[18,["disable"]],[1320,["disable"]],[1271,["trigger_event"]],[127,["trigger_event"]],[1270,["trigger_event"]],[126,["trigger_event"]],[125,["trigger_event"]],[1354,["trigger_event"]]],"sources":[[1317,["toggle","trigger"]]],"displayXY":[-11,10]},
 {"id":1041,"key":"enemy_lantern_wraith","xy":[24,-28],"code":"B01","detail":{"{{t:common.spawn-condition}}":"{{t:maps.points.west_woods.b01.detail}}"},"targets":[[1374,["disable_interact","trigger_event"]]],"sources":[[1375,["enable"]]]},
 {"id":1383,"key":"enemy_lantern_wraith_finale","xy":[26,-28],"code":"B02","targets":[[1374,["disable_interact","trigger_event"]]],"sources":[[1381,["enable","set_hp"]]]},
 {"id":804,"key":"enemy_lantern_wraith","xy":[31,-17],"code":"B03","detail":{"{{t:common.spawn-condition}}":"{{t:maps.points.west_woods.b03.detail}}"},"targets":[[1374,["disable_interact","trigger_event"]]],"sources":[[1379,["enable","add_status_effect"]],[1381,["disable"]]]},

@@ -134,6 +134,8 @@
   "common.overview": "Overview",
   "common.party": "Party",
   "common.party-enters-tile": "The party enters this tile",
+  "common.party-enters-trigger-tile": "The party enters the tile at {tiles}",
+  "common.party-enters-any-trigger-tile": "The party enters any of these tiles: {tiles}",
   "common.party-or-mechanism-object": "Party or mechanism object",
   "common.passive": "Passive",
   "common.physical-attack": "Physical attack",

@@ -19,7 +19,7 @@ registerUnderkeepMap({
 {"id":300,"key":"dung_metal_stairs_up","xy":[-33,-64],"code":"A04","title":"{{t:maps.points.west_dungeon_1.a04.title}}","detail":{"{{t:common.landing}}":"8, -15","{{t:common.entrance-direction}}":"{{t:common.north}}"},"destination":{"map":"West_Garden","xy":[8,-15],"id":456,"name":"{{t:maps.names.west_garden}}"},"rotation":0,"nativeRotation":0,"directExit":true},
 {"id":299,"key":"dung_metal_stairs_up","xy":[-7,-57],"code":"A05","title":"{{t:maps.points.west_dungeon_1.a03.title}}","detail":{"{{t:common.landing}}":"-6, 0","{{t:common.entrance-direction}}":"{{t:common.west}}"},"destination":{"map":"East_Garden","xy":[-6,0],"id":625,"name":"{{t:maps.names.east_garden}}"},"rotation":270,"nativeRotation":270,"directExit":true},
 {"id":301,"key":"dung_metal_stairs_up","xy":[-31,-50],"code":"A06","title":"{{t:maps.points.west_dungeon_1.a04.title}}","detail":{"{{t:common.landing}}":"23, 6","{{t:common.entrance-direction}}":"{{t:common.east}}"},"destination":{"map":"West_Garden","xy":[23,6],"id":521,"name":"{{t:maps.names.west_garden}}"},"rotation":90,"nativeRotation":90,"directExit":true},
-{"id":289,"key":"encounter_eight_keys","xy":[-1,-75],"code":"E01","targets":[[42,["open"]],[290,["disable"]]],"sources":[[290,["toggle"]]],"displayXY":[-4,-73]},
+{"id":289,"key":"encounter_eight_keys","xy":[-1,-75],"code":"E01","triggerTiles":[[-4,-73]],"targets":[[42,["open"]],[290,["disable"]]],"sources":[[290,["toggle"]]],"displayXY":[-4,-73]},
 {"id":29,"key":"trigger_play_sound_secret","xy":[-8,-76],"code":"S01"},
 {"id":240,"key":"dung_metal_secret_wall","xy":[-8,-76],"code":"S02","sources":[[241,["toggle"]]]},
 {"id":239,"key":"dung_metal_secret_wall","xy":[-8,-75],"code":"S03","sources":[[241,["toggle"]]]},

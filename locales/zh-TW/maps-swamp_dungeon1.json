@@ -9,7 +9,7 @@
   "maps.points.swamp_dungeon1.detail-6": "把咕魯拉的魚扔給它。（持有 咕魯拉的魚）",
   "maps.points.swamp_dungeon1.detail-6.item-links": "[[1,6,\"item_grgla_fish\"],[14,19,\"item_grgla_fish\"]]",
   "maps.points.swamp_dungeon1.detail-7": "那生物從池中升起，盯著無生氣的觸須。",
-  "maps.points.swamp_dungeon1.detail-8": "在（-10, -2）觸發，需擊敗指定敵人",
+  "maps.points.swamp_dungeon1.detail-8": "擊敗戰鬥第一階段的六條觸手。",
   "maps.points.swamp_dungeon1.detail-9": "給它咕魯拉的魚。（持有 咕魯拉的魚）\n扔咕魯拉的魚。（持有 咕魯拉的魚）\n扔一塊虛空碎晶。（持有 虛空碎晶）\n扔一瓶毒藥。（持有 毒藥）\n扔一瓶治療藥水。（持有 治療藥水）\n扔不明酊劑。（持有 不明酊劑）\n扔一朵紅菇。（持有 紅菇）\n扔一瓶鐵膚藥水。（持有 鐵膚藥水）\n扔一份吐司。（持有 地城吐司）",
   "maps.points.swamp_dungeon1.detail-9.item-links": "[[2,7,\"item_grgla_fish\"],[12,17,\"item_grgla_fish\"],[20,25,\"item_grgla_fish\"],[30,35,\"item_grgla_fish\"],[40,44,\"item_voidshard\"],[49,53,\"item_voidshard\"],[58,60,\"item_potion_poison\"],[65,67,\"item_potion_poison\"],[72,76,\"item_heal_potion\"],[81,85,\"item_heal_potion\"],[88,92,\"item_torren_tincture\"],[97,101,\"item_torren_tincture\"],[106,108,\"item_mushroom_red\"],[113,115,\"item_mushroom_red\"],[120,124,\"item_armor_potion\"],[129,133,\"item_armor_potion\"],[136,140,\"item_food_toast\"],[145,149,\"item_food_toast\"]]",
   "maps.points.swamp_dungeon1.detail.item-links": "[[0,4,\"item_drakkan_potion_unstun\"],[5,9,\"item_mana_potion\"],[10,15,\"item_resist_potion\"]]",

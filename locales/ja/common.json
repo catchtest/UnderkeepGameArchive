@@ -134,6 +134,8 @@
   "common.overview": "概要",
   "common.party": "パーティー",
   "common.party-enters-tile": "パーティーがこのマスに入る",
+  "common.party-enters-trigger-tile": "パーティーが {tiles} のマスに入る",
+  "common.party-enters-any-trigger-tile": "パーティーが次のいずれかのマスに入る：{tiles}",
   "common.party-or-mechanism-object": "パーティーまたは仕掛け用の物体",
   "common.passive": "パッシブ",
   "common.physical-attack": "物理攻撃",

@@ -334,7 +334,6 @@
   "maps.points.starting_forest.dialogue-97": "\"Czekaj... Tam coś żyje w środku.\" (Wymagany jest członek partii: Elk, Wykorzystane tylko raz)",
   "maps.points.starting_forest.dialogue-98": "\"Zamiast kombinować, użyj siły i porządnie kopnij kamienie.\" (Potrzeba wojownika, Wykorzystane tylko raz)",
   "maps.points.starting_forest.dialogue-99": "Opcje dialogu (Snake opuściła jaskinię)",
-  "maps.points.starting_forest.e13.detail": "Wywołane przez rozwój poziomu lub linii opowieści",
   "maps.points.starting_forest.f01.detail": "Naciśnij czujnik na (22, -54), wybierz go w \"Merchant in Trouble\" lub sprzedaj go za pomocą specjalnych opcji.",
   "maps.points.starting_forest.f29.detail": "Pęcherzyk z Jadem (20%)",
   "maps.points.starting_forest.f29.detail.item-links": "[[0,17,\"item_venom_sac\"]]",

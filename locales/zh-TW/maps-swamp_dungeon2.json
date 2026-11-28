@@ -1,7 +1,7 @@
 {
   "maps.points.swamp_dungeon2.a01.title": "上樓 → 泥沼之心",
   "maps.points.swamp_dungeon2.detail": "最後一條根被摧毀了，你感覺到某股黑暗的力量消退了。",
-  "maps.points.swamp_dungeon2.detail-2": "在（-7, -14）觸發",
+  "maps.points.swamp_dungeon2.detail-2": "擊敗四條根鬚觸手。",
   "maps.points.swamp_dungeon2.f10.detail": "攻擊（-7, 5）的觸手根。",
   "maps.points.swamp_dungeon2.l02.detail": "解毒藥水 ×2、心泉靈藥、復活藥水",
   "maps.points.swamp_dungeon2.l02.detail.item-links": "[[0,4,\"item_potion_cure_poison\"],[8,12,\"item_potion_heal_and_mana\"],[13,17,\"item_potion_resurrection\"]]",

@@ -22,7 +22,7 @@ registerUnderkeepMap({
    ["{{t:maps.points.village_of_underkeep.e01.quest-guide-7}}","{{t:maps.points.village_of_underkeep.e01.quest-guide-8}}"]
   ]]
  ]},
-{"id":979,"key":"encounter_guy_first_meet","xy":[1,-13],"code":"E02","targets":[[1116,["disable"]]],"sources":[[980,["toggle"]],[1116,["trigger"]]]},
+{"id":979,"key":"encounter_guy_first_meet","xy":[1,-13],"code":"E02","triggerTiles":[[-5,-15]],"targets":[[1116,["disable"]]],"sources":[[980,["toggle"]],[1116,["trigger"]]]},
 {"id":529,"key":"encounter_aldren_first","xy":[11,-12],"code":"E03","targets":[[968,["enable"]],[969,["enable"]],[970,["enable"]],[971,["enable"]],[842,["disable"]],[973,["enable"]]],"sources":[[830,["trigger"]]],"displayXY":[11,-11],
  "questGuide": [
   ["{{t:guide.underkeep_main_quest}}", [
@@ -47,7 +47,7 @@ registerUnderkeepMap({
    ["{{t:maps.points.village_of_underkeep.e01.quest-guide-5}}","{{t:maps.points.village_of_underkeep.e03.quest-guide-20}}"]
   ]]
  ]},
-{"id":715,"key":"encounter_village_welcome","xy":[26,-8],"code":"E04","sources":[[716,["toggle"]]],"displayXY":[27,-7]},
+{"id":715,"key":"encounter_village_welcome","xy":[26,-8],"code":"E04","triggerTiles":[[27,-7]],"sources":[[716,["toggle"]]],"displayXY":[27,-7]},
 {"id":244,"key":"encounter_barlo_first","xy":[2,-4],"code":"E05","targets":[[1044,[]],[1045,[]],[1046,[]],[1047,[]],[1048,[]],[1041,["enable"]]],"sources":[[290,["trigger"]]],"displayXY":[3,-5],
  "questGuide": [
   ["{{t:guide.underkeep_main_quest}}", [
@@ -66,7 +66,7 @@ registerUnderkeepMap({
    ["{{t:maps.points.village_of_underkeep.e01.quest-guide-7}}","{{t:maps.points.village_of_underkeep.e05.quest-guide-8}}"]
   ]]
  ]},
-{"id":717,"key":"encounter_tavern_welcome","xy":[16,-3],"code":"E06","sources":[[718,["toggle"]]],"displayXY":[14,-2]},
+{"id":717,"key":"encounter_tavern_welcome","xy":[16,-3],"code":"E06","triggerTiles":[[14,-2]],"sources":[[718,["toggle"]]],"displayXY":[14,-2]},
 {"id":242,"key":"encounter_ronan_welcome","xy":[8,-2],"code":"E07","sources":[[829,["trigger"]]],"displayXY":[9,-2],"itemLinks":{},
  "questGuide": [
   ["{{t:guide.underkeep_main_quest}}", [

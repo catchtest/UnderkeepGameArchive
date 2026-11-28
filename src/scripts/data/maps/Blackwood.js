@@ -8,7 +8,7 @@ registerUnderkeepMap({
 "markers": [
 {"id":32,"key":"encounter_blackwoods_ruined_hut","xy":[-5,-22],"code":"E01","targets":[[34,["enable"]]],"sources":[[33,["toggle"]]],"displayXY":[-5,-20]},
 {"id":36,"key":"encounter_blackwoods_dead_slime","xy":[-4,-22],"code":"E02","sources":[[34,["trigger"]]],"displayXY":[-5,-21]},
-{"id":62,"key":"encounter_blackwoods_enter","xy":[2,-12],"code":"E03","sources":[[63,["toggle"]]],"displayXY":[1,-12]},
+{"id":62,"key":"encounter_blackwoods_enter","xy":[2,-12],"code":"E03","triggerTiles":[[1,-12]],"sources":[[63,["toggle"]]],"displayXY":[1,-12]},
 {"id":35,"key":"encounter_blackwoods_witch","xy":[-15,-10],"code":"E04","sources":[[60,["toggle"]]],"displayXY":[-13,-5]},
 {"id":34,"key":"ooze_cube_large_nonsplitable_boss","xy":[-5,-21],"code":"B01","targets":[[36,["trigger"]]],"sources":[[32,["enable"]]]},
 {"id":10,"key":"mud_tile","xy":[1,-12],"code":"T01"},

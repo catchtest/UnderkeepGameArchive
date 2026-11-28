@@ -8,7 +8,7 @@
   "maps.points.underkeep_surroundings.detail-11": "操作「机关」（28, -19）",
   "maps.points.underkeep_surroundings.detail-12": "白色羽毛触到坟墓时，风停了。一道柔和的光把它变成了一根慈悲之羽。",
   "maps.points.underkeep_surroundings.detail-12.item-links": "[[0,4,\"item_generic_white_feather\"],[28,32,\"item_feather_of_mercy\"]]",
-  "maps.points.underkeep_surroundings.detail-13": "在（31, -31）触发，需将所需物品放到指定位置",
+  "maps.points.underkeep_surroundings.detail-13": "将白羽毛放在 (29, -31) 的墓上。",
   "maps.points.underkeep_surroundings.detail-14": "直接获得 慈悲之羽",
   "maps.points.underkeep_surroundings.detail-14.item-links": "[[5,9,\"item_feather_of_mercy\"]]",
   "maps.points.underkeep_surroundings.detail-15": "小径尽头是一圈粗糙木栅，围着一座半兽人营地。火光在 削尖的木桩间闪烁。",

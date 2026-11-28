@@ -60,7 +60,6 @@
   "maps.points.mausoleum_3_2.l13.detail": "100% · Scroll of the Fifth Echo\n40% · Ash\n30% · Golden Coins ×1–3\n20% · Broken Bone\n10% · Bone",
   "maps.points.mausoleum_3_2.l13.detail.item-links": "[[7,31,\"item_scroll_riddle_hint2\"],[38,41,\"item_generic_ash\"],[48,60,\"item_coins\"],[72,83,\"item_bones01\"],[90,94,\"item_bones03\"]]",
   "maps.points.mausoleum_3_2.n01.detail": "This arrangement might be worth marking on the map.",
-  "maps.points.mausoleum_3_2.n01.detail-2": "Activated by the relevant source below the grid content.",
   "maps.points.mausoleum_3_2.title": "End of the \"Source Event\"",
   "maps.points.mausoleum_3_2.title-2": "After the war, at the source",
   "maps.points.mausoleum_3_2.title-3": "Ikasarion leaves the team",

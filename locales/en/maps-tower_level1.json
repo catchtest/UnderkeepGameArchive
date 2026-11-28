@@ -5,7 +5,7 @@
   "maps.points.tower_level1.detail": "A pale shimmer gathers in the empty hall, flickering uncertainly before taking the shape of a robed figure.",
   "maps.points.tower_level1.detail-4": "The door closes behind you with a loud noise, and the stone chamber falls into an unnatural darkness. You can hardly see a few steps ahead.",
   "maps.points.tower_level1.detail-6": "The last curtain is pulled aside.",
-  "maps.points.tower_level1.detail-7": "At (3, -20) Trigger condition; the mechanism must be adjusted to the correct position",
+  "maps.points.tower_level1.detail-7": "Open all three curtains at (1, -15), (3, -15), and (5, -15).",
   "maps.points.tower_level1.detail-8": "Step on the sensor at (1, -13) and continue the dark trial's opening scene.",
   "maps.points.tower_level1.dialogue": "A pale shimmer gathers in the empty hall, flickering uncertainly before taking the shape of a robed figure.",
   "maps.points.tower_level1.dialogue-10": "No trap. No mechanism. Nothing hidden.",

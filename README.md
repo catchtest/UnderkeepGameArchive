@@ -13,7 +13,7 @@
 
 ## 本機預覽
 
-在 Windows 雙擊 [preview.bat](preview.bat)，預覽就緒後會自動開啟瀏覽器。也可以在專案目錄執行下列指令，再開啟 [127.0.0.1:8004](http://127.0.0.1:8004/)。預覽只需要 Node.js 22 以上版本，網站由記憶體提供。
+在 Windows 雙擊 [preview.bat](https://github.com/catchtest/UnderkeepGameArchive/blob/main/preview.bat)，預覽就緒後會自動開啟瀏覽器。也可以在專案目錄執行下列指令，再開啟 [127.0.0.1:8004](http://127.0.0.1:8004/)。預覽需要 Node.js 22 以上版本。
 
 ```sh
 node tools/build.mjs --serve
@@ -24,8 +24,6 @@ node tools/build.mjs --serve
 ## 建置與語系
 
 發佈用的靜態檔案輸出至 `dist/`。執行 `node tools/build.mjs` 可產生一般版本。若要產生與 GitHub Pages 相同的壓縮版本，先執行 `npm ci`，再執行 `node tools/build.mjs --minify`。
-
-語系檔案位於 `locales/<語系代碼>/`。頁尾選單依語系代碼排序，繁體中文與簡體中文依序排在最後。日文版的遊戲用語對照民間補丁，本站自行整理的攻略與圖鑑解說參考英文或中文原稿翻譯。
 
 ## 民間翻譯來源
 

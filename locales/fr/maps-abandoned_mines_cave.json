@@ -5,7 +5,7 @@
   "maps.points.abandoned_mines_cave.detail-3": "Votre pied accroche un fil fin tendu en travers du tunnel.",
   "maps.points.abandoned_mines_cave.detail-5": "La troupe n’a pas de voleurs\nMembre de la partie requis : Voleur",
   "maps.points.abandoned_mines_cave.detail-6": "Un claquement sec traverse le tunnel lorsque le fil-piège tendu en travers du passage s'enclenche.",
-  "maps.points.abandoned_mines_cave.detail-7": "À (13, -35) Les ennemis piétinent",
+  "maps.points.abandoned_mines_cave.detail-7": "Un ennemi marche sur la plaque de pression en (13, -35).",
   "maps.points.abandoned_mines_cave.detail-8": "Au fond de la caverne, vous tombez sur une petite mare étrange remplie d'un liquide bleu opaque. Un bleu qui n'existe pas dans la nature, sauf quand quelque chose a très mal tourné. Sa surface n'ondule pas, demeure immobile.",
   "maps.points.abandoned_mines_cave.detail-9": "Interaction avec les étangs dans les grottes (19, -28)",
   "maps.points.abandoned_mines_cave.dialogue": "Ouverture de l’événement (La troupe n’a pas de voleurs)",

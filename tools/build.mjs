@@ -1,4 +1,4 @@
-import { lstat, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { lstat, mkdir, readdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { dirname, extname, join, posix, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +8,7 @@ const start = performance.now();
 const BATCH_SIZE = 32;
 const root = fileURLToPath(new URL('../', import.meta.url));
 const source = join(root, 'src');
+const output = join(root, 'dist');
 const { values } = parseArgs({ options: {
   'default-locale': { type: 'string', default: 'en' },
   minify: { type: 'boolean' },
@@ -18,6 +19,29 @@ const defaultLocale = values['default-locale'];
 const localeRoot = join(root, 'locales');
 const publicRoot = 'https://catchtest.github.io/UnderkeepGameArchive/';
 const esbuild = values.minify ? await import('esbuild') : null;
+const compileCache = join(root, 'node_modules', '.cache', 'underkeep-compile.json');
+const cacheSource = esbuild ? await readIfPresent(compileCache, 'utf8') : undefined;
+let previousCompiles = {};
+try {
+  previousCompiles = JSON.parse(cacheSource ?? '{}') ?? {};
+} catch (error) {
+  if (!(error instanceof SyntaxError)) throw error;
+}
+const nextCompiles = new Map();
+let compiled = 0;
+let reused = 0;
+
+async function readIfPresent(file, encoding) {
+  try {
+    return await readFile(file, encoding);
+  } catch (error) {
+    if (error.code !== 'ENOENT' && error.code !== 'ENOTDIR' && error.code !== 'EISDIR') throw error;
+  }
+}
+
+function digest(content) {
+  return createHash('sha256').update(content).digest('hex');
+}
 
 async function mapBatches(entries, transform) {
   const results = [];
@@ -41,10 +65,24 @@ async function compile(file, text) {
   if (!esbuild) return Buffer.from(text);
   const loader = extname(file).slice(1);
   if (loader !== 'css' && loader !== 'js') return Buffer.from(text);
-  const { code } = await esbuild.transform(text, {
+  const options = {
     loader, sourcefile: file, minify: true, charset: 'utf8', legalComments: 'inline'
-  });
-  return Buffer.from(code);
+  };
+  const input = digest(JSON.stringify([esbuild.version, options, text]));
+  const cached = previousCompiles[file];
+  if (Array.isArray(cached) && cached[0] === input) {
+    const content = await readIfPresent(join(output, file));
+    if (content && digest(content) === cached[1]) {
+      nextCompiles.set(file, cached);
+      reused++;
+      return content;
+    }
+  }
+  const { code } = await esbuild.transform(text, options);
+  const content = Buffer.from(code);
+  nextCompiles.set(file, [input, digest(content)]);
+  compiled++;
+  return content;
 }
 
 function revisionTable(entries) {
@@ -106,7 +144,7 @@ const assetRevisions = new Map();
 const webPath = path => path.split(sep).join('/');
 function addCachedAsset(file, content) {
   files.set(file, content);
-  assetRevisions.set(webPath(file), createHash('sha256').update(content).digest('hex').slice(0, 16));
+  assetRevisions.set(webPath(file), digest(content).slice(0, 16));
 }
 
 const sharedTemplates = new Set(['css/site.css', 'css/map.css', 'css/guide.css', 'css/sheet.css', 'scripts/map-art.js']);
@@ -175,7 +213,7 @@ function footerCredit(locale) {
   const after = markupText(messageFor(locale, 'site.home.credit-after-link', 'index.html'));
   const url = formats.attr(messageFor(locale, 'site.home.translator-url', 'index.html'));
   const lang = languageAttribute(locale.messages.get('site.home.translator-language'));
-  return paragraph + '<a href="' + url + '"' + lang + '>' + translator + '</a>' + after + '</p>';
+  return paragraph + '<a href="' + url + '" target="_blank" rel="noopener noreferrer"' + lang + '>' + translator + '</a>' + after + '</p>';
 }
 
 const flowTextStyles = `
@@ -361,12 +399,21 @@ if (values.serve) {
   servePreview(new Map([...files].map(([file, content]) => [webPath(file), content])), values.open);
 } else {
   await writeOutput();
+  if (esbuild) {
+    const manifest = revisionTable(nextCompiles);
+    if (manifest !== cacheSource) {
+      await mkdir(dirname(compileCache), { recursive: true });
+      const temporary = compileCache + '.' + process.pid + '.tmp';
+      await writeFile(temporary, manifest);
+      await rename(temporary, compileCache);
+    }
+    console.log(`Compiled ${compiled} JS/CSS files, reused ${reused} matching outputs.`);
+  }
   const elapsed = ((performance.now() - start) / 1000).toFixed(1);
   console.log(`Built ${locales.map(locale => locale.code).join(', ')} in dist/ (${files.size} files, ${elapsed}s).`);
 }
 
 async function writeOutput() {
-  const output = join(root, 'dist');
   const previousOutput = await lstat(output).catch(error => {
     if (error.code !== 'ENOENT') throw error;
   });

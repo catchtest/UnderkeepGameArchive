@@ -8,7 +8,7 @@ registerUnderkeepMap({
 "markers": [
 {"id":266,"key":"cave_exit1","xy":[24,-60],"code":"A01","title":"{{t:maps.points.mines_under_forest.a01.title}}","detail":{"{{t:common.landing}}":"25, -60","{{t:common.entrance-direction}}":"{{t:common.east}}"},"destination":{"map":"Starting_forest","xy":[25,-60],"id":121,"name":"{{t:maps.names.starting_forest}}"},"rotation":90,"nativeRotation":90},
 {"id":269,"key":"cave_exit2_up","xy":[37,-34],"code":"A02","title":"{{t:maps.points.abandoned_mines_cave.a01.title}}","detail":{"{{t:common.landing}}":"37, -33","{{t:common.entrance-direction}}":"{{t:common.north}}"},"destination":{"map":"Mines_under_forest","xy":[37,-33],"id":87,"name":"{{t:maps.names.mines_under_forest}}"},"rotation":0,"nativeRotation":0},
-{"id":348,"key":"encounter_rat_king","xy":[38,-47],"code":"E01","targets":[[358,[]],[357,[]],[351,[]],[352,[]],[353,[]],[354,[]],[350,[]],[355,[]],[356,[]],[359,[]],[363,[]],[122,[]],[130,[]],[119,[]],[120,[]],[121,[]]],"sources":[[349,["toggle"]]],"displayXY":[39,-48]},
+{"id":348,"key":"encounter_rat_king","xy":[38,-47],"code":"E01","triggerTiles":[[39,-48]],"targets":[[358,[]],[357,[]],[351,[]],[352,[]],[353,[]],[354,[]],[350,[]],[355,[]],[356,[]],[359,[]],[363,[]],[122,[]],[130,[]],[119,[]],[120,[]],[121,[]]],"sources":[[349,["toggle"]]],"displayXY":[39,-48]},
 {"id":363,"key":"enemy_rat_queen","xy":[40,-45],"code":"B01","sources":[[348,[]],[361,["enable"]]]},
 {"id":231,"key":"cave_secret_wall","xy":[28,-64],"code":"S01"},
 {"id":230,"key":"cave_secret_wall","xy":[31,-63],"code":"S02"},

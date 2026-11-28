@@ -15,7 +15,7 @@ registerUnderkeepMap({
 {"id":14,"key":"tower_teleport","xy":[0,-4],"code":"W03","detail":{"{{t:common.landing}}":"-6, -5","{{t:maps.points.tower_level4.w01.detail}}":"{{t:common.west}}"},"destination":{"map":"Tower_Level4","xy":[-6,-5],"id":null,"name":"{{t:maps.points.tower_level4.name}}"}},
 {"id":29,"key":"tower_teleport","xy":[0,-1],"code":"W04","detail":{"{{t:common.landing}}":"4, 0","{{t:maps.points.tower_level4.w01.detail}}":"{{t:common.south}}"},"destination":{"map":"Tower_Level4","xy":[4,0],"id":null,"name":"{{t:maps.points.tower_level4.name}}"}},
 {"id":22,"key":"tower_teleport","xy":[4,-1],"code":"W05","detail":{"{{t:common.landing}}":"6, -5","{{t:maps.points.tower_level4.w01.detail}}":"{{t:common.east}}"},"destination":{"map":"Tower_Level4","xy":[6,-5],"id":null,"name":"{{t:maps.points.tower_level4.name}}"}},
-{"id":44,"key":"encounter_tower_dragon_memory","xy":[4,-3],"code":"E01","targets":[[46,["enable","disable"]]],"sources":[[45,["toggle"]]],"displayXY":[2,-3]},
+{"id":44,"key":"encounter_tower_dragon_memory","xy":[4,-3],"code":"E01","triggerTiles":[[2,-3]],"targets":[[46,["enable","disable"]]],"sources":[[45,["toggle"]]],"displayXY":[2,-3]},
 {"id":26,"key":"tower_door_stone","xy":[2,-9],"code":"M01","sprite":"mtile_door","rotation":0,"native":"mtile_door","nativeRotation":0},
 {"id":4,"key":"tower_door_stone_symbols2","xy":[0,-7],"code":"M02","sources":[[36,["open"]]]},
 {"id":32,"key":"tower_grate_door_silver","xy":[4,-7],"code":"M03","rotation":90,"nativeRotation":90},
