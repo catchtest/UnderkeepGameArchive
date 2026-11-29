@@ -29,6 +29,7 @@
   "maps.points.starting_forest.detail-32": "まだ敵が生きています(大ネズミ年)\n敵敗(大ネズミ)",
   "maps.points.starting_forest.detail-33": "転倒物 商人の鍵 位置 (20, -56)",
   "maps.points.starting_forest.detail-33.item-links": "[[4,8,\"item_trader_key_iron\"]]",
+  "maps.points.starting_forest.trader-key-acquire": "大ネズミを4匹すべて倒してから、商人に話しかける。",
   "maps.points.starting_forest.detail-34": "暗がりを抜けると、森の小さな空き地に出た。だが開けた場所に出ても安堵はない。引き裂かれた幌、砕けた木材、散乱した木箱があたり一面に転がっている。かつて商人の荷馬車だったものの、なれの果てだ。",
   "maps.points.starting_forest.detail-36": "切羽詰まった悲鳴に導かれ、森の開けた場所に出る。ぼろぼろの木の荷車の上に商人が立ち、巨大なネズミどもに取り囲まれている。",
   "maps.points.starting_forest.detail-39": "すぐ先に隠された落とし穴を見つけた。飛び越えてみるか？",
