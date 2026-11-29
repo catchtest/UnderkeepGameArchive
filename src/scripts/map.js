@@ -546,14 +546,17 @@ function mountUnderkeepAtlas(signal, loadDetails) {
   function pointDetails(point) {
     const triggerField = '{{t:common.trigger-condition|sq}}';
     if (point.questGuide) return { [triggerField]: point.detail[triggerField] };
+    const methodField = '{{t:common.acquire-method|sq}}';
+    const defeatDrop = point.detail[methodField] === '{{t:common.defeat-to-drop|sq}}';
     const groundPickup = point.type === 'item' && point.detail['{{t:common.available-items|sq}}'] === point.title;
     const repeatedHint = point.detail['{{t:common.interaction-hint|sq}}'] && point.detail['{{t:common.interaction-hint|sq}}'] === point.detail['{{t:common.post-interaction-hint|sq}}'];
     const landing = /^(-?\d+),\s*(-?\d+)$/.exec(point.detail['{{t:common.landing|sq}}'] ?? '');
     const [triggerTile] = point.triggerTiles ?? [];
     const [x, y] = plot(point);
     const showTriggerCoordinates = triggerTile && (point.triggerTiles.length > 1 || triggerTile[0] !== x || triggerTile[1] !== y);
-    if (!groundPickup && !repeatedHint && !landing && !showTriggerCoordinates) return point.detail;
-    const details = groundPickup ? { {{t:common.acquire-method|key}}: '{{t:common.ground-pickup|sq}}', ...point.detail } : { ...point.detail };
+    if (!groundPickup && !repeatedHint && !landing && !showTriggerCoordinates && !defeatDrop) return point.detail;
+    const details = groundPickup ? { [methodField]: '{{t:common.ground-pickup|sq}}', ...point.detail } : { ...point.detail };
+    if (defeatDrop) delete details[methodField];
     if (showTriggerCoordinates) {
       const [, ...requirements] = details[triggerField].split('\n');
       const positions = point.triggerTiles.map(underkeepCoordinates).join('{{t:common.punctuation.list-separator|sq}}');
@@ -807,13 +810,22 @@ function mountUnderkeepAtlas(signal, loadDetails) {
       plot(p)[0] === selected.xy[0] && plot(p)[1] === selected.xy[1]));
     cell.sort((a, b) => Number(b.id === selected.id) - Number(a.id === selected.id));
     heading.textContent = '{{t:maps.ui.render-selection-3|sq}} ' + underkeepCoordinates(selected.xy) + (cell.length ? '' : ' {{t:maps.ui.render-selection-4|sq}}');
+    const xpField = '{{t:common.xp-value|sq}}';
+    const lootField = '{{t:common.loot|sq}}';
     for (const point of cell) {
       const card = underkeepElement('article', undefined, 'selection-card');
       const title = underkeepElement('h3');
       appendPointTitle(title, point);
       card.append(title);
       const facts = underkeepElement('dl');
-      for (const [key, value] of Object.entries(pointDetails(point))) {
+      const details = pointDetails(point);
+      const fields = Object.keys(details);
+      if (details[xpField] && details[lootField]) {
+        fields.splice(fields.indexOf(lootField), 1);
+        fields.splice(fields.indexOf(xpField) + 1, 0, lootField);
+      }
+      for (const key of fields) {
+        const value = details[key];
         if (!value) continue;
         const description = underkeepElement('dd');
         description.append(detailContent(point, key, value));
