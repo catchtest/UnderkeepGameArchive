@@ -106,7 +106,7 @@ registerUnderkeepMap({
 {"id":731,"key":"enemy_mushroom","xy":[43,39],"code":"F31"},
 {"id":732,"key":"enemy_mushroom","xy":[43,39],"code":"F32"},
 {"id":729,"key":"enemy_mushroom","xy":[47,39],"code":"F33"},
-{"id":425,"key":"enemy_skeleton","xy":[33,40],"code":"F34","detail":{"{{t:common.xp-value}}":"70"},"detailOrder":["{{t:common.xp-value}}","{{t:common.acquire-method}}"]},
+{"id":425,"key":"enemy_skeleton","xy":[33,40],"code":"F34","detail":{"{{t:common.xp-value}}":"70"},"detailOrder":["{{t:common.loot}}","{{t:common.xp-value}}","{{t:common.acquire-method}}"]},
 {"id":427,"key":"enemy_skeleton_archer","xy":[33,40],"code":"F35"},
 {"id":730,"key":"enemy_mushroom","xy":[45,40],"code":"F36"},
 {"id":726,"key":"enemy_mushroom","xy":[50,40],"code":"F37"},

@@ -92,7 +92,7 @@ registerUnderkeepMap({
 {"id":106,"key":"enemy_giant_caverat","xy":[30,-55],"code":"F12"},
 {"id":128,"key":"enemy_giant_caverat","xy":[32,-55],"code":"F13"},
 {"id":129,"key":"enemy_giant_caverat","xy":[32,-55],"code":"F14"},
-{"id":105,"key":"enemy_giant_caverat","xy":[38,-55],"code":"F15","detail":{"{{t:common.loot}}":"{{t:guide.item_key_iron_moss}}","{{t:common.acquire-method}}":"{{t:common.enemy-or-interaction-drop}}"},"detailOrder":["{{t:common.loot}}","{{t:common.xp-value}}","{{t:common.acquire-method}}"],"itemLinks":{"{{t:common.loot}}":[[0,{{t:guide.item_key_iron_moss|length}},"item_key_iron_moss"]]}},
+{"id":105,"key":"enemy_giant_caverat","xy":[38,-55],"code":"F15","detail":{"{{t:common.loot}}":"{{t:guide.item_key_iron_moss}}","{{t:common.acquire-method}}":"{{t:common.defeat-to-drop}}"},"detailOrder":["{{t:common.loot}}","{{t:common.xp-value}}","{{t:common.acquire-method}}"],"itemLinks":{"{{t:common.loot}}":[[0,{{t:guide.item_key_iron_moss|length}},"item_key_iron_moss"]]}},
 {"id":113,"key":"enemy_giant_caverat","xy":[34,-54],"code":"F16"},
 {"id":109,"key":"enemy_giant_caverat","xy":[25,-53],"code":"F17"},
 {"id":110,"key":"enemy_giant_caverat","xy":[25,-53],"code":"F18"},

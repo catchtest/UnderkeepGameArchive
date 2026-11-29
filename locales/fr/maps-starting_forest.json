@@ -29,6 +29,7 @@
   "maps.points.starting_forest.detail-32": "Des ennemis survivent toujours (Rat géant)\nEnnemi vaincu (Rat géant)",
   "maps.points.starting_forest.detail-33": "Chute Clé du marchand Emplacement (20, -56)",
   "maps.points.starting_forest.detail-33.item-links": "[[6,21,\"item_trader_key_iron\"]]",
+  "maps.points.starting_forest.trader-key-acquire": "Battez les quatre rats géants, puis parlez au marchand.",
   "maps.points.starting_forest.detail-34": "Vous émergez de l'obscurité dans une petite clairière forestière. Mais il n'y a aucun soulagement dans l'air libre. Toile déchirée, bois éclaté, caisses éparpillées - tout ce qu'il reste de ce qui devait autrefois être la charrette d'un marchand.",
   "maps.points.starting_forest.detail-36": "Alors que vous traversez la forêt dense, les échos lointains d'un cri terrifié déchirent le bruissement des feuilles. En avançant, vous débouchez dans une petite clairière où un marchand solitaire se tient sur un chariot branlant et usé par le temps.",
   "maps.points.starting_forest.detail-39": "Vous repérez une fosse dissimulée juste devant vous. Tentez-vous de la sauter ?",

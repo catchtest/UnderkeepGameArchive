@@ -29,6 +29,7 @@
   "maps.points.starting_forest.detail-32": "There are still enemies alive (Giant Rat)\nEnemy defeated (Giant Rat)",
   "maps.points.starting_forest.detail-33": "Fallen objects Trader Key Location (20, -56)",
   "maps.points.starting_forest.detail-33.item-links": "[[15,25,\"item_trader_key_iron\"]]",
+  "maps.points.starting_forest.trader-key-acquire": "Defeat all four Giant Rats, then talk to the merchant.",
   "maps.points.starting_forest.detail-34": "You emerge from the darkness into a small forest clearing. But there is no relief in the open air. Shredded canvas, splintered wood, and scattered crates lie strewn across. All that remains of what must have once been a merchant's wagon.",
   "maps.points.starting_forest.detail-36": "A desperate scream draws you toward a clearing. A trader stands atop a battered wooden cart, surrounded by oversized rats.",
   "maps.points.starting_forest.detail-39": "You spot a hidden pit just ahead. Do you attempt to jump it?",
