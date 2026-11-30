@@ -115,7 +115,7 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
   const searchIndex = new WeakMap();
   function searchable(r) {
     if (!searchIndex.has(r)) {
-      const fields = [r.name, r.english, r.group, r.intro, r.notes, ...r.facts.flat(), ...(r.hiddenEffects || []),
+      const fields = [r.name, r.group, r.intro, r.notes, ...r.facts.flat(), ...(r.hiddenEffects || []),
         ...(r.steps || []), ...(r.ingredients || []).flat(), ...(r.table || []).flat()];
       if (r.attacks) {
         fields.push(...r.resist.flat(), ...r.abilities,
@@ -128,7 +128,7 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
       for (const [how, mid, id] of r.uses || []) fields.push(how, mid && placeLabel(mid, id).join(''));
       for (const [id, methods] of r.enemyDrops || []) {
         const enemy = enemiesById.get(id);
-        fields.push('{{t:common.enemy-drop|sq}}', enemy.name, enemy.english, ...methods);
+        fields.push('{{t:common.enemy-drop|sq}}', enemy.name, ...methods);
       }
       searchIndex.set(r, fields.join(' ').toLocaleLowerCase());
     }
@@ -197,7 +197,7 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
     const grids = new Map();
     for (const effect of allEffects) {
       const {group, race} = effect;
-      const text = [effect.name, effect.english, group, race?.name, effect.rare ? '{{t:guide.ui.show-traits|sq}}' : '', ...effect.effects].join(' ').toLocaleLowerCase();
+      const text = [effect.name, group, race?.name, effect.rare ? '{{t:guide.ui.show-traits|sq}}' : '', ...effect.effects].join(' ').toLocaleLowerCase();
       if (!terms.every(term => text.includes(term))) continue;
       if (!grids.has(group)) {
         const panel = node('section', undefined, 'panel');

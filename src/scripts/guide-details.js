@@ -180,7 +180,7 @@ const guideDetails = (() => {
   }
 
   function placeLabel(mid, id, omitTitle) {
-    const [name] = underkeepMapNames[mid];
+    const name = underkeepMapNames[mid];
     if (Array.isArray(id)) return [name, underkeepCoordinates(id)];
     const [title, xy] = guide.mapPoints[mid][id];
     return [title === omitTitle ? name : name + ' · ' + title, underkeepCoordinates(xy)];
