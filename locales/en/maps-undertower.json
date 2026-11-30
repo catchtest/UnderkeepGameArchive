@@ -107,7 +107,7 @@
   "maps.points.undertower.dialogue-99": "\"Remarkable...\"",
   "maps.points.undertower.e01.detail": "The tile at (14, -19) activates when the party or an enemy steps on it, or when an item or another object holds it down.",
   "maps.points.undertower.f01.detail": "In \"Torren Malik's Final Meeting,\" this individual is mentioned, but the level information does not specify his appearance conditions.",
-  "maps.points.undertower.f02.detail": "In \"Torren Malik's Final Meeting,\" choosing \"Enough. Die\" or \"That's it\" will advance the dialogue to the start of the battle.",
+  "maps.points.undertower.f02.detail": "During the final conversation with Torren Malik, choose “Enough. Die.” or “This ends here.” to start the fight.",
   "maps.points.undertower.title": "Torren Malik's final encounter",
   "maps.points.undertower.title-2": "Branch that kills Torren",
   "maps.points.undertower.title-3": "Branch that pushes Torren into the teleporter",

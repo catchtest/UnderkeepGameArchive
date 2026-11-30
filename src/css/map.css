@@ -93,6 +93,7 @@ h2 { font-size: 18px; font-weight: 650; }
   --drawer-width: min(390px, 44vw);
   min-width: 0; min-height: 0; position: relative; overflow: hidden; background: #201d19;
 }
+.map-canvas { display: contents; }
 .stage:has(#layers-drawer:not([hidden])) { --drawer-width: 344px; }
 .stage svg { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
 .stage svg.dragging { cursor: grabbing; }
@@ -235,13 +236,21 @@ h2 { font-size: 18px; font-weight: 650; }
 .npc-quests li + li { margin-top: 4px; }
 .npc-quests li strong { color: var(--accent-text); }
 @media (max-width: 600px) {
+  #view { position: relative; grid-template-columns: minmax(0, 1fr); }
   .top { padding: 6px; gap: 6px; }
   .drawer-toggle { padding-inline: 6px; }
-  .drawer { inset: auto 0 0; width: 100%; height: 50%; }
-  #layers-drawer { bottom: 0; height: auto; max-height: 50%; }
-  .layer-button { min-height: 44px; padding-inline: 4px; gap: 4px; }
-  .stage:has(.drawer:not([hidden])) .tools { right: 9px; }
-  .stage:has(.drawer:not([hidden])) .map-status { top: 9px; left: 8px; bottom: auto; }
+  .stage { position: static; overflow: visible; }
+  .map-canvas { display: block; position: relative; overflow: hidden; height: 100%; }
+  #view:has(.drawer:not([hidden])) > .top,
+  .stage:has(.drawer:not([hidden])) > .map-canvas { visibility: hidden; }
+  .drawer { inset: 0; width: auto; }
+  #layers-drawer { bottom: 0; }
+  :is(#maps-title, #layers-title, #details-title) { flex-shrink: 1; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+  .drawer .panel-heading :is(.text-button, .overview-toggle) {
+    flex: 0 1 auto; min-width: 0; max-width: 60%; white-space: normal; overflow-wrap: anywhere;
+  }
+  .drawer .panel-heading .close-button { flex: none; }
+  .layer-button { min-height: 44px; padding-inline: 10px; gap: 9px; white-space: normal; overflow-wrap: anywhere; }
 }
 
 .overview-toggle {

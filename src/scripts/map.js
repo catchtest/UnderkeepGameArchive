@@ -68,6 +68,7 @@ function mountUnderkeepAtlas(signal, loadDetails) {
   let hoveredCell = '';
   let wheelTime = -Infinity;
   const stage = byId('stage');
+  const narrowMap = window.matchMedia('(max-width: 600px)');
   const tooltip = byId('map-tip');
   const drawers = {
     maps: { panel: byId('maps-drawer'), toggle: byId('maps-toggle'), focus: byId('map-query') },
@@ -900,10 +901,8 @@ function mountUnderkeepAtlas(signal, loadDetails) {
   function visibleMapArea() {
     const { bounds } = metrics();
     const panel = drawers[openDrawer]?.panel.getBoundingClientRect();
-    if (!panel) return { width: bounds.width, height: bounds.height, dx: 0, dy: 0 };
-    if (panel.width >= bounds.width - 1) {
-      const height = Math.max(1, panel.top - bounds.top);
-      return { width: bounds.width, height, dx: 0, dy: (height - bounds.height) / 2 };
+    if (!panel || narrowMap.matches) {
+      return { width: bounds.width, height: bounds.height, dx: 0, dy: 0 };
     }
     const width = Math.max(1, bounds.width - panel.width);
     const dx = openDrawer === 'maps' ? panel.width / 2 : -panel.width / 2;
@@ -1037,6 +1036,10 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     renderSelection();
   });
   byId('map-query').addEventListener('input', renderCatalog);
+  byId('catalog').addEventListener('click', event => {
+    if (narrowMap.matches && event.target.closest('.map-link') && event.button === 0 &&
+        !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) setDrawer(null, true);
+  });
   bindUnderkeepSearch(byId('map-query'), signal, () => setDrawer('maps'));
   byId('locate-selection').addEventListener('click', () => {
     setDrawer(null, true);
@@ -1050,7 +1053,7 @@ function mountUnderkeepAtlas(signal, loadDetails) {
   }
   stage.addEventListener('contextmenu', event => event.preventDefault());
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && openDrawer && !document.querySelector('#view dialog[open]')) {
+    if (event.key === 'Escape' && !event.defaultPrevented && openDrawer && !document.querySelector('#view dialog[open]')) {
       event.preventDefault();
       setDrawer(null, true);
     }

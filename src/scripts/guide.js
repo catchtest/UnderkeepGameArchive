@@ -271,8 +271,13 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
       ? guide.races.map(race => [race.name, ...startingRanges(race, r)])
       : guide.classes.map(job => [job.name, ...startingRanges(r, job)]);
     const panel = node('section', undefined, 'panel starting-ranges');
-    panel.append(node('h3', '{{t:guide.ui.show-character-panels|sq}}'.replace('{group}', () => group)), table([[group, ...labels, '{{t:guide.ui.show-character-panels-3|sq}}', '{{t:guide.human.facts-2|sq}}'], ...rows]),
-      node('p', '{{t:guide.ui.show-character-panels-4|sq}}', 'range-note'));
+    const title = node('h3', '{{t:guide.ui.show-character-panels|sq}}'.replace('{group}', () => group));
+    title.id = 'starting-ranges-title';
+    const ranges = table([[group, ...labels, '{{t:guide.ui.show-character-panels-3|sq}}', '{{t:guide.human.facts-2|sq}}'], ...rows]);
+    ranges.tabIndex = 0;
+    ranges.setAttribute('role', 'region');
+    ranges.setAttribute('aria-labelledby', title.id);
+    panel.append(title, ranges, node('p', '{{t:guide.ui.show-character-panels-4|sq}}', 'range-note'));
     const side = node('div', undefined, 'character-side');
     side.append(panel, otherPanel);
     article.replaceChildren(bio, side);
