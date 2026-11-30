@@ -1,7 +1,14 @@
 'use strict';
 
 const underkeepSiteName = document.title;
-const underkeepSharedAssets = new URL('../{{site:assets}}', document.currentScript.src).href;
+const underkeepSiteConfig = {{site:config}};
+const underkeepSharedAssets = new URL('{{site:root-path}}', document.currentScript.src).href;
+const underkeepScriptFactories = new Map();
+{{site:script-bindings}}
+
+function unpackUnderkeepTranslations(data) {
+  return Array.isArray(data) ? data : data.refs.map(index => data.values[index]);
+}
 
 function underkeepCoordinates([x, y]) {
   return '(' + x + ', ' + y + ')';
@@ -45,7 +52,7 @@ function underkeepXp(value, withUnit = true) {
   const amount = typeof value === 'number' ? value.toLocaleString('{{t:site.number-locale|sq}}') : String(value);
   span.className = 'choice-xp';
   if (withUnit) {
-    const format = '{{site:xp-amount}}';
+    const format = underkeepSiteConfig.xpAmount;
     if (format === '{n} XP') span.lang = 'en';
     span.textContent = format.replace('{n}', () => amount.replace(/^\+/, ''));
   } else {
@@ -72,9 +79,9 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
 }
 
 (() => {
-  const scriptUrl = new URL(document.currentScript.src);
-  const bundle = new URL('../', scriptUrl);
-  const bundleRevisions = {{site:bundle-revisions}};
+  const bundle = new URL(underkeepSiteConfig.locale + '/', underkeepSharedAssets);
+  const bundleRevisions = underkeepSiteConfig.revisions;
+  const sharedScriptRevisions = {{site:shared-script-revisions}};
   const styleRevisions = {
     'map.css': '{{rev:css/map.css}}',
     'guide.css': '{{rev:css/guide.css}}',
@@ -215,11 +222,38 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
     return new URL(file + '?v=' + bundleRevisions[file], bundle);
   }
 
-  function loadScript(file, url = assetUrl('scripts/' + file)) {
+  function appendScript(url) {
+    const script = document.createElement('script');
+    script.src = url;
+    return appendResource(script);
+  }
+
+  async function loadScriptAsset(file, url) {
+    const path = 'scripts/' + file;
+    const sharedRevision = sharedScriptRevisions[path];
+    if (url || !sharedRevision) {
+      await appendScript(url ?? assetUrl(path));
+      return;
+    }
+    const sharedUrl = new URL(path + '?v=' + sharedRevision, underkeepSharedAssets);
+    const shared = underkeepScriptFactories.has(path) ? undefined : appendScript(sharedUrl);
+    const dataPath = path.replace(/\.js$/, '.json');
+    if (!bundleRevisions[dataPath]) {
+      await shared;
+      underkeepScriptFactories.get(path)?.([]);
+      return;
+    }
+    const [response] = await Promise.all([fetch(assetUrl(dataPath)), shared]);
+    if (!response.ok) throw new Error('Unable to load ' + response.url);
+    const translations = unpackUnderkeepTranslations(await response.json());
+    const initialize = underkeepScriptFactories.get(path);
+    if (!initialize) throw new Error('Unable to initialize ' + sharedUrl);
+    initialize(translations);
+  }
+
+  function loadScript(file, url) {
     if (!scripts.has(file)) {
-      const script = document.createElement('script');
-      script.src = url;
-      scripts.set(file, appendResource(script).catch(error => {
+      scripts.set(file, loadScriptAsset(file, url).catch(error => {
         scripts.delete(file);
         throw error;
       }));

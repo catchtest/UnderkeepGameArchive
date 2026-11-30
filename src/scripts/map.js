@@ -291,12 +291,12 @@ function mountUnderkeepAtlas(signal, loadDetails) {
       const maps = group.maps.filter(id => !dungeonEntrance.has(id)).flatMap(id =>
         id === openDungeon ? [id, ...(atlas.dungeons[id] || [])] : [id]);
       const matched = maps.filter(id => {
-        return [id, ...underkeepMapNames[id], group.name].join(' ').toLocaleLowerCase().includes(needle);
+        return [id, underkeepMapNames[id], group.name].join(' ').toLocaleLowerCase().includes(needle);
       });
       if (!matched.length) continue;
       section.append(underkeepElement('h3', group.name));
       for (const id of matched) {
-        const [name] = underkeepMapNames[id];
+        const name = underkeepMapNames[id];
         const link = underkeepElement('a', name, 'map-link');
         if (dungeonEntrance.has(id)) link.classList.add('submap');
         link.href = '#' + id;
@@ -968,7 +968,7 @@ function mountUnderkeepAtlas(signal, loadDetails) {
       byId('map-query').value = '';
     }
     selected = null;
-    const [name] = underkeepMapNames[current.id];
+    const name = underkeepMapNames[current.id];
     byId('map-title').textContent = name;
     byId('map-title').title = name;
     byId('coords').textContent = '—';
@@ -1165,7 +1165,7 @@ function mountUnderkeepOverview({ byId, atlas, dungeonEntrance, draw, setDrawer 
     let widthNeeded = chart.viewBox.baseVal.width;
     const routeLayer = draw('g', {}, chart);
     for (const [id, [originalX, y]] of Object.entries(positions).sort((a, b) => a[1][0] - b[1][0])) {
-      const [name] = underkeepMapNames[id];
+      const name = underkeepMapNames[id];
       const hub = neighbors.get(id).size >= 3;
       const link = draw('a', { href: '#' + id,
         class: 'overview-node' + (hub ? ' hub' : ''),

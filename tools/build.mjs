@@ -18,7 +18,11 @@ const { values } = parseArgs({ options: {
 const defaultLocale = values['default-locale'];
 const localeRoot = join(root, 'locales');
 const publicRoot = 'https://catchtest.github.io/UnderkeepGameArchive/';
-const esbuild = values.minify ? await import('esbuild') : null;
+const optimizerUrl = new URL('./pool-strings.mjs', import.meta.url);
+const [esbuild, stringOptimizer, optimizerSource, scriptLocalizer] = values.minify ? await Promise.all([
+  import('esbuild'), import(optimizerUrl), readFile(optimizerUrl), import('./localized-scripts.mjs')
+]) : [];
+const optimizerRevision = optimizerSource && digest(optimizerSource);
 const compileCache = join(root, 'node_modules', '.cache', 'underkeep-compile.json');
 const cacheSource = esbuild ? await readIfPresent(compileCache, 'utf8') : undefined;
 let previousCompiles = {};
@@ -68,7 +72,8 @@ async function compile(file, text) {
   const options = {
     loader, sourcefile: file, minify: true, charset: 'utf8', legalComments: 'inline'
   };
-  const input = digest(JSON.stringify([esbuild.version, options, text]));
+  const signature = loader === 'js' ? [stringOptimizer.parserVersion, optimizerRevision] : null;
+  const input = digest(JSON.stringify([esbuild.version, options, signature, text]));
   const cached = previousCompiles[file];
   if (Array.isArray(cached) && cached[0] === input) {
     const content = await readIfPresent(join(output, file));
@@ -79,7 +84,7 @@ async function compile(file, text) {
     }
   }
   const { code } = await esbuild.transform(text, options);
-  const content = Buffer.from(code);
+  const content = Buffer.from(loader === 'js' ? stringOptimizer.poolStrings(code) : code);
   nextCompiles.set(file, [input, digest(content)]);
   compiled++;
   return content;
@@ -329,11 +334,9 @@ function render(text, file, locale, menu, directory = locale.code) {
   });
   if (/\{\{t:/.test(result)) throw new Error(`Invalid locale reference in ${file}`);
   const content = result.replaceAll('{{site:assets}}', directory ? '../' : '')
-    .replaceAll('{{site:bundle}}', directory ? '' : locale.code + '/')
     .replace('{{site:alternate-links}}', alternateLinks)
     .replace('{{site:language-menu}}', () => menu)
     .replace('{{site:footer-credit}}', () => footerCredit(locale))
-    .replace('{{site:xp-amount}}', () => singleQuoted(locale.messages.get('site.xp-amount') ?? '{n} XP'))
     .replace('{{site:map-image-revisions}}', () => mapImageRevisions)
     .replace(/\{\{rev:([\w./-]+)\}\}/g, (_, asset) => {
       const revision = assetRevisions.get(asset) ?? assetRevisions.get(locale.code + '/' + asset);
@@ -344,6 +347,15 @@ function render(text, file, locale, menu, directory = locale.code) {
 }
 
 const siteScript = join('scripts', 'site.js');
+const sitePath = webPath(siteScript);
+const scriptBindings = {
+  'scripts/data/map-names.js': ['underkeepMapNames'],
+  'scripts/data/map-puzzles.js': ['underkeepMapPuzzles'],
+  'scripts/guide-details.js': ['guideDetails'],
+  'scripts/guide.js': ['mountUnderkeepGuide', 'underkeepGuideSection'],
+  'scripts/map.js': ['mountUnderkeepAtlas', 'registerUnderkeepMap', 'underkeepMapId', 'underkeepMaps',
+    'underkeepLockedChestLootRule', 'underkeepUrnLoot']
+};
 const sourceByPath = new Map(sourceFiles);
 const indexTemplate = sourceByPath.get('index.html');
 const cacheWorker = sourceByPath.get('shared-cache.js');
@@ -354,6 +366,17 @@ sourceByPath.delete(siteScript);
 
 const localizedTemplates = [];
 const sharedAssets = [];
+const splitScripts = [];
+const translationPath = path => path.replace(/\.js$/, '.json');
+function separateScript(template, path) {
+  return scriptLocalizer.separateTranslations(template, path, locales, (locale, key, type) => {
+    const value = messageFor(locale, key, path);
+    if (type === 'json') return JSON.parse(value);
+    if (type === 'length') return value.length;
+    return type === 're' ? formats.re(value) : value;
+  });
+}
+
 for (const [relativePath, text] of sourceByPath) {
   const path = webPath(relativePath);
   if (sharedTemplates.has(path)) {
@@ -366,9 +389,21 @@ for (const [relativePath, text] of sourceByPath) {
     }
   } else {
     const template = path.startsWith('scripts/data/guide/')
-      ? text.replace(/"(images\/[\w./-]+\.webp)"/g, (_, asset) => `"${asset}?v={{rev:${asset}}}"`)
+      ? text.replace(/"english":"(?:[^"\\]|\\.)*",/g, '')
+        .replace(/"(images\/[\w./-]+\.webp)"/g, (_, asset) => `"${asset}?v={{rev:${asset}}}"`)
       : text;
-    localizedTemplates.push([relativePath, template]);
+    if (esbuild && extname(path) === '.js') {
+      const { script, translations } = separateScript(template, path);
+      const shared = translations || scriptBindings[path]
+        ? scriptLocalizer.scriptFactory(script, path, scriptBindings[path]) : script;
+      sharedAssets.push([relativePath, render(shared, relativePath, rootLocale, '', '')]);
+      splitScripts.push(path);
+      translations?.forEach((data, index) => {
+        addCachedAsset(join(locales[index].code, translationPath(path)), Buffer.from(JSON.stringify(data)));
+      });
+    } else {
+      localizedTemplates.push([relativePath, template]);
+    }
   }
 }
 
@@ -379,17 +414,60 @@ await mapBatches([...sharedAssets, ...localizedAssets], async ([file, text]) => 
   addCachedAsset(file, await compile(file, text));
 });
 
-const localizedPaths = localizedTemplates.map(([file]) => webPath(file)).sort();
-await Promise.all(locales.map(async locale => {
-  const bundleRevisions = JSON.stringify(Object.fromEntries(localizedPaths.map(path =>
-    [path, assetRevisions.get(locale.code + '/' + path)])));
-  const file = join(locale.code, siteScript);
-  const script = render(bundleTemplate, siteScript, locale, '')
-    .replace('{{site:bundle-revisions}}', () => bundleRevisions);
-  addCachedAsset(file, await compile(file, script));
-  files.set(join(locale.code, 'index.html'), Buffer.from(render(indexTemplate, 'index.html', locale, languageMenu(locale, locale.code))));
+const localizedPaths = localizedTemplates.map(([file]) => webPath(file));
+let siteTranslations;
+if (esbuild) {
+  const bindingMarker = '/* underkeep site bindings */';
+  const source = bundleTemplate
+    .replace('{{site:config}}', "JSON.parse(document.getElementById('underkeep-site-config').textContent)")
+    .replace('{{site:root-path}}', '../')
+    .replace('{{site:script-bindings}}', bindingMarker)
+    .replace('{{site:shared-script-revisions}}', () => revisionTable(splitScripts.map(path => [path, assetRevisions.get(path)])));
+  const { script, translations } = separateScript(source, sitePath);
+  siteTranslations = translations;
+  const bindings = 'let ' + Object.values(scriptBindings).flat().join(',') + ';\n' +
+    'const ' + scriptLocalizer.localeValuesBinding + ' = unpackUnderkeepTranslations(underkeepSiteConfig.translations ?? []);';
+  const shared = render(script.replace(bindingMarker, () => bindings), siteScript, rootLocale, '', '');
+  addCachedAsset(siteScript, await compile(siteScript, shared));
+}
+
+function indexFor(locale, directory, script, config) {
+  const revision = assetRevisions.get(script);
+  const src = posix.relative(directory, script) + '?v=' + revision;
+  const settings = esbuild
+    ? '<script id="underkeep-site-config" type="application/json">' +
+      JSON.stringify(config).replaceAll('<', '\\u003c') + '</script>\n'
+    : '';
+  const bootstrap = settings + '<script defer src="' + src + '"></script>';
+  const page = render(indexTemplate, 'index.html', locale, languageMenu(locale, directory), directory);
+  return Buffer.from(page.replace('{{site:bootstrap}}', () => bootstrap));
+}
+
+await Promise.all(locales.map(async (locale, index) => {
+  const entries = localizedPaths.map(path => [path, assetRevisions.get(locale.code + '/' + path)]);
+  for (const path of splitScripts) {
+    const translated = translationPath(path);
+    const revision = assetRevisions.get(locale.code + '/' + translated);
+    if (revision) entries.push([translated, revision]);
+  }
+  const config = {
+    locale: locale.code,
+    xpAmount: locale.messages.get('site.xp-amount') ?? '{n} XP',
+    revisions: Object.fromEntries(entries),
+    translations: siteTranslations?.[index]
+  };
+  const scriptPath = esbuild ? sitePath : locale.code + '/' + sitePath;
+  if (!esbuild) {
+    const script = render(bundleTemplate, siteScript, locale, '')
+      .replace('{{site:config}}', () => JSON.stringify(config))
+      .replace('{{site:root-path}}', '../../')
+      .replace('{{site:script-bindings}}', '')
+      .replace('{{site:shared-script-revisions}}', '{}');
+    addCachedAsset(join(locale.code, siteScript), await compile(scriptPath, script));
+  }
+  files.set(join(locale.code, 'index.html'), indexFor(locale, locale.code, scriptPath, config));
+  if (locale === rootLocale) files.set('index.html', indexFor(locale, '', scriptPath, config));
 }));
-files.set('index.html', Buffer.from(render(indexTemplate, 'index.html', rootLocale, languageMenu(rootLocale, ''), '')));
 files.set('shared-cache.js', await compile('shared-cache.js', cacheWorker.replace('{{site:asset-revisions}}', () => revisionTable(assetRevisions))));
 const verificationFile = 'google2bb38367b58a7b42.html';
 files.set(verificationFile, await readFile(join(root, verificationFile)));
