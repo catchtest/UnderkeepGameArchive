@@ -6,16 +6,18 @@
   </button>
 </header>
 <main class="stage" id="stage" aria-labelledby="map-title" tabindex="-1">
-  <svg id="map-svg" xmlns="http://www.w3.org/2000/svg" aria-labelledby="map-title" preserveAspectRatio="none"></svg>
-  <div class="tools">
-    <div class="zoom-group" role="group" aria-label="{{t:maps.ui.zoom|attr}}">
-      <button type="button" id="zoom-in" aria-label="{{t:maps.ui.zoom-in|attr}}" title="{{t:maps.ui.zoom-in|attr}}">+</button>
-      <button type="button" id="zoom-out" aria-label="{{t:maps.ui.zoom-out|attr}}" title="{{t:maps.ui.zoom-out|attr}}">−</button>
+  <div class="map-canvas">
+    <svg id="map-svg" xmlns="http://www.w3.org/2000/svg" aria-labelledby="map-title" preserveAspectRatio="none"></svg>
+    <div class="tools">
+      <div class="zoom-group" role="group" aria-label="{{t:maps.ui.zoom|attr}}">
+        <button type="button" id="zoom-in" aria-label="{{t:maps.ui.zoom-in|attr}}" title="{{t:maps.ui.zoom-in|attr}}">+</button>
+        <button type="button" id="zoom-out" aria-label="{{t:maps.ui.zoom-out|attr}}" title="{{t:maps.ui.zoom-out|attr}}">−</button>
+      </div>
+      <button type="button" id="zoom-fit" aria-label="{{t:maps.ui.zoom-fit|attr}}" title="{{t:maps.ui.zoom-fit|attr}}">⤢</button>
     </div>
-    <button type="button" id="zoom-fit" aria-label="{{t:maps.ui.zoom-fit|attr}}" title="{{t:maps.ui.zoom-fit|attr}}">⤢</button>
+    <div class="map-status"><span id="coords"></span><span id="scale"></span></div>
+    <div id="map-tip" class="map-tip" role="group" aria-label="{{t:maps.ui.tile-hint|attr}}" hidden></div>
   </div>
-  <div class="map-status"><span id="coords"></span><span id="scale"></span></div>
-  <div id="map-tip" class="map-tip" role="group" aria-label="{{t:maps.ui.tile-hint|attr}}" hidden></div>
   <nav id="maps-drawer" class="drawer drawer-start" aria-labelledby="maps-title" hidden>
     <div class="panel-heading">
       <h2 id="maps-title">{{t:maps.ui.locations}}</h2>

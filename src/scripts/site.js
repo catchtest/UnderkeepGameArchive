@@ -94,7 +94,10 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
   const mapLink = document.getElementById('to-map');
   const homeLink = document.querySelector('a.brand');
   const language = document.getElementById('site-language');
-  const guideLinks = document.querySelectorAll('#sections a[data-title]');
+  const sections = document.getElementById('sections');
+  const sectionsToggle = document.getElementById('sections-toggle');
+  const mast = sections.parentElement;
+  const guideLinks = sections.querySelectorAll('a[data-title]');
   const homeContent = [...view.children];
   const mapNames = 'data/map-names.js';
   const sheetStyle = 'sheet.css';
@@ -112,6 +115,58 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
   let refreshView;
   let navigation = 0;
   let pendingUrl;
+
+  function sectionsOpen() {
+    return sectionsToggle.getAttribute('aria-expanded') === 'true';
+  }
+
+  function closeSections(restoreFocus = false) {
+    if (!sectionsOpen()) return;
+    sectionsToggle.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) sectionsToggle.focus({ preventScroll: true });
+  }
+
+  sectionsToggle.addEventListener('click', () => {
+    sectionsToggle.setAttribute('aria-expanded', String(!sectionsOpen()));
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!sections.contains(event.target) && !sectionsToggle.contains(event.target)) closeSections();
+  });
+  mast.addEventListener('focusout', event => {
+    if (!mast.contains(event.relatedTarget)) closeSections();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || event.defaultPrevented || !sectionsOpen()) return;
+    event.preventDefault();
+    closeSections(true);
+  });
+  // Measure the inline links even while the disclosure is closed or displayed as a grid.
+  const sectionsMeasure = sections.cloneNode(true);
+  sectionsMeasure.removeAttribute('id');
+  for (const link of sectionsMeasure.querySelectorAll('[id]')) link.removeAttribute('id');
+  sectionsMeasure.classList.add('sections-measure');
+  sectionsMeasure.inert = true;
+  mast.append(sectionsMeasure);
+
+  function fitSections() {
+    const gap = parseFloat(getComputedStyle(mast).columnGap);
+    const requiredWidth = homeLink.getBoundingClientRect().width + gap + sectionsMeasure.getBoundingClientRect().width;
+    const compact = requiredWidth > mast.getBoundingClientRect().width;
+    if (compact === !sectionsToggle.hidden) return;
+
+    const focused = document.activeElement;
+    closeSections();
+    sectionsToggle.hidden = !compact;
+    if (compact && sections.contains(focused)) sectionsToggle.focus({ preventScroll: true });
+    if (!compact && focused === sectionsToggle) {
+      (sections.querySelector('[aria-current]') || sections.firstElementChild).focus({ preventScroll: true });
+    }
+  }
+
+  fitSections();
+  const sectionsResize = new ResizeObserver(fitSections);
+  sectionsResize.observe(mast);
+  sectionsResize.observe(sectionsMeasure);
 
   if (language) {
     const url = new URL(location.href);
@@ -450,6 +505,7 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
     const url = new URL(anchor.href);
     const page = routePage(url);
     if (!page) return;
+    if (sections.contains(anchor)) closeSections(true);
     if (sameView(url, page)) {
       if (pendingUrl !== url.href) cancelNavigation();
       return;
