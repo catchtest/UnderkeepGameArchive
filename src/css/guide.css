@@ -70,6 +70,26 @@ tbody tr:nth-child(even) { background: #ffffff04; }
 body:is([data-section="races"],[data-section="classes"]) #detail { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); align-items: start; gap: 18px; }
 .character-side { display: grid; gap: 18px; min-width: 0; }
 .character-side > .panel > h3,.skill-detail .entry-heading h3 { margin: 0 0 12px; font: 700 clamp(1.25rem,1.9vw,1.65rem)/1.3 var(--serif); color: var(--heading); }
+.starting-ranges .table-scroll { scrollbar-width: thin; scrollbar-color: #887956 #211f18; }
+.starting-ranges .table-scroll:focus-visible { outline-offset: -2px; }
+.starting-ranges table { border-collapse: separate; border-spacing: 0; }
+.starting-ranges thead { color: #e2c794; }
+.starting-ranges thead th {
+  background: #36372d; border-bottom-color: #796745;
+  font-size: .875rem; line-height: 1.3; white-space: nowrap;
+}
+.starting-ranges thead th:last-child {
+  min-width: 11ch; white-space: normal; overflow-wrap: normal; hyphens: none; text-wrap: balance;
+}
+.starting-ranges thead th:last-child:lang(ja,zh) { min-width: 0; white-space: nowrap; }
+.starting-ranges tr > :not(:first-child) { text-align: center; }
+.starting-ranges tr > th:first-child {
+  position: sticky; inset-inline-start: 0; z-index: 1;
+  border-inline-end: 1px solid #514c40;
+}
+.starting-ranges tbody tr { background: #252821; }
+.starting-ranges tbody tr:nth-child(even) { background: #292b25; }
+.starting-ranges tbody th:first-child { background: inherit; min-width: 8ch; hyphens: none; overflow-wrap: normal; }
 .range-note { margin-top: 10px; color: var(--muted); font-size: .95rem; }
 .race-bio,.class-summary,.character-side > .panel {
   align-self: stretch; border-top-color: #9f895d;

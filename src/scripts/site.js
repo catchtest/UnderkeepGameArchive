@@ -96,6 +96,7 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
   const language = document.getElementById('site-language');
   const sections = document.getElementById('sections');
   const sectionsToggle = document.getElementById('sections-toggle');
+  const mast = sections.parentElement;
   const guideLinks = sections.querySelectorAll('a[data-title]');
   const homeContent = [...view.children];
   const mapNames = 'data/map-names.js';
@@ -128,19 +129,44 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
   sectionsToggle.addEventListener('click', () => {
     sectionsToggle.setAttribute('aria-expanded', String(!sectionsOpen()));
   });
-  matchMedia('(max-width: 740px)').addEventListener('change', () => closeSections());
   document.addEventListener('pointerdown', event => {
     if (!sections.contains(event.target) && !sectionsToggle.contains(event.target)) closeSections();
   });
-  sectionsToggle.parentElement.addEventListener('focusout', event => {
-    if (!sectionsToggle.parentElement.contains(event.relatedTarget)) closeSections();
+  mast.addEventListener('focusout', event => {
+    if (!mast.contains(event.relatedTarget)) closeSections();
   });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || event.defaultPrevented || !sectionsOpen()) return;
     event.preventDefault();
     closeSections(true);
   });
-  sectionsToggle.hidden = false;
+  // Measure the inline links even while the disclosure is closed or displayed as a grid.
+  const sectionsMeasure = sections.cloneNode(true);
+  sectionsMeasure.removeAttribute('id');
+  for (const link of sectionsMeasure.querySelectorAll('[id]')) link.removeAttribute('id');
+  sectionsMeasure.classList.add('sections-measure');
+  sectionsMeasure.inert = true;
+  mast.append(sectionsMeasure);
+
+  function fitSections() {
+    const gap = parseFloat(getComputedStyle(mast).columnGap);
+    const requiredWidth = homeLink.getBoundingClientRect().width + gap + sectionsMeasure.getBoundingClientRect().width;
+    const compact = requiredWidth > mast.getBoundingClientRect().width;
+    if (compact === !sectionsToggle.hidden) return;
+
+    const focused = document.activeElement;
+    closeSections();
+    sectionsToggle.hidden = !compact;
+    if (compact && sections.contains(focused)) sectionsToggle.focus({ preventScroll: true });
+    if (!compact && focused === sectionsToggle) {
+      (sections.querySelector('[aria-current]') || sections.firstElementChild).focus({ preventScroll: true });
+    }
+  }
+
+  fitSections();
+  const sectionsResize = new ResizeObserver(fitSections);
+  sectionsResize.observe(mast);
+  sectionsResize.observe(sectionsMeasure);
 
   if (language) {
     const url = new URL(location.href);

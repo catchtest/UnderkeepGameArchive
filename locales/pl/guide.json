@@ -654,7 +654,7 @@
   "guide.ui.render-route-3": "Szukaj · {group}",
   "guide.ui.show-character-panels": "Atrybuty początkowe · {group}",
   "guide.ui.show-character-panels-2": "Właściwości początkowe",
-  "guide.ui.show-character-panels-3": "Całkowita wartość właściwości",
+  "guide.ui.show-character-panels-3": "Suma",
   "guide.ui.show-character-panels-4": "Ta tabela wyklucza właściwości odmiany Otchłanieca.",
   "guide.ui.show-class": "Umiejętności · {name}",
   "guide.ui.show-class-2": "Efekty na poszczególne poziomy",

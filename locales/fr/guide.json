@@ -654,7 +654,7 @@
   "guide.ui.render-route-3": "Rechercher · {group}",
   "guide.ui.show-character-panels": "Attributs de départ · {group}",
   "guide.ui.show-character-panels-2": "Propriétés de départ",
-  "guide.ui.show-character-panels-3": "Valeur totale des propriétés",
+  "guide.ui.show-character-panels-3": "Total",
   "guide.ui.show-character-panels-4": "Cette table exclut les caractéristiques variantes du Corbeau.",
   "guide.ui.show-class": "Compétences · {name}",
   "guide.ui.show-class-2": "Effets de chaque niveau",

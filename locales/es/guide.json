@@ -654,7 +654,7 @@
   "guide.ui.render-route-3": "Buscar · {group}",
   "guide.ui.show-character-panels": "Atributos iniciales · {group}",
   "guide.ui.show-character-panels-2": "Atributos iniciales",
-  "guide.ui.show-character-panels-3": "Valor total de los atributos",
+  "guide.ui.show-character-panels-3": "Total",
   "guide.ui.show-character-panels-4": "Esta tabla excluye las características de variación del Cuervo.",
   "guide.ui.show-class": "Habilidades · {name}",
   "guide.ui.show-class-2": "Efectos de cada nivel",
