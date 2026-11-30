@@ -250,7 +250,7 @@ h2 { font-size: 18px; font-weight: 650; }
     flex: 0 1 auto; min-width: 0; max-width: 60%; white-space: normal; overflow-wrap: anywhere;
   }
   .drawer .panel-heading .close-button { flex: none; }
-  .layer-button { min-height: 44px; padding-inline: 4px; gap: 4px; }
+  .layer-button { min-height: 44px; padding-inline: 10px; gap: 9px; white-space: normal; overflow-wrap: anywhere; }
 }
 
 .overview-toggle {

@@ -273,7 +273,9 @@ body:is([data-section="items"],[data-section="recipes"],[data-section="shops"]) 
 .guide-search .search-key { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: #cecac0; pointer-events: none; }
 #item-query::placeholder { color: #cecac0; }
 body:is([data-section="items"],[data-section="enemies"],[data-section="quests"],[data-section="traits"]) .guide-search { display: block; }
-body[data-section="items"] #choices { flex-wrap: wrap; }
+body[data-section="items"] #choices:not([hidden]) {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100% / 3, 8rem), 1fr)); grid-auto-rows: 1fr;
+}
 .item-controls:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 16px; }
 .item-sort { display: flex; align-items: center; gap: 8px; margin-inline-start: auto; max-width: 100%; white-space: nowrap; color: var(--muted); }
 .item-sort select { width: 10rem; }
@@ -281,7 +283,10 @@ body[data-section="items"] #choices { flex-wrap: wrap; }
 #item-subtypes a { padding: 3px 12px; border: 1px solid transparent; color: var(--muted); text-decoration: none; }
 #item-subtypes a:hover { color: var(--ink); }
 #item-subtypes a[aria-current] { border-bottom-color: var(--link); color: var(--link); }
-body[data-section="items"] .chapter { flex: 1 0 auto; padding: 7px 14px; text-align: center; }
+body[data-section="items"] #choices > .chapter {
+  display: grid; place-items: center; min-width: 0; min-height: 44px; padding: 6px 8px;
+  line-height: 1.35; text-align: center; text-wrap: balance; hyphens: auto; overflow-wrap: anywhere;
+}
 body[data-section="items"] .chapter[aria-current] { background: #423c2d; border-color: #bc9c5f; }
 .catalog-grid { grid-template-columns: repeat(auto-fill,minmax(min(100%,100px),1fr)); grid-auto-rows: 1fr; gap: 6px; }
 .catalog-grid .item-tile { display: grid; grid-template-rows: 72px auto; justify-items: center; justify-content: stretch; align-items: start; font-size: 14px; }

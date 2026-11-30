@@ -81,25 +81,25 @@ body { margin: 0; width: 100vw; overflow-x: clip; }
 #sections-toggle[aria-expanded="true"] .sections-icon::after { transform: rotate(-45deg); }
 
 #sections-toggle:not([hidden]) + #sections {
-  position: absolute; inset-block-start: calc(100% + 3px); inset-inline-end: 0;
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
-  align-content: start; gap: 5px; width: min(100%, 24rem);
+  position: absolute; inset-block-start: 100%; inset-inline-end: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start; gap: 4px; width: min(100%, 22rem);
   max-height: calc(100dvh - var(--mast-height) - 8px); padding: 6px;
   overflow: auto; overscroll-behavior: contain;
-  border: solid #605039; border-width: 9px 10px 11px;
-  border-image: url("{{site:assets}}../images/face-frame.webp?v={{rev:images/face-frame.webp}}") 9 10 11 round;
-  background: linear-gradient(155deg, #24261e, #141713 76%);
-  box-shadow: 0 12px 28px #000b; image-rendering: pixelated;
+  border: 1px solid #514938; border-radius: 6px; background: #171b17; box-shadow: 0 6px 18px #0008;
 }
 #sections-toggle[aria-expanded="false"]:not([hidden]) + #sections { display: none; }
 #sections-toggle:not([hidden]) + #sections a {
-  min-height: 44px; padding: 5px 10px;
-  border: 1px solid #494235; background: linear-gradient(#2b2c23, #20231b); color: #ded2bc;
-  font-size: .9375rem;
+  min-height: 42px; padding: 5px 8px;
+  color: #b1afa7; background: transparent; box-shadow: none;
+  font-size: clamp(.875rem,3.8vw,1rem); white-space: normal; overflow-wrap: anywhere;
 }
 #sections-toggle:not([hidden]) + #sections a:hover,
 #sections-toggle:not([hidden]) + #sections a[aria-current] {
-  border-color: #a6824c; background: linear-gradient(#413523, #2b281e); color: #f6d897;
+  color: #c9b694;
+}
+#sections-toggle:not([hidden]) + #sections a[aria-current] {
+  box-shadow: inset 0 -2px #cb9f50;
 }
 
 body:not([data-page="map"]) { display: flex; flex-direction: column; min-height: 100svh; }

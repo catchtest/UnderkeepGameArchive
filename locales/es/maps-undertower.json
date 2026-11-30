@@ -107,7 +107,7 @@
   "maps.points.undertower.dialogue-99": "\"Notable...\"",
   "maps.points.undertower.e01.detail": "La casilla en (14, -19) se activa si la pisa el grupo o un enemigo, o si un objeto del inventario u otro objeto la mantiene presionada.",
   "maps.points.undertower.f01.detail": "En \"La reunión final de Toren Malik\", se menciona a este individuo, pero la información de nivel no especifica sus condiciones de apariencia.",
-  "maps.points.undertower.f02.detail": "En el \"Encuentro Final de Toren Malik\", elegir \"Cada, muere\" o \"Eso es todo\" avanzará el diálogo hasta el comienzo de la batalla.",
+  "maps.points.undertower.f02.detail": "Durante la última conversación con Torren Malik, elige «Basta. Muere.» o «Esto termina aquí.» para iniciar el combate.",
   "maps.points.undertower.title": "El último encuentro de Torren Malik",
   "maps.points.undertower.title-2": "La rama que mata a Torren",
   "maps.points.undertower.title-3": "La rama que empuja a Torren en el teletransportador",
