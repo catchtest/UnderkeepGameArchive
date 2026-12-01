@@ -1,6 +1,6 @@
 {
   "guide.animal": "動物",
-  "guide.animal.effects": "標示動物敵人。麋鹿的「獸衛」及「凱爾林的祝福」提供的對動物護甲，在對抗這類敵人時生效。",
+  "guide.animal.effects": "標示動物敵人。麋鹿的「野獸守護」及「凱爾林的祝福」提供的對動物護甲，在對抗這類敵人時生效。",
   "guide.archer": "遊俠",
   "guide.archer-skill_arcane_flight": "符文箭",
   "guide.archer-skill_arcane_flight.intro": "使射出的投射物隨機附加元素傷害（火焰、冰霜、或雷電）。",
@@ -684,7 +684,7 @@
   "guide.underkeep_keys.steps-3": "回高塔門逐一嵌入四片符文，開啟高塔入口。",
   "guide.underkeep_main_quest": "深堡的低語",
   "guide.underkeep_main_quest.group": "主線",
-  "guide.underkeep_main_quest.note": "交出啤酒或付 10 金幣得 10 經驗值。說出杜洛克的身分或石錘氏族得 40 經驗值。矮人辨認守衛還可先得 20 經驗值。",
+  "guide.underkeep_main_quest.note": "交出啤酒或付 10 金幣得 10 經驗值。答出杜洛克是祭司或說出石鎚氏族得 40 經驗值。矮人辨認守衛還可先得 20 經驗值。",
   "guide.underkeep_main_quest.note-2": "與「高塔的封印」共用；查看門鎖的額外 40 經驗值列於該任務。",
   "guide.underkeep_main_quest.note-3": "戰鬥經驗。",
   "guide.underkeep_main_quest.sources": "接取／觸發",
