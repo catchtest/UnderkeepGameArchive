@@ -3,7 +3,7 @@
   "maps.points.mausoleum.a02.title": "Go downstairs → Cells of the Forgotten",
   "maps.points.mausoleum.a04.title": "Go downstairs → Chambers of Endless Sleep",
   "maps.points.mausoleum.detail": "You step into a chamber disturbingly orderly compared to the rest of the mausoleum. A table covered in scrolls, a bed tucked against the wall, and a dusty library stand in eerie contrast to the surrounding decay.",
-  "maps.points.mausoleum.detail-11": "Holding the Scroll of Binding, operate the pentagram magic circle at (10, -16). As long as the magic circle is not broken, select \"Try to read that book,\" then select \"Complete the ritual. Summon Iksarion.\"",
+  "maps.points.mausoleum.detail-11": "With the Scroll of Binding, interact with the pentagram at (10, -16). If the circle is intact, choose “Try to read the Book.” and then “Complete the Ritual. Summon Ixarion.”",
   "maps.points.mausoleum.detail-12": "Golden Key of Maltherion, Crimson Ring, Staff of Ice Crystals, Golden Coins ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,24,\"item_key_hc1_gold\"],[26,38,\"item_crimson_ring\"],[40,61,\"item_staff_of_ice_crystals\"],[63,75,\"item_coins\"]]",
   "maps.points.mausoleum.detail-3": "The demon collapses into a heap of smoke and cinders. For a heartbeat it seems gone. Then its voice rises again, softer, coiled with reluctant respect.",
@@ -116,8 +116,8 @@
   "maps.points.mausoleum.l32.detail.item-links": "[[0,12,\"item_coins\"],[17,27,\"item_food_ration\"],[29,46,\"item_heal_potion\"]]",
   "maps.points.mausoleum.n01.detail": "The doors close behind you with a heavy thud. A cold shimmer passes across the stone, and the way back is gone.",
   "maps.points.mausoleum.title": "Tomb gate",
-  "maps.points.mausoleum.title-2": "Pentagram and Ixalion",
-  "maps.points.mausoleum.title-3": "Ixalion's death branch",
+  "maps.points.mausoleum.title-2": "The pentagram and Ixarion",
+  "maps.points.mausoleum.title-3": "Ixarion’s death",
   "maps.points.mausoleum.title-4": "Malcerion's first appearance",
   "maps.points.mausoleum.wall-sign.skeleton_riddle_01": "Dressed in Bones, Guarding the Path\nSoul with Blood Stains, It does not kill.\nCast into shape by the circular ring, Scarlet ties are used for binding,\nThe location of the blood mark, There is peace there."
 }

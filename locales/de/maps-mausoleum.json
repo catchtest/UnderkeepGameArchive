@@ -3,7 +3,7 @@
   "maps.points.mausoleum.a02.title": "Geh nach unten . → Die Zellen der Vergessenen",
   "maps.points.mausoleum.a04.title": "Geh nach unten . → Kammern des endlosen Schlafs",
   "maps.points.mausoleum.detail": "Ihr betretet eine Kammer, die im Vergleich zum Rest des Mausoleums von einer beunruhigenden Ordnung ist. Ein Tisch voller Schriftrollen, ein an die Wand geschmiegtes Bett und eine staubige Bibliothek stehen in unheimlichem Kontrast zu dem Verfall ringsum.",
-  "maps.points.mausoleum.detail-11": "Halten Sie die Schriftrolle der Bindung und betätigen Sie den Magiekreis des Pentagramms mit (10, -16). Solange der Magiekreis nicht gebrochen ist, wählen Sie \"Versuchen Sie, dieses Buch zu lesen\", dann wählen Sie \"Füllen Sie das Ritual.",
+  "maps.points.mausoleum.detail-11": "Untersuche mit der Schriftrolle der Bindung das Pentagramm bei (10, -16). Wenn der Kreis intakt ist, wähle „Versuchen, das Buch zu lesen.“ und dann „Das Ritual vollenden. Ixarion beschwören.“",
   "maps.points.mausoleum.detail-12": "Goldener Schlüssel von Maltherion, Karmesin-Ring, Stab der Eiskristalle, Goldmünzen ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,33,\"item_key_hc1_gold\"],[35,48,\"item_crimson_ring\"],[50,71,\"item_staff_of_ice_crystals\"],[73,83,\"item_coins\"]]",
   "maps.points.mausoleum.detail-3": "Der Dämon bricht in einen Haufen aus Rauch und Asche zusammen. Für eine kurze Weile scheint er verschwunden zu sein. Dann erhebt sich seine Stimme erneut - leiser, voller widerwilligem Respekt.",
@@ -116,8 +116,8 @@
   "maps.points.mausoleum.l32.detail.item-links": "[[0,10,\"item_coins\"],[15,27,\"item_food_ration\"],[29,38,\"item_heal_potion\"]]",
   "maps.points.mausoleum.n01.detail": "Die Türen schließen sich mit einem schweren, dumpfen Krachen hinter euch. Ein kaltes Schimmern gleitet über das Gestein, und der Weg zurück ist versperrt.",
   "maps.points.mausoleum.title": "Das Grabtor",
-  "maps.points.mausoleum.title-2": "Pentagramm und Ixalion",
-  "maps.points.mausoleum.title-3": "Der Todeszweig von Ixalion",
+  "maps.points.mausoleum.title-2": "Das Pentagramm und Ixarion",
+  "maps.points.mausoleum.title-3": "Ixarions Tod",
   "maps.points.mausoleum.title-4": "Malcerions erstes Auftritt",
   "maps.points.mausoleum.wall-sign.skeleton_riddle_01": "In Knochen gekleidet, Der Weg bewachen\nSeele mit Blutflecken, Es tötet nicht.\nGeformt durch den kreisförmigen Ring, Die scharlachroten Krawatten werden zur Bindung verwendet,\nDer Ort der Blutspuren, Es gibt Frieden dort."
 }

@@ -1,7 +1,7 @@
 {
   "maps.points.mausoleum_3_2.detail": "The stone was dripping with red light. The air stood still, carrying a smell of rust; it was heavy and sour.",
   "maps.points.mausoleum_3_2.detail-3": "As you approach the end of the corridor, Ixarion twists in the air above you.",
-  "maps.points.mausoleum_3_2.detail-5": "ixarion is with me\nixarion is not with me",
+  "maps.points.mausoleum_3_2.detail-5": "Ixarion is in the party\nIxarion is not in the party",
   "maps.points.mausoleum_3_2.detail-6": "KILLLLLLLLLL.....",
   "maps.points.mausoleum_3_2.detail-7": "Controls “The Source? ” (5, 0)",
   "maps.points.mausoleum_3_2.detail-8": "There are still enemies alive (Blood Golem)\nEnemy defeated (Blood Golem)",
@@ -62,7 +62,7 @@
   "maps.points.mausoleum_3_2.n01.detail": "This arrangement might be worth marking on the map.",
   "maps.points.mausoleum_3_2.title": "End of the \"Source Event\"",
   "maps.points.mausoleum_3_2.title-2": "After the war, at the source",
-  "maps.points.mausoleum_3_2.title-3": "Ikasarion leaves the team",
+  "maps.points.mausoleum_3_2.title-3": "Ixarion leaves the party",
   "maps.points.mausoleum_3_2.title-4": "Entering the deepest part of the tomb",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_01": "Before rocks and stars appear, I stood alone.\nLight up that solitary flame.",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_02": "Four silent guards stand at the doorposts.\nLight up those four flames."

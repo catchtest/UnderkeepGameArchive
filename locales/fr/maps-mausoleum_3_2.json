@@ -1,7 +1,7 @@
 {
   "maps.points.mausoleum_3_2.detail": "La pierre est humide et brille d’un rouge lumineux. L’air est immobile, chargé d’une odeur de rouille ; l’atmosphère est lourde et acide.",
   "maps.points.mausoleum_3_2.detail-3": "Alors que vous approchez de la fin du couloir, Ixarion se tord dans l'air au-dessus de vous.",
-  "maps.points.mausoleum_3_2.detail-5": "ixarion est présent\nixarion n’est pas présent",
+  "maps.points.mausoleum_3_2.detail-5": "Ixarion est dans le groupe\nIxarion n’est pas dans le groupe",
   "maps.points.mausoleum_3_2.detail-6": "TUERRRRRRR.....",
   "maps.points.mausoleum_3_2.detail-7": "Contrôles “La Source ?” (5, 0)",
   "maps.points.mausoleum_3_2.detail-8": "Des ennemis survivent toujours (Golem de sang)\nEnnemi vaincu (Golem de sang)",
@@ -62,7 +62,7 @@
   "maps.points.mausoleum_3_2.n01.detail": "Cet agencement mérite peut-être d'être indiqué sur la carte.",
   "maps.points.mausoleum_3_2.title": "Fin de l’événement source",
   "maps.points.mausoleum_3_2.title-2": "Source après la guerre",
-  "maps.points.mausoleum_3_2.title-3": "Ik-Saion quitte le groupe",
+  "maps.points.mausoleum_3_2.title-3": "Ixarion quitte le groupe",
   "maps.points.mausoleum_3_2.title-4": "Entrez dans le plus profond des tombes",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_01": "Avant que les rochers et les étoiles ne apparaissent…, Je me tiens seul.\nJ’allume cette flamme solitaire.",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_02": "Quatre gardiens silencieux gardent le seuil de la porte.\nJ’allume ces quatre flammes."

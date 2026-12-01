@@ -1,7 +1,7 @@
 {
   "maps.points.mausoleum_3_2.detail": "その石は赤信号で滴り落ちていた。さびた匂いを浮かべて、空気はじっと立っていた。重く酸っぱかった。",
   "maps.points.mausoleum_3_2.detail-3": "回廊の終わりに近づくと、イクサリオンが頭上で身をよじる。",
-  "maps.points.mausoleum_3_2.detail-5": "イザリオンが私と一緒に\nイザリオンは私と一緒にいない",
+  "maps.points.mausoleum_3_2.detail-5": "イクサリオンがパーティーにいる\nイクサリオンがパーティーにいない",
   "maps.points.mausoleum_3_2.detail-6": "コロセェェェェェェ…………",
   "maps.points.mausoleum_3_2.detail-7": "(5, 0) の「源核？」を操作する",
   "maps.points.mausoleum_3_2.detail-8": "まだ敵が生きています(ブラッドゴーレム年)\n敵敗(ブラッドゴーレム)",
@@ -62,7 +62,7 @@
   "maps.points.mausoleum_3_2.n01.detail": "この配置は地図に書き留めておいたほうがよさそうだ。",
   "maps.points.mausoleum_3_2.title": "「源核」イベント終了",
   "maps.points.mausoleum_3_2.title-2": "戦後 源核",
-  "maps.points.mausoleum_3_2.title-3": "イカサリオンがチームを離れる",
+  "maps.points.mausoleum_3_2.title-3": "イクサリオンがパーティーを離れる",
   "maps.points.mausoleum_3_2.title-4": "墓の最も深い部分に入り",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_01": "岩や星が現れる前に、私は一人で立っていました。\nその炎を火で照らしなさい。",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_02": "4人のサイレントガードが玄関口に立っています。\nその4つの炎を灯しなさい。"

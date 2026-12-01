@@ -1,7 +1,7 @@
 {
   "maps.points.mausoleum_3_2.detail": "La piedra estaba goteando de una luz roja. El aire se detuvo, cargando el olor de oxidación; era pesada y amarga.",
   "maps.points.mausoleum_3_2.detail-3": "Al acercarte al final del pasillo, Ixarion se retuerce en el aire sobre ti.",
-  "maps.points.mausoleum_3_2.detail-5": "ixarion está conmigo\nixarion no está conmigo",
+  "maps.points.mausoleum_3_2.detail-5": "Ixarion está en el grupo\nIxarion no está en el grupo",
   "maps.points.mausoleum_3_2.detail-6": "MATARRRRRRR.....",
   "maps.points.mausoleum_3_2.detail-7": "Controles “¿La Fuente?” (5, 0)",
   "maps.points.mausoleum_3_2.detail-8": "Todavía hay enemigos vivos (Golem de Sangre)\nEnemigo derrotado (Golem de Sangre)",
@@ -62,7 +62,7 @@
   "maps.points.mausoleum_3_2.n01.detail": "Esta disposición podría ser conveniente marcarla en el mapa.",
   "maps.points.mausoleum_3_2.title": "El final del \"evento fuente\"",
   "maps.points.mausoleum_3_2.title-2": "Después de la guerra, en la fuente",
-  "maps.points.mausoleum_3_2.title-3": "Ikasarion deja el equipo",
+  "maps.points.mausoleum_3_2.title-3": "Ixarion abandona el grupo",
   "maps.points.mausoleum_3_2.title-4": "Entrando en la parte más profunda de la tumba",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_01": "Antes de que aparezcan rocas y estrellas, Me quedé sola.\nEnciende esa llama solitaria.",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_02": "Cuatro guardias silenciosos están en las puertas.\nEncienda esas cuatro llamas."

@@ -3,7 +3,7 @@
   "maps.points.mausoleum.a02.title": "Baja abajo . → Celdas de los olvidados",
   "maps.points.mausoleum.a04.title": "Baja abajo . → Cámaras del sueño eterno",
   "maps.points.mausoleum.detail": "Entras en una cámara inquietantemente ordenada en comparación con el resto del mausoleo. Una mesa cubierta de pergaminos, una cama arrimada a la pared y una biblioteca polvorienta contrastan de forma escalofriante con la decadencia que la rodea.",
-  "maps.points.mausoleum.detail-11": "Manteniendo el Roll of Binding, opera el círculo mágico del pentagrama en (10, -16). Mientras el círculo mágico no se rompa, seleccione \"Intente leer ese libro\", luego seleccione \"Completar el ritual. Invoque Iksarion\".",
+  "maps.points.mausoleum.detail-11": "Con el Pergamino de vinculación, examina el pentagrama en (10, -16). Si el círculo sigue intacto, elige «Intenta leer el libro.» y después «Completa el ritual. Invoca a Ixarion.»",
   "maps.points.mausoleum.detail-12": "Llave dorada de Maltherion, Anillo carmesí, Báculo de cristales de hielo, Monedas de oro ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,26,\"item_key_hc1_gold\"],[28,42,\"item_crimson_ring\"],[44,72,\"item_staff_of_ice_crystals\"],[74,88,\"item_coins\"]]",
   "maps.points.mausoleum.detail-3": "El demonio se desploma en un montón de humo y cenizas. Por un instante parece desaparecer. Luego su voz se alza de nuevo, más suave, teñida de un respeto reticente.",
@@ -116,8 +116,8 @@
   "maps.points.mausoleum.l32.detail.item-links": "[[0,14,\"item_coins\"],[19,33,\"item_food_ration\"],[35,53,\"item_heal_potion\"]]",
   "maps.points.mausoleum.n01.detail": "Las puertas se cierran a tus espaldas con un golpe sordo y pesado. Un frío resplandor recorre la piedra y el camino de regreso desaparece.",
   "maps.points.mausoleum.title": "Puerta de la tumba",
-  "maps.points.mausoleum.title-2": "Pentagrama y Ixalión",
-  "maps.points.mausoleum.title-3": "La rama de la muerte de Ixalion",
+  "maps.points.mausoleum.title-2": "El pentagrama e Ixarion",
+  "maps.points.mausoleum.title-3": "La muerte de Ixarion",
   "maps.points.mausoleum.title-4": "La primera aparición de Malcerion",
   "maps.points.mausoleum.wall-sign.skeleton_riddle_01": "Vestido con huesos, Guardando el camino\nAlma con manchas de sangre, No mata.\nColocado en forma por el anillo circular, Las corbatas escarlatas se usan para atarse,\nLa ubicación de la marca de sangre, Hay paz allí."
 }

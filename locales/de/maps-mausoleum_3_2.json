@@ -1,7 +1,7 @@
 {
   "maps.points.mausoleum_3_2.detail": "Der Stein war von rotem Licht gedropft, und die Luft stand still und trug den Geruch von Rost; er war schwer und sauer.",
   "maps.points.mausoleum_3_2.detail-3": "Als ihr euch dem Ende des Korridors nähert, windet sich Ixarion in der Luft über euch.",
-  "maps.points.mausoleum_3_2.detail-5": "ixarion ist bei mir\nixarion ist nicht bei mir",
+  "maps.points.mausoleum_3_2.detail-5": "Ixarion ist in der Gruppe\nIxarion ist nicht in der Gruppe",
   "maps.points.mausoleum_3_2.detail-6": "TÖÖÖÖÖÖÖÖÖÖÖTET......",
   "maps.points.mausoleum_3_2.detail-7": "Steuerung “Die Quelle?” (5, 0)",
   "maps.points.mausoleum_3_2.detail-8": "Es gibt noch Feinde am Leben (Blutgolem)\nFeind besiegt (Blutgolem)",
@@ -62,7 +62,7 @@
   "maps.points.mausoleum_3_2.n01.detail": "Es könnte sich lohnen, diese Anordnung auf der Karte zu markieren.",
   "maps.points.mausoleum_3_2.title": "Das Ende des \"Quellenereignisses\"",
   "maps.points.mausoleum_3_2.title-2": "Nach dem Krieg, an der Quelle",
-  "maps.points.mausoleum_3_2.title-3": "Ikasarion verlässt das Team",
+  "maps.points.mausoleum_3_2.title-3": "Ixarion verlässt die Gruppe",
   "maps.points.mausoleum_3_2.title-4": "Sie betreten den tiefsten Teil des Grabes",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_01": "Bevor Steine und Sterne erscheinen, Ich stand allein.\nZünden Sie die einsame Flamme an.",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_02": "Vier stille Wächter stehen an den Türposten.\nZündet die vier Flammen an."
