@@ -3,7 +3,7 @@
   "maps.points.mausoleum.a02.title": "Jdi dolů. → Cely zapomenutých",
   "maps.points.mausoleum.a04.title": "Jdi dolů. → Komnaty věčného spánku",
   "maps.points.mausoleum.detail": "Vstoupíte do komnaty, která ve srovnání se zbytkem mauzolea působí až znepokojivě uspořádaně. Stůl pokrytý svitky, lůžko přiražené ke zdi a zaprášená knihovna tvoří děsivý kontrast k okolnímu rozkladu.",
-  "maps.points.mausoleum.detail-11": "Držte svitek vázaný, použijte pentagramový kruh na (10, -16). Pokud kruh ještě není zničen, vyberte „Zkusit přečíst tu knihu“ a poté „Dokončit obřad. Vzývejte Ikazariona“.",
+  "maps.points.mausoleum.detail-11": "S předmětem Svitek spoutání použijte pentagram na souřadnicích (10, -16). Je-li kruh neporušený, vyberte „Pokusit se přečíst Knihu.“ a poté „Dokončit rituál. Přivolat Ixariona.“",
   "maps.points.mausoleum.detail-12": "Maltherionův zlatý klíč, Karmínový prsten, Hůl z ledových krystalů, Zlaťáky ×6",
   "maps.points.mausoleum.detail-12.item-links": "[[0,23,\"item_key_hc1_gold\"],[25,41,\"item_crimson_ring\"],[43,66,\"item_staff_of_ice_crystals\"],[68,75,\"item_coins\"]]",
   "maps.points.mausoleum.detail-3": "Démon se zhroutí v hromadu kouře a popela. Na okamžik se zdá, že je po všem. Pak se jeho hlas ozve znovu, tišší a s náznakem neochotného respektu.",
@@ -116,8 +116,8 @@
   "maps.points.mausoleum.l32.detail.item-links": "[[0,7,\"item_coins\"],[12,24,\"item_food_ration\"],[26,40,\"item_heal_potion\"]]",
   "maps.points.mausoleum.n01.detail": "Dveře se za vámi s těžkým zaduněním zavřou. Po kameni přeběhne chladný záblesk a cesta zpět je pryč.",
   "maps.points.mausoleum.title": "Brána hrobů",
-  "maps.points.mausoleum.title-2": "Pentagram a Ixalion",
-  "maps.points.mausoleum.title-3": "Úmrtní větev Ixaliona",
+  "maps.points.mausoleum.title-2": "Pentagram a Ixarion",
+  "maps.points.mausoleum.title-3": "Ixarionova smrt",
   "maps.points.mausoleum.title-4": "Malcerion se poprvé objevil",
   "maps.points.mausoleum.wall-sign.skeleton_riddle_01": "Oblečený v kostkách, Postaráme se o cestu\nDuše se skvrnami krve, Nezabije.\nVytvořený do tvaru kruhovým prstenem, Šarlaté kraváty se používají k vazbě,\nUmístění krevní stopy, Je tam mír."
 }

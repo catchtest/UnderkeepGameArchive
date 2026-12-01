@@ -1,7 +1,7 @@
 {
   "maps.points.mausoleum_3_2.detail": "Камень капел красным светом, и воздух остановился, носящий запах ржавчины, он был тяжелым и кислым.",
   "maps.points.mausoleum_3_2.detail-3": "Когда ты подходишь к концу коридора, Иксарион извивается в воздухе над тобой.",
-  "maps.points.mausoleum_3_2.detail-5": "Иксарион со мной\nИксарион не со мной",
+  "maps.points.mausoleum_3_2.detail-5": "Иксарион в отряде\nИксариона нет в отряде",
   "maps.points.mausoleum_3_2.detail-6": "УБЕЕЕЕЕЕЕЕЙ.....",
   "maps.points.mausoleum_3_2.detail-7": "Управление “Источник?” (5, 0)",
   "maps.points.mausoleum_3_2.detail-8": "До сих пор живут враги (Кровавый голем)\nПобеда над врагом (Кровавый голем)",
@@ -62,7 +62,7 @@
   "maps.points.mausoleum_3_2.n01.detail": "Пожалуй, стоит отметить это расположение на карте.",
   "maps.points.mausoleum_3_2.title": "Конец \"События источника\"",
   "maps.points.mausoleum_3_2.title-2": "После войны, у источника",
-  "maps.points.mausoleum_3_2.title-3": "Икасарион покидает команду",
+  "maps.points.mausoleum_3_2.title-3": "Иксарион покидает отряд",
   "maps.points.mausoleum_3_2.title-4": "Войдя в самую глубокую часть гробницы",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_01": "Перед появлением камней и звезд, Я стоял один.\nЗажигайте этот одинокий огонь.",
   "maps.points.mausoleum_3_2.wall-sign.maus_riddle_source_02": "Четыре безмолвных охранника стоят на дверных постах.\nЗажигайте эти четыре пламени."
