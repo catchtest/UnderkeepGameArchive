@@ -5,7 +5,7 @@
   "maps.points.undertower.detail-5": "目の前で、トレンの傷がふさがっていく。折れた骨が皮膚の下でつながっていく。",
   "maps.points.undertower.detail-6": "「トレン・マリク」(-1, -11)を破る。",
   "maps.points.undertower.detail-7": "トレンが (-1, -12) のポータルに入る。",
-  "maps.points.undertower.detail-8": "トレンがテレポートゲートに押し込まれると、終了がトリガーされます。グレートウィザードがまだ生きているとき、達成は同時に解き放たれます。",
+  "maps.points.undertower.detail-8": "トレンをポータルに押し込むとエンディングに進む。大魔導師が生きていれば、アチーブメントも解除される。",
   "maps.points.undertower.dialogue": "塔の下、どれほど深くまで来たのだろう？",
   "maps.points.undertower.dialogue-10": "その声は落ち着いている。どこか満足げですらある。聞き覚えのある声だ。",
   "maps.points.undertower.dialogue-11": "トレン?(一度だけ)",
