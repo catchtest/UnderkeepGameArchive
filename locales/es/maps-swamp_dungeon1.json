@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "- ¿Por qué no subes? → Grimfen",
   "maps.points.swamp_dungeon1.b01.detail": "Derrota al Líder de la Marisma (-15, 2). Este punto se vuelve disponible temporalmente durante los eventos posteriores al evento, útil para que el líder se sumerja.",
   "maps.points.swamp_dungeon1.detail": "Brebaje del despertar atronador, Poción de maná, Elixir de piedra protectora",
   "maps.points.swamp_dungeon1.detail-10": "Está vacía.",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "Las raíces escarlatas se extienden desde las paredes y el agua turbia. Las cosas que las nutren están debajo de las partes más profundas del pantano.",
   "maps.points.swamp_dungeon1.title": "Primera fase de la Batalla del Líder del Marisco",
   "maps.points.swamp_dungeon1.title-2": "Segunda fase de la Batalla del Líder del Marisco",
-  "maps.points.swamp_dungeon1.title-3": "Baja abajo . → El Rootgrave",
   "maps.points.swamp_dungeon1.title-4": "Después de la batalla del líder del pantano",
   "maps.points.swamp_dungeon1.title-5": "Brebaje del despertar atronador (Receta)",
   "maps.points.swamp_dungeon1.x01.detail": "Aparecen en el recipiente o en la base Armadura susurrante Localización (5, -17)",

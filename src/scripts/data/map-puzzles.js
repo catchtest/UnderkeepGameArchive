@@ -56,7 +56,7 @@ const underkeepMapPuzzles = (() => {
         place('{{t:maps.puzzles.underkeep_cemetery.1.northeast-grave|sq}}', [17, 7], ['item_generic_black_feather', '{{t:guide.item_generic_black_feather|sq}}']),
         place('{{t:maps.puzzles.underkeep_cemetery.1.southeast-grave|sq}}', [17, 11], ['item_generic_coin', '{{t:guide.item_generic_coin|sq}}']),
         place('{{t:maps.puzzles.underkeep_cemetery.1.southwest-grave|sq}}', [14, 12], ['item_generic_charcoal_stick', '{{t:guide.item_generic_charcoal_stick|sq}}']),
-        '{{t:maps.puzzles.underkeep_cemetery.1.step-5|sq}}'
+        '{{t:maps.puzzles.underkeep_cemetery.1.step-5|sq}}'.replace('{choice}', () => '{{t:maps.points.mausoleum.dialogue-20|sq}}')
       ], communityMap(1832)),
       puzzle([18, 12, 4, 4], '{{t:maps.puzzles.underkeep_cemetery.2.title|sq}}', '{{t:maps.puzzles.underkeep_cemetery.2.goal|sq}}', [
         '{{t:maps.puzzles.underkeep_cemetery.2.step-1|sq}}',
@@ -162,12 +162,12 @@ const underkeepMapPuzzles = (() => {
     ],
     East_Garden: [
       puzzle([0, -9, 7, 6], '{{t:maps.puzzles.east_garden.1.title|sq}}', itemText('{{t:maps.puzzles.east_garden.1.goal|sq}}', blueOrb), [
-        place('{{t:maps.puzzles.east_garden.1.north-niche|sq}}', [2, -8], ['item_minor_heal_potion', '{{t:guide.recipe_minor_healing|sq}}']),
+        place('{{t:maps.puzzles.north-niche|sq}}', [2, -8], ['item_minor_heal_potion', '{{t:guide.recipe_minor_healing|sq}}']),
         place('{{t:maps.puzzles.east_garden.1.west-niche|sq}}', [1, -5], ['item_food_bread', '{{t:guide.item_recipe_item_food_toast.ingredients-2|sq}}']),
         place('{{t:maps.puzzles.east_garden.1.east-niche|sq}}', [5, -6], ['item_flower_moonpetal', '{{t:guide.item_minor_mana_potion.ingredients|sq}}']),
         '{{t:maps.puzzles.east_garden.1.step-2|sq}}'
       ], communityMap(1854)),
-      puzzle([9, -8, 8, 7], '{{t:maps.puzzles.east_garden.2.title|sq}}', itemText('{{t:maps.puzzles.east_garden.2.goal|sq}}', blueOrb), [
+      puzzle([9, -8, 8, 7], '{{t:maps.points.east_garden.wall-sign.east_trial_endurance|sq}}', itemText('{{t:maps.puzzles.east_garden.2.goal|sq}}', blueOrb), [
         '{{t:maps.puzzles.east_garden.2.step-1|sq}}',
         '{{t:maps.puzzles.east_garden.2.step-2|sq}}'
       ], communityMap(1854)),
@@ -203,7 +203,7 @@ const underkeepMapPuzzles = (() => {
     West_Dungeon_2: [
       puzzle([-26, -77, 7, 7], '{{t:maps.puzzles.west_dungeon_2.1.title|sq}}', '{{t:maps.puzzles.west_dungeon_2.1.goal|sq}}', [
         '{{t:maps.puzzles.west_dungeon_2.1.step-1|sq}}',
-        place('{{t:maps.puzzles.west_dungeon_2.1.north-niche|sq}}', [-24, -75], ['item_pickaxe', '{{t:guide.item_pickaxe|sq}}']),
+        place('{{t:maps.puzzles.north-niche|sq}}', [-24, -75], ['item_pickaxe', '{{t:guide.item_pickaxe|sq}}']),
         place('{{t:maps.puzzles.west_dungeon_2.1.upper-east-niche|sq}}', [-22, -74], rock),
         place('{{t:maps.puzzles.west_dungeon_2.1.lower-east-niche|sq}}', [-22, -72], ['item_food_apple', '{{t:guide.item_food_apple|sq}}']),
         place('{{t:maps.puzzles.west_dungeon_2.1.south-niche|sq}}', [-24, -71], ['item_shovel', '{{t:guide.item_shovel|sq}}'])
@@ -212,7 +212,7 @@ const underkeepMapPuzzles = (() => {
         '{{t:maps.puzzles.west_dungeon_2.2.step-1|sq}}',
         '{{t:maps.puzzles.west_dungeon_2.2.step-2|sq}}'
       ], communityMap(1856)),
-      puzzle([-24, -87, 8, 6], '{{t:maps.puzzles.west_dungeon_2.3.title|sq}}', '{{t:maps.puzzles.west_dungeon_2.3.goal|sq}}', [
+      puzzle([-24, -87, 8, 6], '{{t:maps.points.west_dungeon_2.wall-sign.test_of_dexterity|sq}}', '{{t:maps.puzzles.west_dungeon_2.3.goal|sq}}', [
         '{{t:maps.puzzles.west_dungeon_2.3.step-1|sq}}',
         '{{t:maps.puzzles.west_dungeon_2.3.step-2|sq}}'
       ], communityMap(1856)),
@@ -230,7 +230,7 @@ const underkeepMapPuzzles = (() => {
     ],
     West_Dungeon_3: [
       puzzle([-15, -74, 6, 5], '{{t:maps.puzzles.west_dungeon_3.1.title|sq}}', '{{t:maps.puzzles.west_dungeon_3.1.goal|sq}}', [
-        '{{t:maps.puzzles.west_dungeon_3.1.step-1|sq}}'
+        '{{t:maps.puzzles.west_dungeon_3.1.step-1|sq}}'.replace('{choice}', () => '{{t:maps.points.west_dungeon_3.dialogue-27|sq}}')
       ], communityMap(1857)),
       puzzle([-13, -66, 13, 7], '{{t:maps.puzzles.west_dungeon_3.2.title|sq}}', '{{t:maps.puzzles.west_dungeon_3.2.goal|sq}}', [
         '{{t:maps.puzzles.west_dungeon_3.2.step-1|sq}}',

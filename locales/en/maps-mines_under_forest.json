@@ -1,7 +1,4 @@
 {
-  "maps.points.mines_under_forest.a01.title": "Go upstairs → Fangroot Forest",
-  "maps.points.mines_under_forest.a02.title": "Go downstairs → Abandoned Cave",
-  "maps.points.mines_under_forest.a03.title": "Go downstairs → Rat Nest",
   "maps.points.mines_under_forest.detail": "You push through the rubble into a dark stone chamber. Several figures wear Tattered Robe turn towards you. Their skin hangs loose from their rotten flesh, and their lifeless eyes stare at you intently. Perhaps they were once adventurers, but now they have become something even worse.",
   "maps.points.mines_under_forest.detail-3": "You enter a low chamber lit by a dying torch. Crates and barrels are piled against the walls. The air reeks of sweat, smoke, and fresh blood.",
   "maps.points.mines_under_forest.detail-5": "You enter a dark stone chamber. Several figures dressed in…Tattered Robe turn towards you. Their skin hangs loose from their rotten flesh, and their lifeless eyes stare at you intently. Perhaps they were once adventurers, but now they have become something even worse.",
@@ -85,7 +82,6 @@
   "maps.points.mines_under_forest.n05.detail": "Fangroot Forest (1, -30)",
   "maps.points.mines_under_forest.n07.detail": "Did you know you can throw items? Pick one up and throw it at the center of the screen.",
   "maps.points.mines_under_forest.n08.detail": "You're surprised to see daylight beyond the iron grate. It seems you've finally come close to the surface after all you've endured in this cursed place.",
-  "maps.points.mines_under_forest.t01.title": "Fall into the pit → Abandoned Cave",
   "maps.points.mines_under_forest.title": "Zombie attacks at the collapse point",
   "maps.points.mines_under_forest.title-2": "Encountering a man-eating monster",
   "maps.points.mines_under_forest.title-3": "Zombie attacks",

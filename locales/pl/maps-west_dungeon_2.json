@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "Wpadek do jamy → Piec",
-  "maps.points.west_dungeon_2.a06.title": "Idź na górę. → Kuźnia Dusz - Zewnętrzne Hale",
-  "maps.points.west_dungeon_2.a07.title": "Idź na dół. → Piec",
   "maps.points.west_dungeon_2.l02.detail": "Zestaw Wytrychów, Lucille",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,16,\"item_key_lockpick\"],[18,25,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "Złamana Kość, Kość",

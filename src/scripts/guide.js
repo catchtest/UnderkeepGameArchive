@@ -11,7 +11,7 @@ function underkeepGuideSection(key) {
 
 function mountUnderkeepGuide(signal, refresh, prepareSearch) {
   const { data: guide, spriteIcon, route, placeLabel, entryLinks, heading, facts, attributeText, attributeElement,
-    itemsById, enemiesById, artImage, inventoryIcon, coinPrice, itemFactRow, catalogTypes, renderDetail } = guideDetails;
+    itemsById, enemiesById, artImage, inventoryIcon, coinPrice, itemFactRow, itemImmunities, catalogTypes, renderDetail } = guideDetails;
   const node = underkeepElement;
   const $ = id => document.getElementById(id);
   let allEffects;
@@ -49,7 +49,11 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
     food: '{{t:common.food|sq}}',
     key: '{{t:common.key|sq}}',
     other: '{{t:common.miscellaneous|sq}}',
-    recipe: '{{t:common.recipe|sq}}'
+    recipe: '{{t:common.recipe|sq}}',
+    // Older bookmarks used translated category labels instead of stable slugs.
+    [encodeURIComponent('{{t:guide.ui.render-item-page|sq}}')]: '{{t:common.accessory|sq}}',
+    [encodeURIComponent('Příbory')]: '{{t:common.accessory|sq}}',
+    Obrona: '{{t:common.armor|sq}}'
   };
   const subtypeRoutes = {
     staff: '{{t:guide.item_quarterstaff.facts|sq}}',
@@ -491,7 +495,7 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
     const items = section === 'items';
     const terms = queryTerms();
     const selection = items ? itemSort.value : '';
-    const immunity = selection.startsWith('{{t:guide.ui.item-sheet|sq}}');
+    const immunity = itemImmunities.has(selection);
     const sort = immunity ? '' : selection;
     const records = items ? guide.items.filter(r => itemCategories[itemCategory].includes(r.group)
       && (!itemSubtype || subtypeOf(r) === itemSubtype)) : guide[section];
@@ -509,7 +513,8 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
       if (!match) continue;
       const [, first, second, unit] = match;
       const amount = Number(second) > Number(first) ? second : first;
-      entries.push({ record, label: sort.endsWith('{{t:common.damage|sq}}') && second !== undefined ? value : amount + unit, amount: Number(amount) });
+      const showRange = sort === '{{t:common.damage|sq}}' || sort === '{{t:common.base-damage|sq}}';
+      entries.push({ record, label: showRange && second !== undefined ? value : amount + unit, amount: Number(amount) });
     }
     if (sort) entries.sort((a, b) => b.amount - a.amount);
 
@@ -527,18 +532,9 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
   }
 
   function renderItemPage(id, group, subtype, changed) {
-    if (!itemCategory) {
-      const immunities = new Set();
-      for (const record of guide.items) {
-        for (const [label, value] of record.facts) {
-          if (label.startsWith('{{t:guide.ui.item-sheet|sq}}') && value === '1') immunities.add(label);
-        }
-      }
-      $('item-immunity-options').replaceChildren(...Array.from(immunities, label => node('option', label)));
-    }
+    if (!itemCategory) $('item-immunity-options').replaceChildren(...Array.from(itemImmunities, label => node('option', label)));
     const item = itemsById.get(id);
     const categories = Object.keys(itemCategories);
-    if (group === encodeURIComponent('{{t:guide.ui.render-item-page|sq}}')) group = encodeURIComponent('{{t:common.accessory|sq}}');
     const category = categories.find(c => item ? itemCategories[c].includes(item.group) :
       id === 'category' && (categoryRoutes[group] === c || encodeURIComponent(c) === group)) || categories[0];
     const options = itemSubtypes[category] || [];

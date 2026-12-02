@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "Monter à l'étage supérieur → Grimfen",
   "maps.points.swamp_dungeon1.b01.detail": "Battre le chef des marais (-15, 2), accessible temporairement après les événements de la bataille, utilisé pour les scènes où le chef des marais se retire.",
   "maps.points.swamp_dungeon1.detail": "Breuvage réveille-tonnerre, Potion de mana, Élixir de pierre-gardienne",
   "maps.points.swamp_dungeon1.detail-10": "Elle est vide.",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "Des racines rouge sang se propagent le long des murs et de l'eau trouble. Ce qui les nourrit se trouve sous les marais. Il serait peut-être préférable de les détruire avant de continuer.",
   "maps.points.swamp_dungeon1.title": "Première phase de la bataille finale contre le chef des marais",
   "maps.points.swamp_dungeon1.title-2": "Deuxième phase de la bataille finale contre le chef des marais",
-  "maps.points.swamp_dungeon1.title-3": "Montez les escaliers → Rootgrave",
   "maps.points.swamp_dungeon1.title-4": "Après la bataille contre le chef des marais",
   "maps.points.swamp_dungeon1.title-5": "Potion réveile-tonnerre (Recette)",
   "maps.points.swamp_dungeon1.x01.detail": "Apparaître dans le contenant ou sur la base Armure chuchotante Emplacement (5, -17)",

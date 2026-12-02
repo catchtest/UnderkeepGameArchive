@@ -1,7 +1,4 @@
 {
-  "maps.points.mines_under_forest.a01.title": "- ¿Por qué no subes? → Bosque Fangroot",
-  "maps.points.mines_under_forest.a02.title": "Baja abajo . → Cueva Avandonada",
-  "maps.points.mines_under_forest.a03.title": "Baja abajo . → Nido de Rata",
   "maps.points.mines_under_forest.detail": "Se empuja a través de los escombros en una cámara de piedra oscura Túnica andrajosa Sus pieles se desprenden de su carne podrida y sus ojos sin vida te miran. Quizás, antes, fueran aventureros, pero ahora se han vuelto algo aún peor.",
   "maps.points.mines_under_forest.detail-3": "Entras en una cámara baja iluminada por una antorcha moribunda. Las sombras se mueven sigilosamente entre cajas y barriles, intentando pasar desapercibidas. El aire está impregnado de sudor, humo y el olor penetrante a cobre de algo recién despiezado.",
   "maps.points.mines_under_forest.detail-5": "Entras en una cámara de piedra oscura, varias figuras vestidas de Túnica andrajosa Sus pieles se desprenden de su carne podrida y sus ojos sin vida te miran. Quizás, antes, fueran aventureros, pero ahora se han vuelto algo aún peor.",
@@ -85,7 +82,6 @@
   "maps.points.mines_under_forest.n05.detail": "Bosque Fangroot (1, -30)",
   "maps.points.mines_under_forest.n07.detail": "¿Sabías que puedes lanzar objetos? Recoge uno y lánzalo al centro de la pantalla.",
   "maps.points.mines_under_forest.n08.detail": "Te sorprende ver la luz del día más allá de la reja de hierro. Parece que por fin te has acercado a la superficie después de todo lo que has soportado en este lugar maldito.",
-  "maps.points.mines_under_forest.t01.title": "Caer en el pozo → Cueva Avandonada",
   "maps.points.mines_under_forest.title": "Ataques de zombies en el punto de colapso",
   "maps.points.mines_under_forest.title-2": "Encontrando un monstruo que come a los hombres",
   "maps.points.mines_under_forest.title-3": "Ataques de zombies",

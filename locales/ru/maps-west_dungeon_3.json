@@ -1,6 +1,4 @@
 {
-  "maps.points.west_dungeon_3.a02.title": "Иди наверх. → Безмолвные загадки",
-  "maps.points.west_dungeon_3.a04.title": "Иди наверх. → Горнило",
   "maps.points.west_dungeon_3.b01.detail": "Нажмите на датчик на (-13, -70) чтобы запустить \"Подземный гигант\", и выберите \"Защита позиции.",
   "maps.points.west_dungeon_3.b02.detail": "Нажмите на датчик на (-13, -70) и продолжайте событие \"Подземный Гигант\".",
   "maps.points.west_dungeon_3.detail": "Ты тянешь рычаг.",
@@ -66,7 +64,6 @@
   "maps.points.west_dungeon_3.title-3": "Оставьте ветвь сжигания гигантов",
   "maps.points.west_dungeon_3.title-4": "Открытие духовой печи",
   "maps.points.west_dungeon_3.title-5": "Подземные гиганты",
-  "maps.points.west_dungeon_3.title-6": "Проход → Безмолвные загадки",
   "maps.points.west_dungeon_3.wall-sign.incinerator_unit_01_sign": "Сжигатель No1\n\nЗакрой все двери камеры сжигания.\n\nСними главный рычаг, Убедись, что комната пуста.",
   "maps.points.west_dungeon_3.wall-sign.master_lever": "Главный рычаг"
 }

@@ -1,10 +1,8 @@
 {
-  "maps.points.mausoleum_2.a01.title": "Idź na dół. → Milczące Komnaty",
-  "maps.points.mausoleum_2.a02.title": "Idź na górę. → Wejście do Mauzoleum",
   "maps.points.mausoleum_2.detail": "W przeciwieństwie do reszty mauzoleum, ta komnata jest niemal uporządkowana. Czerwone arrasy wiszą nieruchomo niczym milczący świadkowie.",
   "maps.points.mausoleum_2.detail-5": "W mrocznej kamiennej komnacie głęboko pod mauzoleum migotanie pochodni odsłania ponury obraz. Mężczyzna siedzi przykuty do ściany, osunięty na zimny kamień.",
-  "maps.points.mausoleum_2.detail-7": "Złoty klucz Talrika, Kostur Arcymaga, Szkarłatny Pierścień",
-  "maps.points.mausoleum_2.detail-7.item-links": "[[0,19,\"item_key_hc2_gold\"],[21,36,\"item_staff_of_archmage\"],[38,58,\"item_crimson_ring\"]]",
+  "maps.points.mausoleum_2.detail-7": "Złoty Klucz Thalrica, Kostur Arcymaga, Szkarłatny Pierścień",
+  "maps.points.mausoleum_2.detail-7.item-links": "[[0,20,\"item_key_hc2_gold\"],[22,37,\"item_staff_of_archmage\"],[39,59,\"item_crimson_ring\"]]",
   "maps.points.mausoleum_2.detail-8": "Kliknij na czujnik na poziomie (12, 2) i kontynuuj wydarzenie kapłana wyższego poziomu.",
   "maps.points.mausoleum_2.dialogue": "W przeciwieństwie do reszty mauzoleum, ta komnata jest niemal uporządkowana. Czerwone arrasy wiszą nieruchomo niczym milczący świadkowie.",
   "maps.points.mausoleum_2.dialogue-10": "Ruszasz naprzód z gotową bronią.",

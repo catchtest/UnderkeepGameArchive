@@ -1,8 +1,6 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "Gallery",
   "maps.points.tower_level3.wall-sign.tower3_2": "Dark Room",
-  "maps.points.tower_level3.a01.title": "Go upstairs → Tower Level 4",
-  "maps.points.tower_level3.a03.title": "Go downstairs → Tower Level 2",
   "maps.points.tower_level3.b01.detail": "Push the two wizard statues to the outer side of the sensors at (1, -11) and (5, -11). Push the two knight statues to the inner side of the sensors at (2, -11) and (4, -11). Open the hidden door.",
   "maps.points.tower_level3.detail": "The painting depicts wolves in a dark forest. For a moment, they seem almost alive. The bloodstain on the floor beneath it does little to make the scene less unsettling.",
   "maps.points.tower_level3.detail-2": "Interact with the wolf pack in the painting (1, -9)",

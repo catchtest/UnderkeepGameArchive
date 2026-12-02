@@ -1,7 +1,4 @@
 {
-  "maps.points.mausoleum.a01.title": "Monter à l'étage supérieur → Cimetière d'Underkeep",
-  "maps.points.mausoleum.a02.title": "Montez les escaliers → Cellules des Oubliés",
-  "maps.points.mausoleum.a04.title": "Montez les escaliers → Chambres du Sommeil Éternel",
   "maps.points.mausoleum.detail": "Vous entrez dans une chambre étrangement ordonnée comparée au reste du mausolée. Une table couverte de parchemins, un lit contre le mur, et une bibliothèque poussiéreuse contrastent avec le délabrement environnant.",
   "maps.points.mausoleum.detail-11": "Avec le Parchemin de liaison, examinez le pentacle en (10, -16). Si le cercle est intact, choisissez « Essayer de lire le livre. », puis « Compléter le rituel. Invoquer Ixarion. »",
   "maps.points.mausoleum.detail-12": "Clé dorée de Maltherion, Anneau cramoisi, Bâton de cristaux de glace, Pièces d'or ×6",

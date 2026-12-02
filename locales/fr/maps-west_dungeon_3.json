@@ -1,6 +1,4 @@
 {
-  "maps.points.west_dungeon_3.a02.title": "Monter à l'étage supérieur → Les Énigmes Silencieuses",
-  "maps.points.west_dungeon_3.a04.title": "Monter à l'étage supérieur → La Fournaise",
   "maps.points.west_dungeon_3.b01.detail": "Montez sur la plaque de détection à (-13, -70) pour déclencher l'« Energumineux souterrain », et sélectionnez « Garder le poste. Préparez-vous au combat ».",
   "maps.points.west_dungeon_3.b02.detail": "Montez sur la plaque de détection à (-13, -70) et continuez l'événement de l'« Energumineux souterrain ».",
   "maps.points.west_dungeon_3.detail": "Vous tirez le levier.",
@@ -66,7 +64,6 @@
   "maps.points.west_dungeon_3.title-3": "Abandon de la branche de brûlement des géants",
   "maps.points.west_dungeon_3.title-4": "Découverte de la forge de création d'âmes",
   "maps.points.west_dungeon_3.title-5": "Géants souterrains",
-  "maps.points.west_dungeon_3.title-6": "Passage → Les Énigmes Silencieuses",
   "maps.points.west_dungeon_3.wall-sign.incinerator_unit_01_sign": "Fours à incinération numéro un\n\nFermer toutes les portes de la salle d’incinération.\n\nAvant de tirer le levier principal, Vérifiez que la pièce est vide.",
   "maps.points.west_dungeon_3.wall-sign.master_lever": "Levier principal"
 }

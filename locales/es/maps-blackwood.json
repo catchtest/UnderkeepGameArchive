@@ -4,8 +4,6 @@
   "maps.points.blackwood.detail-11": "Primero encuentro con la bruja del bosque negro\nHe visto a la bruja de los Blackwoods",
   "maps.points.blackwood.detail-12": "Una mujer se encuentra junto a los restos de un pequeño fuego, su manto empapado de la niebla.",
   "maps.points.blackwood.detail-13": "El paso en el sensor en (-5, -20) (también puede ser presionado por objetos), desencadenando el evento de la casa rota de los Blackwoods.",
-  "maps.points.blackwood.detail-2": "Recibir Un cuaderno mojado",
-  "maps.points.blackwood.detail-2.item-links": "[[8,26,\"item_book_blackwood_1\"]]",
   "maps.points.blackwood.detail-3": "La lama se derrumba en el barro, y un objeto duro se desliza de su cuerpo.",
   "maps.points.blackwood.detail-5": "El barro frío presiona contra las plantas de las botas.",
   "maps.points.blackwood.detail-6": "La casilla en (-5, -20) se activa si la pisa el grupo o un enemigo, o si un objeto del inventario u otro objeto la mantiene presionada.",

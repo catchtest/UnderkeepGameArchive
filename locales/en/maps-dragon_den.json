@@ -1,5 +1,4 @@
 {
-  "maps.points.dragon_den.a01.title": "Go upstairs → Duskhollow Woods",
   "maps.points.dragon_den.detail": "The tunnel widens, and the stench of sulfur grows with every step. You can hear the distant rumble of fire, like a giant's heartbeat.",
   "maps.points.dragon_den.detail-11": "You proceed along the narrow corridor. The heat, the echoing sound of boots—it’s all the same as before. Suddenly, everything becomes eerily familiar.",
   "maps.points.dragon_den.detail-13": "The tunnel ahead is buried under tons of broken stone.",
@@ -140,7 +139,6 @@
   "maps.points.dragon_den.title-3": "The third location of the Bomb Project",
   "maps.points.dragon_den.title-4": "The escape branch of the Dragon Battle",
   "maps.points.dragon_den.title-5": "The killing branch of the Dragon Battle",
-  "maps.points.dragon_den.title-6": "Blades of Stone",
   "maps.points.dragon_den.title-7": "Approaching the Dragon’s Den",
   "maps.points.dragon_den.title-8": "The blocked path in the Dragon's territory",
   "maps.points.dragon_den.title-9": "Entering the Dragon's den alone",

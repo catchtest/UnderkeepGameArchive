@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_1.a02.title": "Montez les escaliers → Les Énigmes Silencieuses",
-  "maps.points.west_dungeon_1.a03.title": "Monter à l'étage supérieur → Jardin Est de Soulforge",
-  "maps.points.west_dungeon_1.a04.title": "Monter à l'étage supérieur → Soulforge - Jardin de l'Ouest",
   "maps.points.west_dungeon_1.detail": "Vous vous tenez devant une massive porte de pierre. Huit encoches circulaires sont gravées dans sa surface, chacune clairement façonnée pour une clé. Aucun doute : ce n'est qu'en trouvant les huit clés étranges que le chemin s'ouvrira.",
   "maps.points.west_dungeon_1.dialogue": "Vous vous tenez devant une massive porte de pierre. Huit encoches circulaires sont gravées dans sa surface, chacune clairement façonnée pour une clé. Aucun doute : ce n'est qu'en trouvant les huit clés étranges que le chemin s'ouvrira.",
   "maps.points.west_dungeon_1.dialogue-2": "Dialogue suivant (Possédant le Clé bleue sphérique ×8)",
@@ -9,8 +6,8 @@
   "maps.points.west_dungeon_1.dialogue-4": "Dialogue suivant (Manquant le Clé bleue sphérique ×8)",
   "maps.points.west_dungeon_1.dialogue-5": "Il vous manque des clés. Les ruines ne livreront pas leurs secrets si facilement.",
   "maps.points.west_dungeon_1.f01.detail": "Butin aléatoire des slimes, Butin aléatoire des slimes, Butin aléatoire des slimes, Butin aléatoire des slimes",
-  "maps.points.west_dungeon_1.f01.detail-2": "Slime tombe au hasard :Hache, Hache de guerre, Hache rouillée, Bottes en mailles de chaîne rouillées, Epée longue rouillée, Hache rouillée, Pièces d'or ×3, Pièces d'or ×4, Pièces d'or ×2, Pièces d'or ×5, Potion de guérison, Potion de vigueur",
-  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[23,28,\"item_hand_axe\"],[30,45,\"item_battle_axe\"],[47,61,\"item_rusty_hand_axe\"],[63,100,\"item_rusty_chain_boots\"],[102,122,\"item_rusty_longsword\"],[124,138,\"item_rusty_great_axe\"],[140,151,\"item_coins\"],[156,167,\"item_coins\"],[172,183,\"item_coins\"],[188,199,\"item_coins\"],[204,222,\"item_heal_potion\"],[224,241,\"item_endurance_potion\"]]",
+  "maps.points.west_dungeon_1.f01.detail-2": "Slime tombe au hasard :Hache, Hache de guerre, Hache rouillée, Bottes en mailles de chaîne rouillées, Epée longue rouillée, Grande hache rouillée, Pièces d'or ×3, Pièces d'or ×4, Pièces d'or ×2, Pièces d'or ×5, Potion de guérison, Potion de vigueur",
+  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[23,28,\"item_hand_axe\"],[30,45,\"item_battle_axe\"],[47,61,\"item_rusty_hand_axe\"],[63,100,\"item_rusty_chain_boots\"],[102,122,\"item_rusty_longsword\"],[124,145,\"item_rusty_great_axe\"],[147,158,\"item_coins\"],[163,174,\"item_coins\"],[179,190,\"item_coins\"],[195,206,\"item_coins\"],[211,229,\"item_heal_potion\"],[231,248,\"item_endurance_potion\"]]",
   "maps.points.west_dungeon_1.l01.detail": "Lance de glace, Bouclier de Protection",
   "maps.points.west_dungeon_1.l01.detail.item-links": "[[0,14,\"item_ice_spear\"],[16,38,\"item_shield_of_protection\"]]",
   "maps.points.west_dungeon_1.l03.detail": "Minerai d'acier de lune, Anneau de frappe",

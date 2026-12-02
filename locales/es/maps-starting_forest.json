@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "Baja abajo . → Cueva de arañas",
-  "maps.points.starting_forest.a04.title": "Baja abajo . → Túneles de Hollowgrave",
-  "maps.points.starting_forest.a05.title": "El pasaje → Cementerio de Underkeep",
   "maps.points.starting_forest.choice-xp-2": "Requiere 30 oro; 40 XP se otorga sólo una vez",
   "maps.points.starting_forest.choice-xp-4": "Requiere 20 oro; 40 XP se otorga sólo una vez",
   "maps.points.starting_forest.detail": "\"Encuentro con el comerciante\":Llave del comerciante",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "Un aroma extraño flota en el aire. Ácido, dulce y ligeramente venenoso. Delante se extiende un vasto huerto de manzanos, abandonado hace mucho tiempo.",
   "maps.points.starting_forest.n07.detail": "La tumba fue abierta por algún animal. Los huesos yacen esparcidos, completamente limpios.",
   "maps.points.starting_forest.n08.detail": "Piedras agrietadas y troncos de árboles destrozados están esparcidos por todas partes, lo que deja claro que es imposible abrirse paso.",
-  "maps.points.starting_forest.t01.title": "Caer en el pozo → Túneles de Hollowgrave",
   "maps.points.starting_forest.title": "Pista de encuentro del cementerio",
   "maps.points.starting_forest.title-10": "Cabana del Bosque",
   "maps.points.starting_forest.title-11": "Torre en el bosque",

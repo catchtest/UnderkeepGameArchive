@@ -8,10 +8,10 @@ registerUnderkeepMap({
 "referencePoints": {"973":{"xy":[-11,-9],"title":"decal ground blood1","code":null}},
 "markers": [
 {"id":364,"key":"wall_sign","xy":[11,-11],"detail":{"{{t:common.displayed-text}}":"{{t:maps.points.village_of_underkeep.wall-sign.aldren_mayor_sign}}"}},
-{"id":1005,"key":"level_portal1_grass","xy":[0,-20],"code":"A01","title":"{{t:maps.points.swamp.a03.title}}","detail":{"{{t:common.landing}}":"8, -16"},"destination":{"map":"Caerlin_Woods","xy":[8,-16],"id":1150,"name":"{{t:maps.names.caerlin_woods}}"}},
-{"id":1004,"key":"level_portal2_grass","xy":[-14,-8],"code":"A02","title":"{{t:maps.points.village_of_underkeep.a02.title}}","detail":{"{{t:common.landing}}":"45, -40"},"destination":{"map":"Underkeep_Surroundings","xy":[45,-40],"id":987,"name":"{{t:maps.names.underkeep_surroundings}}"}},
-{"id":1002,"key":"level_portal2_grass","xy":[28,-7],"code":"A03","title":"{{t:maps.points.underkeep_cemetery.a02.title}}","detail":{"{{t:common.landing}}":"-28, -53"},"destination":{"map":"Starting_forest","xy":[-28,-53],"id":2688,"name":"{{t:maps.names.starting_forest}}"}},
-{"id":1003,"key":"level_portal2_grass","xy":[1,14],"code":"A04","title":"{{t:maps.points.starting_forest.a05.title}}","detail":{"{{t:common.landing}}":"0, -10"},"destination":{"map":"Underkeep_Cemetery","xy":[0,-10],"id":713,"name":"{{t:maps.names.underkeep_cemetery}}"}},
+{"id":1005,"key":"level_portal1_grass","xy":[0,-20],"code":"A01","title":"{{t:maps.travel.passage}} → {{t:maps.names.caerlin_woods}}","detail":{"{{t:common.landing}}":"8, -16"},"destination":{"map":"Caerlin_Woods","xy":[8,-16],"id":1150,"name":"{{t:maps.names.caerlin_woods}}"}},
+{"id":1004,"key":"level_portal2_grass","xy":[-14,-8],"code":"A02","title":"{{t:maps.travel.passage}} → {{t:maps.names.underkeep_surroundings}}","detail":{"{{t:common.landing}}":"45, -40"},"destination":{"map":"Underkeep_Surroundings","xy":[45,-40],"id":987,"name":"{{t:maps.names.underkeep_surroundings}}"}},
+{"id":1002,"key":"level_portal2_grass","xy":[28,-7],"code":"A03","title":"{{t:maps.travel.passage}} → {{t:maps.names.starting_forest}}","detail":{"{{t:common.landing}}":"-28, -53"},"destination":{"map":"Starting_forest","xy":[-28,-53],"id":2688,"name":"{{t:maps.names.starting_forest}}"}},
+{"id":1003,"key":"level_portal2_grass","xy":[1,14],"code":"A04","title":"{{t:maps.travel.passage}} → {{t:maps.names.underkeep_cemetery}}","detail":{"{{t:common.landing}}":"0, -10"},"destination":{"map":"Underkeep_Cemetery","xy":[0,-10],"id":713,"name":"{{t:maps.names.underkeep_cemetery}}"}},
 {"id":1072,"key":"fast_travel_portal","xy":[7,-9],"code":"W01","title":"{{t:maps.points.village_of_underkeep.w01.title}}"},
 {"id":1060,"key":"encounter_barlo_mushroom_kin","xy":[8,-21],"code":"E01","targets":[[1041,["disable"]],[1041,["set_hostility"]]],"sources":[[1041,["trigger"]]],"displayXY":[8,-19],
  "questGuide": [

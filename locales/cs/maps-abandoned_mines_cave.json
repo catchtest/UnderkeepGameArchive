@@ -1,5 +1,4 @@
 {
-  "maps.points.abandoned_mines_cave.a01.title": "Jdi nahoru. → Prázdnohrobské tunely",
   "maps.points.abandoned_mines_cave.detail": "Sestupujete hlouběji do podzemí. Pod nohama vám křupe kamení, ve tmě odkapává voda... a kdesi před vámi se cosi šourá.",
   "maps.points.abandoned_mines_cave.detail-11": "Nepřítel ještě nepije z bazénu\nVoda z bazénu již spotřebovaná",
   "maps.points.abandoned_mines_cave.detail-3": "Noha se vám zachytí o tenký drát natažený přes tunel.",
@@ -54,10 +53,10 @@
   "maps.points.abandoned_mines_cave.n03.detail": "Prázdnohrobské tunely (26, -21)",
   "maps.points.abandoned_mines_cave.n04.detail": "Prázdnohrobské tunely (26, -20)",
   "maps.points.abandoned_mines_cave.n05.detail": "Prázdnohrobské tunely (27, -19)",
-  "maps.points.abandoned_mines_cave.title": "Jdi dolů. → Opuštěná jeskyně (Nízší úroveň)",
+  "maps.points.abandoned_mines_cave.title": "Jít dolů → Opuštěná jeskyně (nižší patro)",
   "maps.points.abandoned_mines_cave.title-2": "Hluboko do opuštěné důlové šachty",
   "maps.points.abandoned_mines_cave.title-3": "Strapline v důlním tunelu",
   "maps.points.abandoned_mines_cave.title-4": "Útok zombie",
   "maps.points.abandoned_mines_cave.title-5": "Bazén v jeskyně",
-  "maps.points.abandoned_mines_cave.title-6": "Padnout do jámy → Opuštěná jeskyně (Nízší úroveň)"
+  "maps.points.abandoned_mines_cave.title-6": "Pád do jámy → Opuštěná jeskyně (nižší patro)"
 }

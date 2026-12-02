@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "下りる → 蜘蛛の洞窟",
-  "maps.points.starting_forest.a04.title": "下りる → 虚ろ墓の坑道",
-  "maps.points.starting_forest.a05.title": "通路 → アンダーキープ墓地",
   "maps.points.starting_forest.choice-xp-2": "30 ゴールドが必要です。40 経験値 は一度だけ授与されます。",
   "maps.points.starting_forest.choice-xp-4": "20 ゴールドが必要です。40 経験値 は一度だけ授与されます。",
   "maps.points.starting_forest.detail": "『商人との出会い』:商人の鍵",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "奇妙な匂いが漂っている。酸っぱく、甘く、かすかに毒の気配がする。前方には、とうに打ち捨てられた広大なリンゴ園が広がっている。",
   "maps.points.starting_forest.n07.detail": "墓が何かの獣に掘り返されている。骨が散らばり、きれいにしゃぶり尽くされている。",
   "maps.points.starting_forest.n08.detail": "ひび割れた石と砕けた木の幹が散乱している。無理に押し通るのは不可能だと一目でわかる。",
-  "maps.points.starting_forest.t01.title": "落とし穴に落ちる → 虚ろ墓の坑道",
   "maps.points.starting_forest.title": "墓地会議の手がかり",
   "maps.points.starting_forest.title-10": "山小屋",
   "maps.points.starting_forest.title-11": "森の塔",

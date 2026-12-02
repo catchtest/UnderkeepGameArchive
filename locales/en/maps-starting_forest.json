@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "Go downstairs → Spider Cave",
-  "maps.points.starting_forest.a04.title": "Go downstairs → Hollowgrave Tunnels",
-  "maps.points.starting_forest.a05.title": "Passage → Underkeep Cemetery",
   "maps.points.starting_forest.choice-xp-2": "Requires 30 gold; 40 XP is awarded only once",
   "maps.points.starting_forest.choice-xp-4": "Requires 20 gold; 40 XP is awarded only once",
   "maps.points.starting_forest.detail": "\"Meeting with the Merchant\":Trader Key",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "A strange scent hangs in the air. Sour, sweet, and faintly poisonous. Ahead lies a vast apple orchard, long abandoned.",
   "maps.points.starting_forest.n07.detail": "The grave was opened by some animal. Bones lie scattered, picked clean.",
   "maps.points.starting_forest.n08.detail": "Cracked stones and shattered tree trunks are strewn about, making it clear that forcing a path through is impossible.",
-  "maps.points.starting_forest.t01.title": "Fall into the pit → Hollowgrave Tunnels",
   "maps.points.starting_forest.title": "Cemetery Meeting clue",
   "maps.points.starting_forest.title-10": "Forest Hut",
   "maps.points.starting_forest.title-11": "Tower in the forest",

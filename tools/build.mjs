@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { dirname, extname, join, posix, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+import { readHeadingCharacters } from './heading-characters.mjs';
 
 const start = performance.now();
 const BATCH_SIZE = 32;
@@ -18,6 +19,8 @@ const { values } = parseArgs({ options: {
 const defaultLocale = values['default-locale'];
 const localeRoot = join(root, 'locales');
 const publicRoot = 'https://catchtest.github.io/UnderkeepGameArchive/';
+const gameVersion = '1.0.6';
+const siteAuthor = '蕭雲';
 const optimizerUrl = new URL('./pool-strings.mjs', import.meta.url);
 const [esbuild, stringOptimizer, optimizerSource, scriptLocalizer] = values.minify ? await Promise.all([
   import('esbuild'), import(optimizerUrl), readFile(optimizerUrl), import('./localized-scripts.mjs')
@@ -95,23 +98,23 @@ function revisionTable(entries) {
   return JSON.stringify(Object.fromEntries(Object.keys(table).sort().map(key => [key, table[key]])));
 }
 
-// Check new translations against the ranges the browser can actually load.
 const fontDir = join(root, 'fonts');
 const headingCSS = await readFile(join(fontDir, 'headings.css'), 'utf8');
 const fontFiles = new Set(await readdir(fontDir));
-const headingRanges = [];
+const fontCharacters = new Map();
 for (const [face] of headingCSS.matchAll(/@font-face\s*\{[^}]+\}/g)) {
   const filename = face.match(/url\("([^"?]+)(?:\?[^"]*)?"\)/)?.[1];
   if (!fontFiles.has(filename)) throw new Error('Missing heading font: ' + filename);
   const ranges = face.match(/unicode-range:\s*([^;]+);/)?.[1];
   if (!ranges) throw new Error('Missing character ranges for ' + filename);
+  const characters = new Set();
   for (const range of ranges.split(',')) {
     const [, first, last] = /^U\+([0-9A-F]+)(?:-([0-9A-F]+))?$/.exec(range.trim());
-    headingRanges.push('\\u{' + first + '}' + (last ? '-\\u{' + last + '}' : ''));
+    const end = parseInt(last ?? first, 16);
+    for (let value = parseInt(first, 16); value <= end; value++) characters.add(String.fromCodePoint(value));
   }
+  fontCharacters.set(filename, characters);
 }
-const missingGlyph = new RegExp('[^\\p{Cc}' + headingRanges.join('') + ']', 'u');
-const checkedGlyphs = new Set();
 
 async function readLocale(code) {
   if (Intl.getCanonicalLocales(code)[0] !== code) throw new Error('Use the canonical locale code for ' + code);
@@ -123,11 +126,6 @@ async function readLocale(code) {
     for (const [key, message] of Object.entries(JSON.parse(catalog))) {
       if (messages.has(key)) throw new Error(`Duplicate ${code} key ${key} in ${file}`);
       if (typeof message !== 'string') throw new Error(`Expected ${code} text for ${key} in ${file}`);
-      if (!checkedGlyphs.has(message)) {
-        const missing = message.match(missingGlyph);
-        if (missing) throw new Error(`Missing heading glyph ${missing[0]} in ${code}/${file} (${key})`);
-        checkedGlyphs.add(message);
-      }
       messages.set(key, message);
     }
   }
@@ -136,6 +134,20 @@ async function readLocale(code) {
 
 const localeDirs = (await readdir(localeRoot, { withFileTypes: true })).filter(entry => entry.isDirectory());
 const locales = await Promise.all(localeDirs.map(entry => entry.name).sort().map(readLocale));
+const cjkFonts = { 'zh-TW': 'noto-serif-tc.woff2', 'zh-CN': 'noto-serif-sc.woff2', ja: 'noto-serif-jp.woff2' };
+const messagesByCode = new Map(locales.map(({ code, messages }) => [code, messages]));
+const headings = await readHeadingCharacters([...messagesByCode.keys()], messagesByCode);
+for (const { code } of locales) {
+  const filename = cjkFonts[code] ?? 'noto-serif.woff2';
+  const characters = fontCharacters.get(filename);
+  if (!characters) throw new Error('Missing heading font rule for ' + filename);
+  const required = new Set(headings[code]);
+  const missing = [...required].filter(char => !characters.has(char));
+  const unused = cjkFonts[code] ? [...characters].filter(char => !required.has(char)) : [];
+  if (missing.length || unused.length) {
+    throw new Error(`Regenerate ${filename} for ${code} with tools/prepare_fonts.py (missing: ${missing.join('')}, unused: ${unused.join('')})`);
+  }
+}
 const rootLocale = locales.find(locale => locale.code === defaultLocale);
 if (!rootLocale) throw new Error('Unknown default locale: ' + defaultLocale);
 const languageOrder = code => code === 'zh-TW' ? 1 : code === 'zh-CN' ? 2 : 0;
@@ -334,6 +346,8 @@ function render(text, file, locale, menu, directory = locale.code) {
   });
   if (/\{\{t:/.test(result)) throw new Error(`Invalid locale reference in ${file}`);
   const content = result.replaceAll('{{site:assets}}', directory ? '../' : '')
+    .replaceAll('{{site:game-version}}', gameVersion)
+    .replace('{{site:author}}', siteAuthor)
     .replace('{{site:alternate-links}}', alternateLinks)
     .replace('{{site:language-menu}}', () => menu)
     .replace('{{site:footer-credit}}', () => footerCredit(locale))
@@ -357,6 +371,9 @@ const scriptBindings = {
     'underkeepLockedChestLootRule', 'underkeepUrnLoot']
 };
 const sourceByPath = new Map(sourceFiles);
+const framePath = join('images', 'flowchart-frame.svg.inc');
+const flowchartFrame = sourceByPath.get(framePath).trimEnd();
+sourceByPath.delete(framePath);
 const indexTemplate = sourceByPath.get('index.html');
 const cacheWorker = sourceByPath.get('shared-cache.js');
 const bundleTemplate = sourceByPath.get(siteScript);
@@ -385,7 +402,7 @@ for (const [relativePath, text] of sourceByPath) {
   } else if (extname(relativePath) === '.svg') {
     for (const locale of locales) {
       const file = join(locale.code, relativePath);
-      addCachedAsset(file, Buffer.from(render(text, relativePath, locale, '')));
+      addCachedAsset(file, Buffer.from(render(text.replace('{{site:flowchart-frame}}', () => flowchartFrame), relativePath, locale, '')));
     }
   } else {
     const template = path.startsWith('scripts/data/guide/')

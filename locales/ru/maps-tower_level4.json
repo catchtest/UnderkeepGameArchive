@@ -1,5 +1,4 @@
 {
-  "maps.points.tower_level4.a02.title": "Иди вниз. → Башня - уровень 3",
   "maps.points.tower_level4.detail": "Перед тобой возникает знакомое видение.",
   "maps.points.tower_level4.dialogue": "\"ИЗ ВСЕХ МОИХ СПУТНИКОВ НИКТО НЕ БЫЛ ПРЕДАННЕЕ.\"",
   "maps.points.tower_level4.dialogue-2": "\"Я ВЫРАСТИЛ ЕГО ИЗ ЯЙЦА.\"",
@@ -15,7 +14,6 @@
   "maps.points.tower_level4.n01.detail": "1 × 1 сетка",
   "maps.points.tower_level4.name": "Отпускные пункты на карте",
   "maps.points.tower_level4.title": "Вспоминания о гигантском драконе",
-  "maps.points.tower_level4.title-2": "Иди наверх. → Башня - уровень 5",
   "maps.points.tower_level4.w01.detail": "Направление по направлению при посадке",
   "maps.points.tower_level4.wall-sign.tower4_1": "Иногда нужно двигаться вперед, поэтому сначала нужно сделать шаг назад."
 }

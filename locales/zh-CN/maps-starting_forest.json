@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "下楼 → 蜘蛛洞窟",
-  "maps.points.starting_forest.a04.title": "下楼 → 空墓隧道",
-  "maps.points.starting_forest.a05.title": "通道 → Underkeep 墓园",
   "maps.points.starting_forest.choice-xp-2": "有 30 金币，其中 40 XP 仅一次",
   "maps.points.starting_forest.choice-xp-4": "有 20 金币，其中 40 XP 仅一次",
   "maps.points.starting_forest.detail": "「与商人会面」：商人钥匙",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "空气中悬着一股奇怪的气味。酸、甜，还带着一丝毒性。 前方是一座巨大的苹果园，早已废弃。",
   "maps.points.starting_forest.n07.detail": "坟墓被某种动物刨开了。骨骸散落，已被啃净。",
   "maps.points.starting_forest.n08.detail": "裂开的石头和断裂的树干散落一地，显然无法强行通过。",
-  "maps.points.starting_forest.t01.title": "落坑 → 空墓隧道",
   "maps.points.starting_forest.title": "墓园会面线索",
   "maps.points.starting_forest.title-10": "森林小屋",
   "maps.points.starting_forest.title-11": "森林中的塔",

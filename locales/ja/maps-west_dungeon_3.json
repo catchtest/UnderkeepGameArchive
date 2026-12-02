@@ -1,6 +1,4 @@
 {
-  "maps.points.west_dungeon_3.a02.title": "上る → 沈黙の謎",
-  "maps.points.west_dungeon_3.a04.title": "上る → 溶鉱炉",
   "maps.points.west_dungeon_3.b01.detail": "(-13, -70)でセンサーを踏んで「地下ジャイアント」をトリガーし、「位置を守る」を選択します。戦闘準備中。",
   "maps.points.west_dungeon_3.b02.detail": "(-13, -70) の感圧板を踏み、「地下の巨人」のイベントを進める。",
   "maps.points.west_dungeon_3.detail": "レバーを引く。",
@@ -66,7 +64,6 @@
   "maps.points.west_dungeon_3.title-3": "巨人を燃やす枝のバンド",
   "maps.points.west_dungeon_3.title-4": "鍛造炉の発見",
   "maps.points.west_dungeon_3.title-5": "地下巨人",
-  "maps.points.west_dungeon_3.title-6": "通路→沈黙の謎",
   "maps.points.west_dungeon_3.wall-sign.incinerator_unit_01_sign": "焼却炉1\n\n焼却炉のすべてのドアをロックします。\n\nメインレバーをプルダウンし、部屋が空であることを確認します。",
   "maps.points.west_dungeon_3.wall-sign.master_lever": "主なレバー"
 }

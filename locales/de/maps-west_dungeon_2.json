@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "In die Grube fallen → Der Schmelzofen",
-  "maps.points.west_dungeon_2.a06.title": "Geh nach oben . → Seelenschmiede - Äußere Hallen",
-  "maps.points.west_dungeon_2.a07.title": "Geh nach unten . → Der Schmelzofen",
   "maps.points.west_dungeon_2.l02.detail": "Dietrich-Set, Lucille",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,12,\"item_key_lockpick\"],[14,21,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "Gebrochener Knochen, Knochen",

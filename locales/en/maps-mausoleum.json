@@ -1,7 +1,4 @@
 {
-  "maps.points.mausoleum.a01.title": "Go upstairs → Underkeep Cemetery",
-  "maps.points.mausoleum.a02.title": "Go downstairs → Cells of the Forgotten",
-  "maps.points.mausoleum.a04.title": "Go downstairs → Chambers of Endless Sleep",
   "maps.points.mausoleum.detail": "You step into a chamber disturbingly orderly compared to the rest of the mausoleum. A table covered in scrolls, a bed tucked against the wall, and a dusty library stand in eerie contrast to the surrounding decay.",
   "maps.points.mausoleum.detail-11": "With the Scroll of Binding, interact with the pentagram at (10, -16). If the circle is intact, choose “Try to read the Book.” and then “Complete the Ritual. Summon Ixarion.”",
   "maps.points.mausoleum.detail-12": "Golden Key of Maltherion, Crimson Ring, Staff of Ice Crystals, Golden Coins ×6",

@@ -1,5 +1,4 @@
 {
-  "maps.points.abandoned_mines_cave.a01.title": "Monter à l'étage supérieur → Tunnels de Hollowgrave",
   "maps.points.abandoned_mines_cave.detail": "Vous descendez plus profondément sous terre. Les pierres craquent sous vos pas, des gouttes résonnent dans l'obscurité... et quelque chose, plus loin, se traîne.",
   "maps.points.abandoned_mines_cave.detail-11": "Les ennemis n’ont pas encore bu l’eau du bassin\nEau déjà bu dans les étangs",
   "maps.points.abandoned_mines_cave.detail-3": "Votre pied accroche un fil fin tendu en travers du tunnel.",
@@ -54,7 +53,7 @@
   "maps.points.abandoned_mines_cave.n03.detail": "Tunnels de Hollowgrave (26, -21)",
   "maps.points.abandoned_mines_cave.n04.detail": "Tunnels de Hollowgrave (26, -20)",
   "maps.points.abandoned_mines_cave.n05.detail": "Tunnels de Hollowgrave (27, -19)",
-  "maps.points.abandoned_mines_cave.title": "Montez les escaliers → Caverne Abandonnée (En bas)",
+  "maps.points.abandoned_mines_cave.title": "Descendre → Caverne Abandonnée (En bas)",
   "maps.points.abandoned_mines_cave.title-2": "En profondeur dans la grotte abandonnée",
   "maps.points.abandoned_mines_cave.title-3": "Piste glissante dans la forêt noire",
   "maps.points.abandoned_mines_cave.title-4": "Attaque zombie",

@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "Впадая в яму → Горнило",
-  "maps.points.west_dungeon_2.a06.title": "Иди наверх. → Кузня Душ - Внешние залы",
-  "maps.points.west_dungeon_2.a07.title": "Иди вниз. → Горнило",
   "maps.points.west_dungeon_2.l02.detail": "Отмычки., Люсиль",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,8,\"item_key_lockpick\"],[10,16,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "Сломанная кость, Кость",

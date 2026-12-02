@@ -1,6 +1,4 @@
 {
-  "maps.points.west_dungeon_3.a02.title": "上楼 → 寂静谜厅",
-  "maps.points.west_dungeon_3.a04.title": "上楼 → 熔炉",
   "maps.points.west_dungeon_3.b01.detail": "踩上（-13, -70）的感应板触发「地下巨人」，并选择「守住阵地。准备战斗」。",
   "maps.points.west_dungeon_3.b02.detail": "踩上（-13, -70）的感应板，继续「地下巨人」事件。",
   "maps.points.west_dungeon_3.detail": "你拉下杠杆。",
@@ -66,7 +64,6 @@
   "maps.points.west_dungeon_3.title-3": "放弃焚烧巨人分支",
   "maps.points.west_dungeon_3.title-4": "发现灵魂锻造炉",
   "maps.points.west_dungeon_3.title-5": "地下巨人",
-  "maps.points.west_dungeon_3.title-6": "通道 → 寂静谜厅",
   "maps.points.west_dungeon_3.wall-sign.incinerator_unit_01_sign": "一号焚化炉\n\n关妥焚化室的所有门。\n\n拉下主拉杆前，确认室内已清空。",
   "maps.points.west_dungeon_3.wall-sign.master_lever": "主拉杆"
 }

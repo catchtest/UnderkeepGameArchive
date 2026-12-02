@@ -1,6 +1,4 @@
 {
-  "maps.points.west_dungeon_3.a02.title": "- ¿Por qué no subes? → Los enigmas silenciosos",
-  "maps.points.west_dungeon_3.a04.title": "- ¿Por qué no subes? → El Horno",
   "maps.points.west_dungeon_3.b01.detail": "Pulsa el sensor en (-13, -70) para activar el \"Gigante Subterráneo\", y seleccione \"Defender la posición. Prepararse para la batalla\".",
   "maps.points.west_dungeon_3.b02.detail": "Ponga el sensor en (-13, -70) y continúa con el evento \"Gigante Subterráneo\".",
   "maps.points.west_dungeon_3.detail": "Tiras de la palanca.",
@@ -66,7 +64,6 @@
   "maps.points.west_dungeon_3.title-3": "Abandonar la rama de quemar a los gigantes",
   "maps.points.west_dungeon_3.title-4": "El descubrimiento del horno de forja del alma",
   "maps.points.west_dungeon_3.title-5": "Gigantes subterráneos",
-  "maps.points.west_dungeon_3.title-6": "El pasaje → Los enigmas silenciosos",
   "maps.points.west_dungeon_3.wall-sign.incinerator_unit_01_sign": "Incinerador número uno\n\nCierra todas las puertas de la cámara de incineración.\n\nBaja la palanca principal, Asegúrate de que la habitación esté vacía.",
   "maps.points.west_dungeon_3.wall-sign.master_lever": "La palanca principal"
 }

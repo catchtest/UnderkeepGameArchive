@@ -1,5 +1,4 @@
 {
-  "maps.points.tower_level4.a02.title": "Idź na dół. → Wieża Piętro 3",
   "maps.points.tower_level4.detail": "Znajome widmo pojawia się przed tobą.",
   "maps.points.tower_level4.dialogue": "\"Z CAŁEJ MOJEJ DRUŻYNY NIE BYŁO NIKOGO WIERNIEJSZEGO.\"",
   "maps.points.tower_level4.dialogue-2": "\"WYCHOWAŁEM GO OD JAJKA.\"",
@@ -15,7 +14,6 @@
   "maps.points.tower_level4.n01.detail": "1 × 1 siatka",
   "maps.points.tower_level4.name": "Punkty spadkowe na mapie",
   "maps.points.tower_level4.title": "Wspomnienia o olbrzymim smoku",
-  "maps.points.tower_level4.title-2": "Idź na górę. → Wieża Piętro 5",
   "maps.points.tower_level4.w01.detail": "Kierowanie w kierunku lądowania",
   "maps.points.tower_level4.wall-sign.tower4_1": "Czasami musisz iść naprzód, więc musisz zrobić krok wstecz."
 }

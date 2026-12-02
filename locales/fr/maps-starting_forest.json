@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "Montez les escaliers → Caverne des Araignées",
-  "maps.points.starting_forest.a04.title": "Montez les escaliers → Tunnels de Hollowgrave",
-  "maps.points.starting_forest.a05.title": "Passage → Cimetière d'Underkeep",
   "maps.points.starting_forest.choice-xp-2": "Exige 30 pièces d’or ; 40 points d’expérience ne sont attribués qu’une seule fois",
   "maps.points.starting_forest.choice-xp-4": "Exige 20 pièces d’or ; 40 points d’expérience ne sont attribués qu’une seule fois",
   "maps.points.starting_forest.detail": "“Rencontre avec le marchand” :Clé du marchand",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "Une odeur étrange flotte dans l'air : aigre, sucrée, et subtilement toxique. Devant s'étend un vaste verger de pommiers, abandonné depuis longtemps.",
   "maps.points.starting_forest.n07.detail": "La tombe a été ouverte par un animal quelconque. Des os épars gisent autour, entièrement nettoyés.",
   "maps.points.starting_forest.n08.detail": "Des pierres fissurées et des troncs éclatés jonchent le sol, rendant évident qu'aucun passage forcé n'est possible.",
-  "maps.points.starting_forest.t01.title": "Chute dans la fosse → Tunnels de Hollowgrave",
   "maps.points.starting_forest.title": "Indice pour la rencontre au cimetière",
   "maps.points.starting_forest.title-10": "La cabane dans la forêt",
   "maps.points.starting_forest.title-11": "La tour dans la forêt",

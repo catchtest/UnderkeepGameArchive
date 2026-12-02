@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "Jdi dolů. → Pavoučí jeskyně",
-  "maps.points.starting_forest.a04.title": "Jdi dolů. → Prázdnohrobské tunely",
-  "maps.points.starting_forest.a05.title": "Procházka → Hřbitov Underkeep",
   "maps.points.starting_forest.choice-xp-2": "Potřebuje 30 zlatých , 40 XP je uděleno jen jednou .",
   "maps.points.starting_forest.choice-xp-4": "Vyžaduje 20 zlatých; 40 XP je uděleno pouze jednou",
   "maps.points.starting_forest.detail": "\"Setkání s obchodníkem\":Obchodníkův klíč",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "Vzduchem se nese podivná vůně. Kyselá, nasládlá a lehce jedovatá. Před vámi se rozprostírá rozlehlý jabloňový sad, opuštěný už celé věky.",
   "maps.points.starting_forest.n07.detail": "Hlína a kosti z hrobu jsou rozházené všude okolo. Podle stop drápů to muselo být pořádně hladové a vzteklé zvíře.",
   "maps.points.starting_forest.n08.detail": "Popraskané balvany a rozdrcené kmeny stromů zcela zatarasily cestu. Tudy to dál nepůjde.",
-  "maps.points.starting_forest.t01.title": "Padnout do jámy → Prázdnohrobské tunely",
   "maps.points.starting_forest.title": "Hřbitov - nápověď",
   "maps.points.starting_forest.title-10": "Lesní chatka",
   "maps.points.starting_forest.title-11": "Věž v lese",

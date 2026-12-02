@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "Caer en el pozo → El Horno",
-  "maps.points.west_dungeon_2.a06.title": "- ¿Por qué no subes? → Salas exteriores de Soulforge",
-  "maps.points.west_dungeon_2.a07.title": "Baja abajo . → El Horno",
   "maps.points.west_dungeon_2.l02.detail": "Herramientas de ganzuado, Lucille",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,24,\"item_key_lockpick\"],[26,33,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "Hueso roto, Hueso",

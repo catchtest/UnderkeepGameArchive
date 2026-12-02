@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_1.a02.title": "Geh nach unten . → Die stummen Rätsel",
-  "maps.points.west_dungeon_1.a03.title": "Geh nach oben . → Seelenschmiede - Ost-Garten",
-  "maps.points.west_dungeon_1.a04.title": "Geh nach oben . → Seelenschmiede - West-Garten",
   "maps.points.west_dungeon_1.detail": "Ihr steht vor einer gewaltigen Steintür. Acht kreisrunde Vertiefungen sind in ihre Oberfläche eingemeißelt, jede davon sichtlich für einen Schlüssel geformt. Es gibt keinen Zweifel: Nur wenn ihr all diese acht seltsamen Schlüssel findet, wird sich der Weg nach vorne öffnen.",
   "maps.points.west_dungeon_1.dialogue": "Ihr steht vor einer gewaltigen Steintür. Acht kreisrunde Vertiefungen sind in ihre Oberfläche eingemeißelt, jede davon sichtlich für einen Schlüssel geformt. Es gibt keinen Zweifel: Nur wenn ihr all diese acht seltsamen Schlüssel findet, wird sich der Weg nach vorne öffnen.",
   "maps.points.west_dungeon_1.dialogue-2": "Folge-Dialog (mit 8 blauen Schlüsselschlägen)",
@@ -9,7 +6,7 @@
   "maps.points.west_dungeon_1.dialogue-4": "Folge-Dialog (ohne die benötigten 8 blauen Tasten)",
   "maps.points.west_dungeon_1.dialogue-5": "Euch fehlen einige Schlüssel. Die Ruinen werden ihre Geheimnisse nicht so leicht preisgeben.",
   "maps.points.west_dungeon_1.f01.detail": "Zufallsbeute von Schleimen, Zufallsbeute von Schleimen, Zufallsbeute von Schleimen, Zufallsbeute von Schleimen",
-  "maps.points.west_dungeon_1.f01.detail-2": "Schlime fällt zufällig:Handaxt, Streitaxt, Rostige Handaxt, Rostige Kettenstiefel, Rostiges Langschwert, Eisen-Große Axt, Goldmünzen ×3, Goldmünzen ×4, Goldmünzen ×2, Goldmünzen ×5, Heiltrank, Ausdauertrank",
+  "maps.points.west_dungeon_1.f01.detail-2": "Schlime fällt zufällig:Handaxt, Streitaxt, Rostige Handaxt, Rostige Kettenstiefel, Rostiges Langschwert, Rostige Großaxt, Goldmünzen ×3, Goldmünzen ×4, Goldmünzen ×2, Goldmünzen ×5, Heiltrank, Ausdauertrank",
   "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[23,30,\"item_hand_axe\"],[32,41,\"item_battle_axe\"],[43,58,\"item_rusty_hand_axe\"],[60,81,\"item_rusty_chain_boots\"],[83,103,\"item_rusty_longsword\"],[105,120,\"item_rusty_great_axe\"],[122,132,\"item_coins\"],[137,147,\"item_coins\"],[152,162,\"item_coins\"],[167,177,\"item_coins\"],[182,191,\"item_heal_potion\"],[193,206,\"item_endurance_potion\"]]",
   "maps.points.west_dungeon_1.l01.detail": "Eisspeer, Schild des Schutzes",
   "maps.points.west_dungeon_1.l01.detail.item-links": "[[0,8,\"item_ice_spear\"],[10,29,\"item_shield_of_protection\"]]",

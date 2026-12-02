@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "Иди наверх. → Гримфен",
   "maps.points.swamp_dungeon1.b01.detail": "Победите лидера болота (-15, 2). Этот пункт становится временно доступным во время мероприятий после события, полезным для лидера, чтобы погрузиться вниз.",
   "maps.points.swamp_dungeon1.detail": "Громобуд, Зелье маны, Эликсир Каменного Оберега",
   "maps.points.swamp_dungeon1.detail-10": "Она пуста",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "Красные корни распространяются с стен и туманной воды, а то, что питает их, находится под глубокими частями болота.",
   "maps.points.swamp_dungeon1.title": "Первый этап битвы вождя болота",
   "maps.points.swamp_dungeon1.title-2": "Второй этап битвы вождя болота",
-  "maps.points.swamp_dungeon1.title-3": "Иди вниз. → Гробница Корней",
   "maps.points.swamp_dungeon1.title-4": "После борьбы с лидером болота",
   "maps.points.swamp_dungeon1.title-5": "Зелье Громобуда (Рецепт)",
   "maps.points.swamp_dungeon1.x01.detail": "Появляется в контейнере или базе Шепчущая броня Место нахождения (5, -17)",

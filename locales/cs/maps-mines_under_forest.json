@@ -1,7 +1,4 @@
 {
-  "maps.points.mines_under_forest.a01.title": "Jdi nahoru. → Les Trnospáru",
-  "maps.points.mines_under_forest.a02.title": "Jdi dolů. → Opuštěná jeskyně",
-  "maps.points.mines_under_forest.a03.title": "Jdi dolů. → Krysí hnízdo",
   "maps.points.mines_under_forest.detail": "Vkládáte se přes trosky do temné kamenné komory Obnošená tunika Otočete se k vám, jejich kůže se odvrátila od jejich hnojeného těla a jejich oči jsou na vás upřeně pohlédnuty: možná, že byli dobrodružci, avšak nyní jsou ještě horší.",
   "maps.points.mines_under_forest.detail-3": "Vstoupíte do nízké komnaty osvětlené dohasínající pochodní. Po bednách a sudech neklidně poskakují stíny. Vzduch páchne potem, kouřem a kovovým odérem čerstvě prolité krve.",
   "maps.points.mines_under_forest.detail-5": "Vstoupíte do temné kamenné komory Obnošená tunika Otočete se k vám, jejich kůže se odvrátila od jejich hnojeného těla a jejich oči jsou na vás upřeně pohlédnuty: možná, že byli dobrodružci, avšak nyní jsou ještě horší.",
@@ -85,7 +82,6 @@
   "maps.points.mines_under_forest.n05.detail": "Les Trnospáru (1, -30)",
   "maps.points.mines_under_forest.n07.detail": "Věděl jsi, že můžeš házet předměty? Jeden zvedni a hoď ho doprostřed obrazovky.",
   "maps.points.mines_under_forest.n08.detail": "Za železnou mříží vidíš paprsky denního světla. Konečně jsi blízko východu z tohohle prokletého místa.",
-  "maps.points.mines_under_forest.t01.title": "Padnout do jámy → Opuštěná jeskyně",
   "maps.points.mines_under_forest.title": "Zombie útočí na místě kolapsu",
   "maps.points.mines_under_forest.title-2": "Setkání s monstrem , který jedí lidi ",
   "maps.points.mines_under_forest.title-3": "Útoky zombie",

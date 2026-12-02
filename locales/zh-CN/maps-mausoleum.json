@@ -1,7 +1,4 @@
 {
-  "maps.points.mausoleum.a01.title": "上楼 → Underkeep 墓园",
-  "maps.points.mausoleum.a02.title": "下楼 → 被遗忘者的牢房",
-  "maps.points.mausoleum.a04.title": "下楼 → 永眠之室",
   "maps.points.mausoleum.detail": "你走进一间与陵墓其余部分相比整洁得诡异的石室。铺满 卷轴的书桌、靠墙的床、积灰的书架，与周围的腐朽形成 怪异的对比。",
   "maps.points.mausoleum.detail-11": "持有束缚卷轴，在（10, -16）操作五芒星法阵。法阵尚未被破坏时，选「试着读那本书。」，再选「完成仪式。召唤伊克萨里昂。」。",
   "maps.points.mausoleum.detail-12": "马尔瑟里昂的金钥匙、猩红戒指、冰晶法杖、金币 ×6",

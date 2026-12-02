@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "Padnout do jámy → Výheň",
-  "maps.points.west_dungeon_2.a06.title": "Jdi nahoru. → Kovárna duší - Vnější síně",
-  "maps.points.west_dungeon_2.a07.title": "Jdi dolů. → Výheň",
   "maps.points.west_dungeon_2.l02.detail": "Paklíče, Lucille",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,7,\"item_key_lockpick\"],[9,16,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "Zlomená kost, Kost",

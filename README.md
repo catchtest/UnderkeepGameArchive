@@ -25,6 +25,8 @@ node tools/build.mjs --serve
 
 發佈用的靜態檔案輸出至 `dist/`。執行 `node tools/build.mjs` 可產生一般版本。若要產生與 GitHub Pages 相同的壓縮版本，先執行 `npm ci`，再執行 `node tools/build.mjs --minify`。
 
+繁中、簡中與日文各使用一個標題字型。若標題、圖鑑名稱或地圖地名的用字變動，建置會提示重建字型。安裝 `tools/font-requirements.txt` 中的 Python 套件，將 Google Fonts 的 Noto Serif TC、SC、JP 原始可變字型 TTF 放在同一個目錄，再執行 `python tools/prepare_fonts.py --cjk-only <TTF目錄>`。
+
 ## 民間翻譯來源
 
 - **繁體中文**　[bbfox0703](https://steamcommunity.com/id/comidiot/recommended/2411200) 的非官方繁體中文翻譯。

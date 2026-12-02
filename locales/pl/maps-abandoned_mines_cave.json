@@ -1,5 +1,4 @@
 {
-  "maps.points.abandoned_mines_cave.a01.title": "Idź na górę. → Tunele Hollowgrave",
   "maps.points.abandoned_mines_cave.detail": "Schodzisz głębiej pod ziemię. Kamienie chrzęszczą pod stopami, w ciemności kapie woda... a gdzieś przed tobą coś się wlecze.",
   "maps.points.abandoned_mines_cave.detail-11": "Wróg jeszcze nie wypił z basenu\nWoda z basenu już zużyta",
   "maps.points.abandoned_mines_cave.detail-3": "Twoja stopa zahacza o cienki drucik.",
@@ -54,10 +53,10 @@
   "maps.points.abandoned_mines_cave.n03.detail": "Tunele Hollowgrave (26, -21)",
   "maps.points.abandoned_mines_cave.n04.detail": "Tunele Hollowgrave (26, -20)",
   "maps.points.abandoned_mines_cave.n05.detail": "Tunele Hollowgrave (27, -19)",
-  "maps.points.abandoned_mines_cave.title": "Idź na dół. → Opuszczona Jaskinia (Niższy poziom)",
+  "maps.points.abandoned_mines_cave.title": "Zejście w dół → Opuszczona Jaskinia (Niższy poziom)",
   "maps.points.abandoned_mines_cave.title-2": "W głębi opuszczonej kopalni",
   "maps.points.abandoned_mines_cave.title-3": "Strapline w tunelu kopalni",
   "maps.points.abandoned_mines_cave.title-4": "Napad zombie",
   "maps.points.abandoned_mines_cave.title-5": "Poływ w jaskini",
-  "maps.points.abandoned_mines_cave.title-6": "Wpadek do jamy → Opuszczona Jaskinia (Niższy poziom)"
+  "maps.points.abandoned_mines_cave.title-6": "Upadek do dołu → Opuszczona Jaskinia (Niższy poziom)"
 }

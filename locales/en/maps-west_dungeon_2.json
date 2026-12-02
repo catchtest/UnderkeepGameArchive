@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "Fall into the pit → The Furnace",
-  "maps.points.west_dungeon_2.a06.title": "Go upstairs → Soulforge - Outer Halls",
-  "maps.points.west_dungeon_2.a07.title": "Go downstairs → The Furnace",
   "maps.points.west_dungeon_2.l02.detail": "Lockpick Tools, Lucille",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,14,\"item_key_lockpick\"],[16,23,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "Broken Bone, Bone",

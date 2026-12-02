@@ -1,29 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="{{t:walkthrough.story-flow.width|attr}}" height="1474" viewBox="0 0 1010 1474" role="img" aria-labelledby="title desc" lang="{{t:site.html-language|attr}}">
   <title id="title">{{t:walkthrough.story-flow.title-2}}</title>
   <desc id="desc">{{t:walkthrough.story-flow.description}}</desc>
-  <style>
-    :root { background: #131d24; }
-    text { font: 16px "Segoe UI", "Microsoft JhengHei UI", sans-serif; fill: #dce4e7; text-anchor: middle; }
-    .paths { fill: none; stroke: #91a7a0; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
-    .branch { stroke-dasharray: 4 4; }
-    .nodes rect { fill: #1e2b33; stroke: #50646b; }
-    .hub rect { fill: #283a40; stroke: #839d99; }
-    .hub text:first-of-type, .decision text { font-weight: 600; }
-    .nodes .decision rect { fill: #19272e; stroke: #96b2ae; stroke-dasharray: 3 3; }
-    .nodes .goal rect { fill: #39342b; stroke: #e5bb70; stroke-width: 1.5; }
-    .goal text:first-of-type { fill: #f0ce91; font-weight: 600; }
-    .labels rect { fill: #15222a; stroke: #486169; }
-    .labels text, .nodes .detail { font-size: 14px; fill: #c2d0d2; }
-  </style>
-  <defs>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="9" cy="9" r="1" fill="#36434a" />
-    </pattern>
-    <marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M0 0L8 4L0 8Z" fill="#91a7a0" />
-    </marker>
-  </defs>
-  <rect width="100%" height="100%" fill="url(#dots)" />
+{{site:flowchart-frame}}
   <g class="paths">
     <path id="L_forest_tunnel_0" d="M152 47 H315" />
     <path id="L_tunnel_village_0" d="M425 47 H620" />
@@ -147,7 +125,7 @@
     </g>
     <g id="forge">
       <rect x="633" y="878.47" width="134" height="40" rx="6" />
-      <text x="700" y="903.47">{{t:walkthrough.story-flow.line-30}}</text>
+      <text x="700" y="903.47">{{t:maps.names.west_dungeon_1}}</text>
     </g>
     <g id="axe">
       <rect x="623" y="986.76" width="154" height="58" rx="6" />
@@ -156,22 +134,22 @@
     </g>
     <g id="one">
       <rect x="44" y="1132.98" width="144" height="58" rx="6" />
-      <text x="116" y="1156.48">{{t:walkthrough.story-flow.line-33}}</text>
+      <text x="116" y="1156.48">{{t:guide.item_underkeep_key_1}}</text>
       <text x="116" y="1177.48" class="detail">{{t:walkthrough.story-flow.line-34}}</text>
     </g>
     <g id="two">
       <rect x="808" y="1132.98" width="152" height="58" rx="6" />
-      <text x="884" y="1156.48">{{t:walkthrough.story-flow.line-35}}</text>
+      <text x="884" y="1156.48">{{t:guide.item_underkeep_key_2}}</text>
       <text x="884" y="1177.48" class="detail">{{t:walkthrough.story-flow.line-36}}</text>
     </g>
     <g id="three">
       <rect x="459" y="1132.98" width="162" height="58" rx="6" />
-      <text x="540" y="1156.48">{{t:walkthrough.story-flow.line-37}}</text>
+      <text x="540" y="1156.48">{{t:guide.item_underkeep_key_3}}</text>
       <text x="540" y="1177.48" class="detail">{{t:walkthrough.story-flow.line-38}}</text>
     </g>
     <g id="four">
       <rect x="251" y="1132.98" width="144" height="58" rx="6" />
-      <text x="323" y="1156.48">{{t:walkthrough.story-flow.line-39}}</text>
+      <text x="323" y="1156.48">{{t:guide.item_underkeep_key_4}}</text>
       <text x="323" y="1177.48" class="detail">{{t:walkthrough.story-flow.line-40}}</text>
     </g>
     <g id="seal" class="hub">

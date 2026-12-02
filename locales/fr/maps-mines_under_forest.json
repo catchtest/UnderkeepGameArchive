@@ -1,7 +1,4 @@
 {
-  "maps.points.mines_under_forest.a01.title": "Monter à l'étage supérieur → Forêt Fangroot",
-  "maps.points.mines_under_forest.a02.title": "Montez les escaliers → Caverne Abandonnée",
-  "maps.points.mines_under_forest.a03.title": "Montez les escaliers → Nid de Rats",
   "maps.points.mines_under_forest.detail": "Vous traversez les pierres et pénétrez dans une chambre sombre en pierre. Quelques silhouettes vêtues de…Robe en lambeaux se tournent vers vous. Leurs peaux pendent de leurs chairs pourries, leurs yeux sans vie fixent vous intensément. Peut-être qu’ils étaient des aventuriers, mais aujourd’hui, ils sont devenus quelque chose de bien pire.",
   "maps.points.mines_under_forest.detail-3": "Vous entrez dans une chambre basse éclairée par une torche mourante. Les ombres tressaillent sur des caisses et des tonneaux, tentant de ne pas être remarquées. L'air est fait de sueur, de fumée et du picotement cuivré de quelque chose récemment taillé en morceaux.",
   "maps.points.mines_under_forest.detail-5": "Vous entrez dans une chambre sombre en pierre. Quelques silhouettes vêtues de…Robe en lambeaux se tournent vers vous. Leurs peaux pendent de leurs chairs pourries, leurs yeux sans vie fixent vous intensément. Peut-être qu’ils étaient des aventuriers, mais aujourd’hui, ils sont devenus quelque chose de bien pire.",
@@ -85,7 +82,6 @@
   "maps.points.mines_under_forest.n05.detail": "Forêt Fangroot (1, -30)",
   "maps.points.mines_under_forest.n07.detail": "Saviez-vous que tu pouvez lancer des objets ? Prenez-en un et lancez-le vers le centre de l'écran.",
   "maps.points.mines_under_forest.n08.detail": "Vous êtes surpris d'apercevoir la lumière du jour au-delà de la grille de fer. Il semble que vous approchiez enfin de la surface, après tout ce que vous avez enduré dans cet endroit maudit.",
-  "maps.points.mines_under_forest.t01.title": "Chute dans la fosse → Caverne Abandonnée",
   "maps.points.mines_under_forest.title": "Attaque de zombies au niveau de l’effondrement",
   "maps.points.mines_under_forest.title-2": "Rencontre avec un mangeur d’hommes",
   "maps.points.mines_under_forest.title-3": "Attaque de zombies",
