@@ -1,5 +1,4 @@
 {
-  "maps.points.abandoned_mines_cave.a01.title": "Иди наверх. → Туннели Пустой Могилы",
   "maps.points.abandoned_mines_cave.detail": "Ты спускаешься глубже под землю. Под ногами хрустит камень, во тьме капает вода... а где-то впереди что-то шаркает.",
   "maps.points.abandoned_mines_cave.detail-11": "Враг еще не выпил из бассейна\nВода из бассейна уже потреблена",
   "maps.points.abandoned_mines_cave.detail-3": "Твоя нога цепляет тонкую проволоку, натянутую поперёк туннеля.",
@@ -54,10 +53,10 @@
   "maps.points.abandoned_mines_cave.n03.detail": "Туннели Пустой Могилы (26, -21)",
   "maps.points.abandoned_mines_cave.n04.detail": "Туннели Пустой Могилы (26, -20)",
   "maps.points.abandoned_mines_cave.n05.detail": "Туннели Пустой Могилы (27, -19)",
-  "maps.points.abandoned_mines_cave.title": "Иди вниз. → Заброшенная пещера (Нижний уровень)",
+  "maps.points.abandoned_mines_cave.title": "Спуститься → Заброшенная пещера (Нижний уровень)",
   "maps.points.abandoned_mines_cave.title-2": "Глубоко в заброшенной шахте",
   "maps.points.abandoned_mines_cave.title-3": "Тоннельная рудничная линия",
   "maps.points.abandoned_mines_cave.title-4": "Нападение зомби",
   "maps.points.abandoned_mines_cave.title-5": "Бассейн в пещере",
-  "maps.points.abandoned_mines_cave.title-6": "Впадая в яму → Заброшенная пещера (Нижний уровень)"
+  "maps.points.abandoned_mines_cave.title-6": "Падение в яму → Заброшенная пещера (Нижний уровень)"
 }

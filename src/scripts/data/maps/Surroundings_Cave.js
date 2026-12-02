@@ -7,7 +7,7 @@ registerUnderkeepMap({
 "focusBounds": [-18.5,-7.5,29,25],
 "markers": [
 {"id":653,"key":"wall_sign","xy":[-10,10],"detail":{"{{t:common.displayed-text}}":"{{t:maps.points.surroundings_cave.wall-sign.four_paths_one_heart}}"}},
-{"id":1,"key":"cave_exit1","xy":[0,-1],"code":"A01","title":"{{t:maps.points.surroundings_cave.a01.title}}","detail":{"{{t:common.landing}}":"13, -50","{{t:common.entrance-direction}}":"{{t:common.north}}"},"destination":{"map":"Underkeep_Surroundings","xy":[13,-50],"id":141,"name":"{{t:maps.names.underkeep_surroundings}}"},"rotation":0,"nativeRotation":0},
+{"id":1,"key":"cave_exit1","xy":[0,-1],"code":"A01","title":"{{t:maps.travel.up}} → {{t:maps.names.underkeep_surroundings}}","detail":{"{{t:common.landing}}":"13, -50","{{t:common.entrance-direction}}":"{{t:common.north}}"},"destination":{"map":"Underkeep_Surroundings","xy":[13,-50],"id":141,"name":"{{t:maps.names.underkeep_surroundings}}"},"rotation":0,"nativeRotation":0},
 {"id":520,"key":"encounter_obelisk1_runes_read","xy":[-17,-3],"code":"E01","sources":[[519,["trigger"]],[686,["trigger"]]]},
 {"id":521,"key":"encounter_in_surround_cave","xy":[-1,-2],"code":"E02","triggerTiles":[[0,-2]],"sources":[[522,["toggle"]]],"displayXY":[0,-2]},
 {"id":516,"key":"encounter_obelisk_reached","xy":[-12,1],"code":"E03","triggerTiles":[[-10,1]],"targets":[[523,["open"]],[746,["open"]]],"sources":[[517,["toggle"]]],"displayXY":[-10,1]},

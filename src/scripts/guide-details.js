@@ -41,6 +41,8 @@ const guideDetails = (() => {
   const iconIndex = new Map(guide.icons.map((name, i) => [name, i]));
   const itemsById = new Map();
   const enemiesById = new Map();
+  const itemImmunities = new Set(['{{t:guide.warrior-skill_champions_grip.table-4|sq}}', '{{t:common.critical-immunity|sq}}', '{{t:guide.item_shaman_wrap.facts|sq}}']);
+  const itemRequirements = new Set(['{{t:common.require-strength|sq}}', '{{t:common.require-dexterity|sq}}', '{{t:common.require-wisdom|sq}}', '{{t:guide.item_cloak_of_emptiness.facts|sq}}']);
 
   function addData(data) {
     Object.assign(guide, data);
@@ -288,7 +290,7 @@ const guideDetails = (() => {
       category.append(node('span', properties.get('{{t:common.weapon-type|sq}}') || r.group));
       const badges = node('span', undefined, 'item-category-badges');
       const symbols = [];
-      if (properties.get('{{t:common.handedness|sq}}') === '{{t:common.two-handed|sq}}') symbols.push([0, '{{t:guide.ui.catalog-heading|sq}}']);
+      if (properties.get('{{t:common.handedness|sq}}') === '{{t:common.two-handed|sq}}') symbols.push([0, '{{t:common.two-handed|sq}}']);
       if (properties.get('{{t:guide.item_generic_rusty_hook_of_butcher.facts|sq}}') === '{{t:guide.item_generic_rusty_hook_of_butcher.facts-2|sq}}') symbols.push([1, '{{t:guide.item_generic_rusty_hook_of_butcher.facts-2|sq}}']);
       for (const [frame, label] of symbols) {
         const symbol = staffIcon(frame);
@@ -331,22 +333,39 @@ const guideDetails = (() => {
     return section;
   }
 
+  // Word order varies by language (e.g. "Fire Resistance" and "Résistance au feu").
+  const itemFactStyles = new Map();
+  const styleGroups = {
+    'damage-detail': ['{{t:common.base-damage|sq}}', '{{t:common.sharpness|sq}}', '{{t:common.armor-penetration|sq}}'],
+    'item-recovery': ['{{t:common.restore-health|sq}}', '{{t:common.restore-stamina|sq}}', '{{t:common.restore-mana|sq}}'],
+    'item-feature': ['{{t:common.xp|sq}}'],
+    'item-fire': ['{{t:common.fire-resistance|sq}}', '{{t:guide.wizard-skill_fire_spark.table|sq}}', '{{t:guide.wizard-skill_dragon_arcana.table|sq}}',
+      '{{t:guide.wizard-skill_fire_spark.table-2|sq}}', '{{t:guide.item_cinderboots.facts|sq}}'],
+    'item-ice': ['{{t:common.ice-resistance|sq}}', '{{t:guide.wizard-skill_ice_shard.table|sq}}', '{{t:guide.wizard-skill_dragon_arcana.table-2|sq}}',
+      '{{t:guide.wizard-skill_ice_shard.table-2|sq}}', '{{t:guide.item_hat_of_winter.facts|sq}}'],
+    'item-lightning': ['{{t:common.lightning-resistance|sq}}', '{{t:guide.wizard-skill_static_shock.table|sq}}', '{{t:guide.wizard-skill_dragon_arcana.table-3|sq}}'],
+    'item-poison': ['{{t:common.poison-resistance|sq}}', '{{t:guide.enemy_snake.facts-2|sq}}', '{{t:guide.item_cobra_shortsword.facts|sq}}'],
+    'item-blood': ['{{t:common.blood-resistance|sq}}', '{{t:guide.item_crimson_ring.facts|sq}}', '{{t:guide.bloodmage-skill_blood_lance.table|sq}}'],
+    'item-void': ['{{t:guide.voidcaller-skill_null_bolt.table|sq}}']
+  };
+  for (const [style, labels] of Object.entries(styleGroups)) {
+    for (const label of labels) itemFactStyles.set(label, style);
+  }
+  const signedItemStats = new Set([
+    '{{t:common.armor|sq}}', '{{t:common.evasion|sq}}', '{{t:common.strength|sq}}', '{{t:common.dexterity|sq}}', '{{t:common.wisdom|sq}}',
+    '{{t:common.mana|sq}}', '{{t:common.health|sq}}', '{{t:common.xp|sq}}', '{{t:common.melee-protection|sq}}', '{{t:common.ranged-protection|sq}}',
+    '{{t:guide.warrior-skill_champions_grip.table|sq}}', '{{t:guide.warrior-skill_champions_grip.table-2|sq}}', '{{t:common.ranged-accuracy|sq}}',
+    '{{t:common.fire-resistance|sq}}', '{{t:common.ice-resistance|sq}}', '{{t:common.lightning-resistance|sq}}', '{{t:common.poison-resistance|sq}}', '{{t:common.blood-resistance|sq}}',
+    '{{t:common.spell-damage|sq}}', '{{t:guide.wizard-skill_dragon_arcana.table|sq}}', '{{t:guide.wizard-skill_dragon_arcana.table-2|sq}}',
+    '{{t:guide.wizard-skill_dragon_arcana.table-3|sq}}', '{{t:guide.item_crimson_ring.facts|sq}}'
+  ]);
   function itemFactRow([label, value]) {
-    if (['{{t:common.base-damage|sq}}', '{{t:common.sharpness|sq}}', '{{t:common.armor-penetration|sq}}'].includes(label)) return [label, value, undefined, 'damage-detail'];
-    if (label.startsWith('{{t:guide.ui.item-fact-row|sq}}')) return [label, value, undefined, 'item-recovery'];
-    const element = /^(?:{{t:common.fire|re}}|{{t:common.burning|re}}|{{t:common.ice|re}}|{{t:common.frozen|re}}|{{t:common.lightning|re}}|{{t:common.void|re}}|{{t:common.poison|re}}|{{t:common.poisoned|re}}|{{t:common.blood-magic|re}})/.exec(label)?.[0];
-    const damageStyle = {
-      {{t:common.fire|key}}: 'item-fire', {{t:common.burning|key}}: 'item-fire', {{t:common.ice|key}}: 'item-ice', {{t:common.frozen|key}}: 'item-ice', {{t:common.lightning|key}}: 'item-lightning',
-      {{t:common.void|key}}: 'item-void', {{t:common.poison|key}}: 'item-poison', {{t:common.poisoned|key}}: 'item-poison', {{t:common.blood-magic|key}}: 'item-blood'
-    }[element];
-    const bonus = ['{{t:common.evasion|sq}}', '{{t:common.armor|sq}}', '{{t:common.strength|sq}}', '{{t:common.dexterity|sq}}', '{{t:common.wisdom|sq}}', '{{t:common.mana|sq}}', '{{t:common.health|sq}}', '{{t:common.melee-protection|sq}}', '{{t:common.ranged-protection|sq}}',
-      '{{t:guide.warrior-skill_champions_grip.table|sq}}', '{{t:guide.warrior-skill_champions_grip.table-2|sq}}', '{{t:common.xp|sq}}'].includes(label) || /(?:{{t:common.resistance|re}}|{{t:common.hit-rate|re}}|{{t:common.spell-damage|re}})$/.test(label);
-    if (bonus && /^[+-]?\d+%?$/.test(value)) {
+    if (signedItemStats.has(label) && /^[+-]?\d+%?$/.test(value)) {
       const amount = Number.parseInt(value, 10);
       const unit = label === '{{t:common.evasion|sq}}' || value.endsWith('%') ? '%' : '';
       value = (amount > 0 ? '+' : '') + amount + unit;
     }
-    return [label, value, undefined, label === '{{t:common.xp|sq}}' ? 'item-feature' : damageStyle];
+    return [label, value, undefined, itemFactStyles.get(label)];
   }
 
   function itemSheet(r, detailRoute, options) {
@@ -367,11 +386,11 @@ const guideDetails = (() => {
         (label === '{{t:guide.item_generic_rusty_hook_of_butcher.facts|sq}}' && value === '{{t:guide.item_generic_rusty_hook_of_butcher.facts-2|sq}}')) continue;
       if (label === '{{t:guide.item_ring_of_lightning_bolt.facts|sq}}' && r.grantedSkill) {
         skill = itemSkill(value, r.grantedSkill);
-      } else if (label.startsWith('{{t:guide.ui.item-sheet|sq}}') && (value === '1' || value === '0')) {
+      } else if (itemImmunities.has(label)) {
         if (value === '1') immunities.append(node('li', label));
       } else if (label === '{{t:common.special-effect|sq}}' || label === '{{t:common.item-effect|sq}}') {
         effects.append(attributeElement('li', value, effectStyle));
-      } else if (label.startsWith('{{t:guide.ui.item-sheet-2|sq}}') || label === '{{t:guide.item_cloak_of_emptiness.facts|sq}}') {
+      } else if (itemRequirements.has(label)) {
         requirements.push([label, value]);
       } else if (label === '{{t:common.sell-price|sq}}') {
         salePrice = value;
@@ -475,6 +494,12 @@ const guideDetails = (() => {
     return badge;
   }
 
+  function attackEffectBadge([key, chance, duration, power]) {
+    let detail = '{{t:guide.enemy-effect|sq}}'.replace('{chance}', chance).replace('{duration}', duration);
+    if (power !== undefined) detail += '{{t:guide.enemy-effect-power|sq}}'.replace('{power}', power);
+    return statusBadge(key, detail);
+  }
+
   function enemyAttacks(attacks) {
     const skills = node('section', undefined, 'enemy-skills');
     skills.append(node('h3', '{{t:guide.ui.enemy-attacks|sq}}'));
@@ -496,7 +521,7 @@ const guideDetails = (() => {
       card.append(header, facts(attack.facts));
       if (attack.effects.length) {
         const effects = node('div', undefined, 'status-badges');
-        effects.append(...attack.effects.map(([key, detail]) => statusBadge(key, detail)));
+        effects.append(...attack.effects.map(attackEffectBadge));
         card.append(effects);
       }
       skills.append(card);
@@ -572,5 +597,5 @@ const guideDetails = (() => {
   }
 
   return { data: guide, addData, spriteIcon, route, placeLabel, sources, entryLinks, heading, facts, attributeText, attributeElement,
-    itemsById, enemiesById, artImage, inventoryIcon, coinPrice, itemFactRow, catalogTypes, renderDetail };
+    itemsById, enemiesById, artImage, inventoryIcon, coinPrice, itemFactRow, itemImmunities, catalogTypes, renderDetail };
 })();

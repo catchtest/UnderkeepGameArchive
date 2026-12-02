@@ -13,7 +13,7 @@ registerUnderkeepMap({
 "zone": "dung_swamp_env",
 "focusBounds": [3.5,-22.5,15,13],
 "markers": [
-{"id":6,"key":"dung_swamp_stairs_up","xy":[4,-11],"code":"A01","title":"{{t:maps.points.swamp_dungeon1.a01.title}}","detail":{"{{t:common.landing}}":"26, 12"},"detailOrder":["{{t:common.landing}}","{{t:common.entrance-direction}}"],"destination":{"map":"Swamp","xy":[26,12],"id":263,"name":"{{t:maps.names.swamp}}"}},
+{"id":6,"key":"dung_swamp_stairs_up","xy":[4,-11],"code":"A01","title":"{{t:maps.travel.up}} → {{t:maps.names.swamp}}","detail":{"{{t:common.landing}}":"26, 12"},"detailOrder":["{{t:common.landing}}","{{t:common.entrance-direction}}"],"destination":{"map":"Swamp","xy":[26,12],"id":263,"name":"{{t:maps.names.swamp}}"}},
 {"id":120,"key":"encounter_spider_obula","xy":[12,-20],"code":"E01","triggerTiles":[[13,-19]],"targets":[[28,["enable","set_hostility","enrage"]],[121,["teleport_party_to"]],[104,["disable"]]],"sources":[[104,["toggle"]]],"displayXY":[13,-19]},
 {"id":51,"key":"dung_swamp_grate_door","xy":[12,-19],"code":"M01","detail":{"{{t:common.initial-state}}":"{{t:common.close}}"},"sprite":"mtile_door","rotation":90,"native":"mtile_door","nativeRotation":90},
 {"id":72,"key":"dung_swamp_wooden_door_1","xy":[6,-14],"code":"M02","detail":{"{{t:common.initial-state}}":"{{t:common.close}}"},"rotation":0,"nativeRotation":0},

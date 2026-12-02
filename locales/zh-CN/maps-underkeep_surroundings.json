@@ -1,5 +1,4 @@
 {
-  "maps.points.underkeep_surroundings.a01.title": "下楼 → 破碎封印深处",
   "maps.points.underkeep_surroundings.choice-xp-11": "有 300 金币",
   "maps.points.underkeep_surroundings.choice-xp-19": "放入最后一块时",
   "maps.points.underkeep_surroundings.choice-xp-9": "有 250 金币",
@@ -7,7 +6,7 @@
   "maps.points.underkeep_surroundings.detail-10": "操作「机关」（7, -23）",
   "maps.points.underkeep_surroundings.detail-11": "操作「机关」（28, -19）",
   "maps.points.underkeep_surroundings.detail-12": "白色羽毛触到坟墓时，风停了。一道柔和的光把它变成了一根慈悲之羽。",
-  "maps.points.underkeep_surroundings.detail-12.item-links": "[[0,4,\"item_generic_white_feather\"],[28,32,\"item_feather_of_mercy\"]]",
+  "maps.points.underkeep_surroundings.detail-12.item-links": "[[0,4,\"item_generic_white_feather\"],[27,31,\"item_feather_of_mercy\"]]",
   "maps.points.underkeep_surroundings.detail-13": "将白羽毛放在 (29, -31) 的墓上。",
   "maps.points.underkeep_surroundings.detail-14": "直接获得 慈悲之羽",
   "maps.points.underkeep_surroundings.detail-14.item-links": "[[5,9,\"item_feather_of_mercy\"]]",
@@ -304,7 +303,6 @@
   "maps.points.underkeep_surroundings.title": "高塔大门与钥匙",
   "maps.points.underkeep_surroundings.title-10": "强盗营地",
   "maps.points.underkeep_surroundings.title-11": "蛇群遭遇",
-  "maps.points.underkeep_surroundings.title-12": "上楼 → 高塔入口",
   "maps.points.underkeep_surroundings.title-2": "初遇德鲁伊",
   "maps.points.underkeep_surroundings.title-3": "阅读方尖碑第 2 组符文",
   "maps.points.underkeep_surroundings.title-4": "阅读方尖碑第 3 组符文",

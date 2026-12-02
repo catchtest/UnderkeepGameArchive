@@ -1,7 +1,4 @@
 {
-  "maps.points.mausoleum.a01.title": "上樓 → 深堡墓園",
-  "maps.points.mausoleum.a02.title": "下樓 → 遺忘者牢房",
-  "maps.points.mausoleum.a04.title": "下樓 → 永眠之間",
   "maps.points.mausoleum.detail": "你走進一個房間，跟陵墓的其他地方比起來，這裡整齊得令人不安。一張堆滿卷軸的桌子、一張靠牆的床，還有一座積滿灰塵的書架，與周圍的腐朽形成詭異的對比。",
   "maps.points.mausoleum.detail-11": "持有束縛卷軸，在（10, -16）操作五芒星法陣。法陣尚未被破壞時，選「試著閱讀那本書。」，再選「完成儀式。召喚伊克薩利昂。」。",
   "maps.points.mausoleum.detail-12": "瑪瑟瑞昂的金鑰匙、緋紅戒指、冰晶法杖、金幣 ×6",
@@ -102,8 +99,8 @@
   "maps.points.mausoleum.l04.detail.item-links": "[[7,9,\"item_coins\"],[15,19,\"item_potion_cure_poison\"],[26,28,\"item_generic_ash\"],[35,37,\"item_bones01\"],[44,46,\"item_bones03\"]]",
   "maps.points.mausoleum.l07.detail": "發霉的麵包、老鼠口糧",
   "maps.points.mausoleum.l07.detail.item-links": "[[0,5,\"item_food_bread_mold\"],[6,10,\"item_food_ration\"]]",
-  "maps.points.mausoleum.l16.detail": "100% · 寶箱怪之心\n30% · 金幣 ×1–3\n10% · 斷骨、琥珀玫瑰、緋塔莓、月瓣花、日輝花、靈質、蟲顎",
-  "maps.points.mausoleum.l16.detail.item-links": "[[7,12,\"item_ingredient_mimic_heart\"],[19,21,\"item_coins\"],[33,35,\"item_bones01\"],[36,40,\"item_flower_amberrose\"],[41,44,\"item_flower_crimsonspire_berries\"],[45,48,\"item_flower_moonpetal\"],[49,52,\"item_flower_solarbloom\"],[53,55,\"item_ingredient_ectoplasm\"],[56,58,\"item_ingredient_mandibles\"]]",
+  "maps.points.mausoleum.l16.detail": "100% · 擬態怪之心\n30% · 金幣 ×1–3\n10% · 斷骨、琥珀玫瑰、緋峰漿果、月瓣花、日輝花、靈質、蟲顎",
+  "maps.points.mausoleum.l16.detail.item-links": "[[7,12,\"item_ingredient_mimic_heart\"],[19,21,\"item_coins\"],[33,35,\"item_bones01\"],[36,40,\"item_flower_amberrose\"],[41,45,\"item_flower_crimsonspire_berries\"],[46,49,\"item_flower_moonpetal\"],[50,53,\"item_flower_solarbloom\"],[54,56,\"item_ingredient_ectoplasm\"],[57,59,\"item_ingredient_mandibles\"]]",
   "maps.points.mausoleum.l21.detail": "金幣 ×4、火腿、會心之盔",
   "maps.points.mausoleum.l21.detail.item-links": "[[0,2,\"item_coins\"],[6,8,\"item_food_ham\"],[9,13,\"item_helm_of_striking\"]]",
   "maps.points.mausoleum.l22.detail": "鐵膚藥水、鎖子頭盔、初級法力藥水",

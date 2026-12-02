@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_1.a02.title": "Baja abajo . → Los enigmas silenciosos",
-  "maps.points.west_dungeon_1.a03.title": "- ¿Por qué no subes? → Jardín Este de Soulforge",
-  "maps.points.west_dungeon_1.a04.title": "- ¿Por qué no subes? → Soulforge - Jardín Oeste",
   "maps.points.west_dungeon_1.detail": "Te encuentras frente a una enorme puerta de piedra. Ocho huecos circulares están tallados en su superficie, cada uno con la forma perfecta para una llave. No cabe duda de que solo encontrando estas ocho extrañas llaves se abrirá el camino.",
   "maps.points.west_dungeon_1.dialogue": "Te encuentras frente a una enorme puerta de piedra. Ocho huecos circulares están tallados en su superficie, cada uno con la forma perfecta para una llave. No cabe duda de que solo encontrando estas ocho extrañas llaves se abrirá el camino.",
   "maps.points.west_dungeon_1.dialogue-2": "Diálogo de seguimiento (con 8 orbes de teclas azules)",
@@ -9,8 +6,8 @@
   "maps.points.west_dungeon_1.dialogue-4": "Diálogo de seguimiento (sin los 8 orbes de teclas azules requeridos)",
   "maps.points.west_dungeon_1.dialogue-5": "Te faltan algunas llaves. Las ruinas no revelarán sus secretos tan fácilmente.",
   "maps.points.west_dungeon_1.f01.detail": "Botín aleatorio de los limos, Botín aleatorio de los limos, Botín aleatorio de los limos, Botín aleatorio de los limos",
-  "maps.points.west_dungeon_1.f01.detail-2": "Las gotas de lixiviación son aleatorias:Hacha de mano, Hacha de batalla, Hacha de mano oxidada, Botas de malla oxidadas, Espada larga oxidada, Gran hacha de hierro, Monedas de oro ×3, Monedas de oro ×4, Monedas de oro ×2, Monedas de oro ×5, Poción de curación, Poción de estamina",
-  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[40,53,\"item_hand_axe\"],[55,71,\"item_battle_axe\"],[73,94,\"item_rusty_hand_axe\"],[96,119,\"item_rusty_chain_boots\"],[121,141,\"item_rusty_longsword\"],[143,163,\"item_rusty_great_axe\"],[165,179,\"item_coins\"],[184,198,\"item_coins\"],[203,217,\"item_coins\"],[222,236,\"item_coins\"],[241,259,\"item_heal_potion\"],[261,279,\"item_endurance_potion\"]]",
+  "maps.points.west_dungeon_1.f01.detail-2": "Las gotas de lixiviación son aleatorias:Hacha de mano, Hacha de batalla, Hacha de mano oxidada, Botas de malla oxidadas, Espada larga oxidada, Gran hacha oxidada, Monedas de oro ×3, Monedas de oro ×4, Monedas de oro ×2, Monedas de oro ×5, Poción de curación, Poción de estamina",
+  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[40,53,\"item_hand_axe\"],[55,71,\"item_battle_axe\"],[73,94,\"item_rusty_hand_axe\"],[96,119,\"item_rusty_chain_boots\"],[121,141,\"item_rusty_longsword\"],[143,161,\"item_rusty_great_axe\"],[163,177,\"item_coins\"],[182,196,\"item_coins\"],[201,215,\"item_coins\"],[220,234,\"item_coins\"],[239,257,\"item_heal_potion\"],[259,277,\"item_endurance_potion\"]]",
   "maps.points.west_dungeon_1.l01.detail": "Lanza de hielo, Escudo de protección",
   "maps.points.west_dungeon_1.l01.detail.item-links": "[[0,14,\"item_ice_spear\"],[16,36,\"item_shield_of_protection\"]]",
   "maps.points.west_dungeon_1.l03.detail": "Mineral de acero lunar, Anillo de impacto",

@@ -6,7 +6,7 @@ registerUnderkeepMap({
 "zone": "dung_swamp_env",
 "focusBounds": [-16.5,-11.5,18,18],
 "markers": [
-{"id":24,"key":"dung_swamp_stairs_up","xy":[-10,0],"code":"A01","title":"{{t:maps.points.swamp_dungeon2.a01.title}}","detail":{"{{t:common.landing}}":"4, 4"},"detailOrder":["{{t:common.landing}}","{{t:common.entrance-direction}}"],"destination":{"map":"Swamp_Dungeon1","xy":[4,4],"id":52,"name":"{{t:maps.names.swamp_dungeon1}}"}},
+{"id":24,"key":"dung_swamp_stairs_up","xy":[-10,0],"code":"A01","title":"{{t:maps.travel.up}} → {{t:maps.names.swamp_dungeon1}}","detail":{"{{t:common.landing}}":"4, 4"},"detailOrder":["{{t:common.landing}}","{{t:common.entrance-direction}}"],"destination":{"map":"Swamp_Dungeon1","xy":[4,4],"id":52,"name":"{{t:maps.names.swamp_dungeon1}}"}},
 {"id":50,"key":"encounter_swamp_roots_killed","xy":[-4,-13],"code":"E01","sources":[[44,["trigger"]]]},
 {"id":94,"key":"dung_swamp_secret_wall","xy":[-3,-1],"code":"S01","sources":[[119,["open","close"]]]},
 {"id":95,"key":"dung_swamp_secret_wall","xy":[-2,-1],"code":"S02","sources":[[119,["open","close"]]]},

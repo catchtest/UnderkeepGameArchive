@@ -1,7 +1,4 @@
 {
-  "maps.points.mines_under_forest.a01.title": "Idź na górę. → Bór Fangroot",
-  "maps.points.mines_under_forest.a02.title": "Idź na dół. → Opuszczona Jaskinia",
-  "maps.points.mines_under_forest.a03.title": "Idź na dół. → Gniazdo Szczurów",
   "maps.points.mines_under_forest.detail": "Ciemny kamień z kamienia Podarta Szata Oto oni zwracają się do ciebie. Ich skóra jest rozpuszczona od ich zgniłej ciała, a ich nieżywe oczy patrzą na ciebie.",
   "maps.points.mines_under_forest.detail-3": "Wchodzisz do niskiej komnaty oświetlonej dogasającą pochodnią. Cienie drgają na skrzyniach i beczkach, jakby same próbowały się ukryć. Powietrze pachnie potem, dymem i ostrym, metalicznym zapachem czegoś, co niedawno zostało rozczłonkowane.",
   "maps.points.mines_under_forest.detail-5": "Wchodzisz do ciemnej kamiennej komory Podarta Szata Oto oni zwracają się do ciebie. Ich skóra jest rozpuszczona od ich zgniłej ciała, a ich nieżywe oczy patrzą na ciebie.",
@@ -85,7 +82,6 @@
   "maps.points.mines_under_forest.n05.detail": "Bór Fangroot (1, -30)",
   "maps.points.mines_under_forest.n07.detail": "Czy wiesz, że możesz rzucać przedmiotami? Podnieś jeden z ekwipunku i przesuń go na środek ekranu.",
   "maps.points.mines_under_forest.n08.detail": "Ze zdumieniem dostrzegasz za żelazną kratą światło dnia. Wygląda na to, że po wszystkim, co przeszedłeś w tym przeklętym miejscu, wreszcie zbliżasz się do powierzchni.",
-  "maps.points.mines_under_forest.t01.title": "Wpadek do jamy → Opuszczona Jaskinia",
   "maps.points.mines_under_forest.title": "Ataki zombie w punkcie upadku",
   "maps.points.mines_under_forest.title-2": "Spotkanie z potworem jedzącym ludzi",
   "maps.points.mines_under_forest.title-3": "Ataki zombie",

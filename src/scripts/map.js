@@ -1266,7 +1266,7 @@ window.UNDERKEEP_ATLAS = {
 "button1": {"type":"mechanism","title":"{{t:maps.objects.button1}}","sprite":"etile_lever","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
 "button_skull": {"type":"mechanism","title":"{{t:maps.objects.button_skull}}","sprite":"etile_lever","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
 "campfire2": {"type":"item","title":"{{t:guide.item_recipe_item_food_toast.ingredients}}","detail":{"{{t:common.acquire-method}}":"{{t:maps.objects.campfire2.detail}}"},"sprite":"item_food_ham","rotation":0,"native":null,"nativeRotation":0,"isChest":false,"titleLinks":[[0,{{t:guide.item_recipe_item_food_toast.ingredients|length}},"item_food_ham"]]},
-"cave2_exit1": {"type":"passage","title":"{{t:maps.objects.cave2_exit1}}","sprite":"mtile_passage","native":"mtile_passage","isChest":false,"directExit":true},
+"cave2_exit1": {"type":"passage","title":"{{t:maps.travel.up}} → {{t:maps.names.caerlin_woods}}","sprite":"mtile_passage","native":"mtile_passage","isChest":false,"directExit":true},
 "cave2_pressure_plate": {"type":"mechanism","title":"{{t:maps.objects.cave2_pressure_plate}}","sprite":"mtile_pressure_plate","rotation":0,"native":"mtile_pressure_plate","nativeRotation":0,"isChest":false},
 "cave_alcove": {"type":"treasure","title":"{{t:common.wall-niche}}","sprite":"mtile_alcove","rotation":0,"native":"mtile_alcove","isChest":false},
 "cave_door": {"type":"mechanism","title":"{{t:maps.objects.cave_door}}","sprite":"mtile_door","native":"mtile_door","isChest":false},

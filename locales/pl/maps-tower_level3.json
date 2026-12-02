@@ -1,8 +1,6 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "Galeria",
   "maps.points.tower_level3.wall-sign.tower3_2": "Ciemnia",
-  "maps.points.tower_level3.a01.title": "Idź na górę. → Wieża Piętro 4",
-  "maps.points.tower_level3.a03.title": "Idź na dół. → Wieża Piętro 2",
   "maps.points.tower_level3.b01.detail": "Przepchnąć dwie statuetyki czarodzieja na boczny panel sensoryczny (1, -11 i 5, -11). Przepchnąć dwie statuetyki rycerzy na wewnętrzny panel sensoryczny (2, -11 i 4, -11). Otwórz tajne drzwi.",
   "maps.points.tower_level3.detail": "Obraz przedstawia wilki w ciemnym lesie. Przez chwilę wydają się niemal żywe. Plama krwi na podłodze pod obrazem nie sprawia, że scena staje się choć trochę mniej niepokojąca.",
   "maps.points.tower_level3.detail-2": "Wchodź w interakcję z wilkiem na obrazie (1, -9)",

@@ -1,7 +1,4 @@
 {
-  "maps.points.tower_level2.a01.title": "下りる → 塔の入口",
-  "maps.points.tower_level2.a02.title": "場面切り替え → 塔・第2層（汚染）",
-  "maps.points.tower_level2.a04.title": "上る → 塔・第3層",
   "maps.points.tower_level2.detail": "ダンジョントースト、 蘇生ポーション",
   "maps.points.tower_level2.detail.item-links": "[[0,9,\"item_food_toast\"],[11,18,\"item_potion_resurrection\"]]",
   "maps.points.tower_level2.wall-sign.tower2_1": "外側の人だけが目を覚ますべきです。",

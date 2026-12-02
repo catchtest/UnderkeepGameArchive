@@ -1,6 +1,4 @@
 {
-  "maps.points.west_dungeon_3.a02.title": "Go upstairs → The Silent Riddles",
-  "maps.points.west_dungeon_3.a04.title": "Go upstairs → The Furnace",
   "maps.points.west_dungeon_3.b01.detail": "Step on the sensor at (-13, -70) to trigger the \"Underground Giant\", and select \"Defend the position. Prepare for battle\".",
   "maps.points.west_dungeon_3.b02.detail": "Step on the sensor at (-13, -70) and continue with the \"Underground Giant\" event.",
   "maps.points.west_dungeon_3.detail": "You pull the lever.",
@@ -66,7 +64,6 @@
   "maps.points.west_dungeon_3.title-3": "Abandon the branch of burning the giants",
   "maps.points.west_dungeon_3.title-4": "Discovery of the Soul Forging Furnace",
   "maps.points.west_dungeon_3.title-5": "Underground Giants",
-  "maps.points.west_dungeon_3.title-6": "Passage → The Silent Riddles",
   "maps.points.west_dungeon_3.wall-sign.incinerator_unit_01_sign": "No. 1 incinerator\n\nLock all the doors of the incinerator chamber.\n\nPull down the main lever, Make sure the room is empty.",
   "maps.points.west_dungeon_3.wall-sign.master_lever": "Main lever"
 }

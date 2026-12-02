@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "Chute dans la fosse → La Fournaise",
-  "maps.points.west_dungeon_2.a06.title": "Monter à l'étage supérieur → Salles extérieures de Soulforge",
-  "maps.points.west_dungeon_2.a07.title": "Montez les escaliers → La Fournaise",
   "maps.points.west_dungeon_2.l02.detail": "Outils de crochetage, Lucille",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,20,\"item_key_lockpick\"],[22,29,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "Os brisé, Os",

@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "上楼 → 阴沼",
   "maps.points.swamp_dungeon1.b01.detail": "击败（-15, 2）的沼泽首领，进入战后事件时短暂启用，用于首领下潜的演出。",
   "maps.points.swamp_dungeon1.detail": "雷鸣药剂、法力药水、守御药剂",
   "maps.points.swamp_dungeon1.detail-10": "它是空的。",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "猩红的根须从墙壁和浑浊的水中一同蔓延。喂养它们的 东西在沼泽更深处的下面。继续前进之前，也许最好先 毁掉它。",
   "maps.points.swamp_dungeon1.title": "沼泽首领决战第一段",
   "maps.points.swamp_dungeon1.title-2": "沼泽首领决战第二段",
-  "maps.points.swamp_dungeon1.title-3": "下楼 → 根墓",
   "maps.points.swamp_dungeon1.title-4": "沼泽首领战后",
   "maps.points.swamp_dungeon1.title-5": "雷鸣药水（配方）",
   "maps.points.swamp_dungeon1.x01.detail": "出现在容器或基座 低语护甲，位置（5, -17）",

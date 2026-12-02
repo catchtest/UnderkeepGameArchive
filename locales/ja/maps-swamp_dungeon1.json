@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "上る → 陰鬱な沼地",
   "maps.points.swamp_dungeon1.b01.detail": "マーシュリーダー(-15, 2)を倒す。このポイントはイベント後のイベント中に一時的に利用可能になり、リーダーが飛び降りるのに便利です。",
   "maps.points.swamp_dungeon1.detail": "雷醒の水薬、 マナポーション、 護石の霊薬",
   "maps.points.swamp_dungeon1.detail-10": "空っぽだ。",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "壁と濁った水から色の根が広がります。それらに栄養を与えるものは、湿地の深い部分の下にあります。前進する前にそれらを破壊する方が良いかもしれません。",
   "maps.points.swamp_dungeon1.title": "第1次マーシュ・リーダーの戦い",
   "maps.points.swamp_dungeon1.title-2": "マーシュ・リーダーの戦いの第二段階",
-  "maps.points.swamp_dungeon1.title-3": "下に行く → 根の墓所",
   "maps.points.swamp_dungeon1.title-4": "沼地指導者の戦いの後",
   "maps.points.swamp_dungeon1.title-5": "雷醒の水薬 （レシピ）",
   "maps.points.swamp_dungeon1.x01.detail": "コンテナーまたはベース 囁きの鎧 位置 (5, -17) に表示されます。",

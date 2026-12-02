@@ -1,5 +1,4 @@
 {
-  "maps.points.abandoned_mines_cave.a01.title": "- ¿Por qué no subes? → Túneles de Hollowgrave",
   "maps.points.abandoned_mines_cave.detail": "Desciendes más profundamente bajo tierra. Las piedras crujen bajo tus pies, el agua gotea en la oscuridad... y en algún lugar más adelante, algo se arrastra.",
   "maps.points.abandoned_mines_cave.detail-11": "El enemigo aún no ha bebido de la piscina\nAgua de la piscina ya consumida",
   "maps.points.abandoned_mines_cave.detail-3": "Tu pie se engancha en un fino cable tendido a lo largo del túnel.",
@@ -54,7 +53,7 @@
   "maps.points.abandoned_mines_cave.n03.detail": "Túneles de Hollowgrave (26, -21)",
   "maps.points.abandoned_mines_cave.n04.detail": "Túneles de Hollowgrave (26, -20)",
   "maps.points.abandoned_mines_cave.n05.detail": "Túneles de Hollowgrave (27, -19)",
-  "maps.points.abandoned_mines_cave.title": "Baja abajo . → Cueva Avandonada (Nivel inferior)",
+  "maps.points.abandoned_mines_cave.title": "Bajar → Cueva Avandonada (Nivel inferior)",
   "maps.points.abandoned_mines_cave.title-2": "En lo profundo del pozo abandonado de la mina",
   "maps.points.abandoned_mines_cave.title-3": "Túnel de minas",
   "maps.points.abandoned_mines_cave.title-4": "Asalto de zombies",

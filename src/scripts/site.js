@@ -49,7 +49,7 @@ function bindUnderkeepSearch(input, signal, reveal) {
 
 function underkeepXp(value, withUnit = true) {
   const span = document.createElement('span');
-  const amount = typeof value === 'number' ? value.toLocaleString('{{t:site.number-locale|sq}}') : String(value);
+  const amount = typeof value === 'number' ? value.toLocaleString(underkeepSiteConfig.locale) : String(value);
   span.className = 'choice-xp';
   if (withUnit) {
     const format = underkeepSiteConfig.xpAmount;

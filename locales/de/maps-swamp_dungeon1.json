@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "Geh nach oben . → Grimm-Moor",
   "maps.points.swamp_dungeon1.b01.detail": "Schlagen Sie den Marsh Leader (-15, 2). Dieser Punkt wird vorübergehend während der Ereignisse nach dem Ereignis verfügbar und ist für den Führer nützlich, um nach unten zu tauchen.",
   "maps.points.swamp_dungeon1.detail": "Trank des Donnerrufs, Manatrank, Schutzstein-Elixier",
   "maps.points.swamp_dungeon1.detail-10": "Er ist leer.",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "Die roten Wurzeln breiten sich aus den Wänden und dem dunklen Wasser aus, und die Dinge, die sie nähren, befinden sich unterhalb der tieferen Teile des Sümpfes.",
   "maps.points.swamp_dungeon1.title": "Erste Phase der Schlacht des Marsh-Führers",
   "maps.points.swamp_dungeon1.title-2": "Zweite Phase der Schlacht des Marsh-Führers",
-  "maps.points.swamp_dungeon1.title-3": "Geh nach unten . → Das Wurzelgrab",
   "maps.points.swamp_dungeon1.title-4": "Nach der Sumpf-Führer-Schlacht",
   "maps.points.swamp_dungeon1.title-5": "Trank des Donnerrufs (Rezept)",
   "maps.points.swamp_dungeon1.x01.detail": "Auftreten im Behälter oder in der Basis Flüsternde Rüstung Standort (5, -17)",

@@ -1,6 +1,4 @@
 {
-  "maps.points.west_dungeon_3.a02.title": "Geh nach oben . → Die stummen Rätsel",
-  "maps.points.west_dungeon_3.a04.title": "Geh nach oben . → Der Schmelzofen",
   "maps.points.west_dungeon_3.b01.detail": "Drücken Sie den Sensor auf (-13, -70) um den \"Underground Giant\" auszulösen und wählen Sie \"Defense Position. Vorbereiten Sie sich auf den Kampf\".",
   "maps.points.west_dungeon_3.b02.detail": "Steigen Sie auf den Sensor bei (-13, -70) und fahren Sie mit dem \"Underground Giant\"-Ereignis fort.",
   "maps.points.west_dungeon_3.detail": "Ihr zieht den Hebel.",
@@ -66,7 +64,6 @@
   "maps.points.west_dungeon_3.title-3": "Verlassen Sie den Zweig des Brennens der Riesen",
   "maps.points.west_dungeon_3.title-4": "Die Entdeckung des Seelen-Schmiedehorns",
   "maps.points.west_dungeon_3.title-5": "Unterirdische Riesen",
-  "maps.points.west_dungeon_3.title-6": "Durchgang → Die stummen Rätsel",
   "maps.points.west_dungeon_3.wall-sign.incinerator_unit_01_sign": "Die Verbrennung Nr. 1\n\nSchließen Sie alle Türen der Verbrennungskammer ab.\n\nZiehen Sie den Hauptschub runter, Stellen Sie sicher, dass das Zimmer leer ist.",
   "maps.points.west_dungeon_3.wall-sign.master_lever": "Hauptlenker"
 }

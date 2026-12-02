@@ -1,7 +1,7 @@
 {
   "maps.points.caerlin_west_dungeon.f02.detail": "(14, -59)で祭壇上のを検索します。",
   "maps.points.caerlin_west_dungeon.f06.detail": "(3, -53) の石棺を操作する。",
-  "maps.points.caerlin_west_dungeon.h01.title": "金貨 × 12",
+  "maps.points.caerlin_west_dungeon.h01.title": "コイン × 12",
   "maps.points.caerlin_west_dungeon.l01.detail": "稲妻の冠、アメジスト、よろめきのメイス",
   "maps.points.caerlin_west_dungeon.l01.detail.item-links": "[[0,4,\"item_crown_of_lightning\"],[5,10,\"item_diamond_purple\"],[11,19,\"item_mace_stagger\"]]",
   "maps.points.caerlin_west_dungeon.l02.detail": "亡者の剣士』の登場です。",

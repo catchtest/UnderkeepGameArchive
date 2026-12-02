@@ -1,5 +1,4 @@
 {
-  "maps.points.tower_level4.a02.title": "下りる → 塔・第3層",
   "maps.points.tower_level4.detail": "見慣れた幻影が目の前に形をとる。",
   "maps.points.tower_level4.dialogue": "「我が友のうち、あれほど忠実な者はいなかった」",
   "maps.points.tower_level4.dialogue-2": "「卵から、我が育て上げたのだ」",
@@ -15,7 +14,6 @@
   "maps.points.tower_level4.n01.detail": "1 × 1 グリッド",
   "maps.points.tower_level4.name": "マップ上のドロップポイント",
   "maps.points.tower_level4.title": "巨大竜の記憶",
-  "maps.points.tower_level4.title-2": "2階に行く → 塔・第5層",
   "maps.points.tower_level4.w01.detail": "着陸時の向き",
   "maps.points.tower_level4.wall-sign.tower4_1": "時には前に進む必要があるので、最初に一歩戻らなければなりません。"
 }

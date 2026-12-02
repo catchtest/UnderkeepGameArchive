@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "Idź na górę. → Grimfen",
   "maps.points.swamp_dungeon1.b01.detail": "Pokonać przywódcę marszów (-15, 2). Punkt ten staje się tymczasowo dostępny podczas wydarzeń po wydarzeniu, przydatny dla przywódcy do nurkowania.",
   "maps.points.swamp_dungeon1.detail": "Esencja Przebudzenia Gromu, Mikstura Many, Eliksir Odporności na Żywioły",
   "maps.points.swamp_dungeon1.detail-10": "Jest pusta.",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "Skarlaty korzenie rozprzestrzeniają się z ścian i mrocznej wody.",
   "maps.points.swamp_dungeon1.title": "Pierwsza faza bitwy przywódcy bałwany",
   "maps.points.swamp_dungeon1.title-2": "Druga faza bitwy przywódcy bałwanów",
-  "maps.points.swamp_dungeon1.title-3": "Idź na dół. → Grobowiec Splątanych Korzeni",
   "maps.points.swamp_dungeon1.title-4": "Po bitwie przywódcy bagna",
   "maps.points.swamp_dungeon1.title-5": "Mikstura Przebudzenia Gromu (Receptura)",
   "maps.points.swamp_dungeon1.x01.detail": "Pojawi się w pojemniku lub podstawie Szepcząca Zbroja Położenie (5, -17)",

@@ -1,5 +1,4 @@
 {
-  "maps.points.abandoned_mines_cave.a01.title": "Geh nach oben . → Die Hohlgrab-Tunnel",
   "maps.points.abandoned_mines_cave.detail": "Ihr steigt tiefer in den Untergrund hinab. Steine knirschen unter euren Füßen, Wasser tropft im Dunkeln... und irgendwo weiter vorne schlurft etwas.",
   "maps.points.abandoned_mines_cave.detail-11": "Der Feind hat noch nicht aus dem Pool getrunken\nWasser aus dem Pool, das bereits verbraucht wurde",
   "maps.points.abandoned_mines_cave.detail-3": "Euer Fuß verfängt sich in einem dünnen Draht, der quer durch den Tunnel gespannt ist.",
@@ -54,10 +53,10 @@
   "maps.points.abandoned_mines_cave.n03.detail": "Die Hohlgrab-Tunnel (26, -21)",
   "maps.points.abandoned_mines_cave.n04.detail": "Die Hohlgrab-Tunnel (26, -20)",
   "maps.points.abandoned_mines_cave.n05.detail": "Die Hohlgrab-Tunnel (27, -19)",
-  "maps.points.abandoned_mines_cave.title": "Geh nach unten . → Verlassene Höhle (Niedrigeres Niveau)",
+  "maps.points.abandoned_mines_cave.title": "Nach unten gehen → Verlassene Höhle (untere Ebene)",
   "maps.points.abandoned_mines_cave.title-2": "Tief in den verlassenen Bergwerk",
   "maps.points.abandoned_mines_cave.title-3": "Minentunnelstrapline",
   "maps.points.abandoned_mines_cave.title-4": "Zombie-Angriff",
   "maps.points.abandoned_mines_cave.title-5": "Becken in der Höhle",
-  "maps.points.abandoned_mines_cave.title-6": "In die Grube fallen → Verlassene Höhle (Niedrigeres Niveau)"
+  "maps.points.abandoned_mines_cave.title-6": "In die Grube fallen → Verlassene Höhle (untere Ebene)"
 }

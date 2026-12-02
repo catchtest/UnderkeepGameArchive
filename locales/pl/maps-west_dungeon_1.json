@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_1.a02.title": "Idź na dół. → Sale Zagadek",
-  "maps.points.west_dungeon_1.a03.title": "Idź na górę. → Kuźnia Dusz - Wschodni Ogród",
-  "maps.points.west_dungeon_1.a04.title": "Idź na górę. → Kuźnia Dusz - Zachodni Ogród",
   "maps.points.west_dungeon_1.detail": "Przed tobą wyrastają ogromne kamienne wrota. W ich powierzchni wykuto osiem okrągłych zamków, każdy idealnie dopasowany do jednego z kluczy. Nie ma co do tego wątpliwości - dopiero zdobycie wszystkich ośmiu tajemniczych kluczy pozwoli ci ruszyć dalej.",
   "maps.points.west_dungeon_1.dialogue": "Przed tobą wyrastają ogromne kamienne wrota. W ich powierzchni wykuto osiem okrągłych zamków, każdy idealnie dopasowany do jednego z kluczy. Nie ma co do tego wątpliwości - dopiero zdobycie wszystkich ośmiu tajemniczych kluczy pozwoli ci ruszyć dalej.",
   "maps.points.west_dungeon_1.dialogue-2": "Kolejne rozmowy (posiadanie Błękitnego Klucza Sferycznego ×8)",
@@ -9,8 +6,8 @@
   "maps.points.west_dungeon_1.dialogue-4": "Dalszy dialog (bez wymaganych 8 błękitnych klawiszek)",
   "maps.points.west_dungeon_1.dialogue-5": "Nie masz jeszcze wszystkich kluczy. Ruiny najwyraźniej zamierzają zatrzymać swoje sekrety dla siebie.",
   "maps.points.west_dungeon_1.f01.detail": "Losowy łup ze szlamów, Losowy łup ze szlamów, Losowy łup ze szlamów, Losowy łup ze szlamów",
-  "maps.points.west_dungeon_1.f01.detail-2": "Slizka spada losowo:Toporek, Topór Bojowy, Zardzewiały Toporek, Zardzewiałe Buty Kolcze, Zardzewiały Długi Miecz, Żelazna Wielka siekiera, Złote Monety ×3, Złote Monety ×4, Złote Monety ×2, Złote Monety ×5, Mikstura Leczenia, Mikstura Kondycji",
-  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[20,27,\"item_hand_axe\"],[29,41,\"item_battle_axe\"],[43,62,\"item_rusty_hand_axe\"],[64,87,\"item_rusty_chain_boots\"],[89,112,\"item_rusty_longsword\"],[114,137,\"item_rusty_great_axe\"],[139,151,\"item_coins\"],[156,168,\"item_coins\"],[173,185,\"item_coins\"],[190,202,\"item_coins\"],[207,224,\"item_heal_potion\"],[226,243,\"item_endurance_potion\"]]",
+  "maps.points.west_dungeon_1.f01.detail-2": "Slizka spada losowo:Toporek, Topór Bojowy, Zardzewiały Toporek, Zardzewiałe Buty Kolcze, Zardzewiały Długi Miecz, Zardzewiały Wielki Topór, Złote Monety ×3, Złote Monety ×4, Złote Monety ×2, Złote Monety ×5, Mikstura Leczenia, Mikstura Kondycji",
+  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[20,27,\"item_hand_axe\"],[29,41,\"item_battle_axe\"],[43,62,\"item_rusty_hand_axe\"],[64,87,\"item_rusty_chain_boots\"],[89,112,\"item_rusty_longsword\"],[114,138,\"item_rusty_great_axe\"],[140,152,\"item_coins\"],[157,169,\"item_coins\"],[174,186,\"item_coins\"],[191,203,\"item_coins\"],[208,225,\"item_heal_potion\"],[227,244,\"item_endurance_potion\"]]",
   "maps.points.west_dungeon_1.l01.detail": "Lodowa Włócznia, Tarcza Ochrony",
   "maps.points.west_dungeon_1.l01.detail.item-links": "[[0,15,\"item_ice_spear\"],[17,31,\"item_shield_of_protection\"]]",
   "maps.points.west_dungeon_1.l03.detail": "Ruda Księżycowej Stali, Pierścień Uderzenia",

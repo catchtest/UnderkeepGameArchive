@@ -1,7 +1,4 @@
 {
-  "maps.points.mines_under_forest.a01.title": "上る → 牙根の森",
-  "maps.points.mines_under_forest.a02.title": "下りる → 打ち捨てられた洞窟",
-  "maps.points.mines_under_forest.a03.title": "下りる → ネズミの巣",
   "maps.points.mines_under_forest.detail": "がれきを抜けると暗い石室に出る。ぼろぼろのローブを着た者たちがこちらを振り向く。腐った肉から皮膚が垂れ、光のない目がじっと見つめている。かつては冒険者だったのかもしれないが、今ではもっとおぞましい何かになっている。",
   "maps.points.mines_under_forest.detail-3": "消えかけた松明に照らされた、天井の低い部屋に入る。壁際には木箱と樽が積み上げられている。空気には汗と煙と、新しい血の臭いが充満している。",
   "maps.points.mines_under_forest.detail-5": "暗い石室に入ります。ぼろぼろのローブの衣装を着た数人の人物があなたに向かっています。彼らの肌は腐った肉からゆるやかにぶら下がっており、彼らの無力な目はあなたを熱心に見つめています。かつては冒険家だったのかもしれないが、今ではもっと悪いものになっている。",
@@ -85,7 +82,6 @@
   "maps.points.mines_under_forest.n05.detail": "牙根の森 (1, -30)",
   "maps.points.mines_under_forest.n07.detail": "アイテムは投げられるって知ってた？拾い上げて、画面の中央に向かって投げてみよう。",
   "maps.points.mines_under_forest.n08.detail": "鉄格子の向こうに陽の光が見え、思わず目を見張る。この呪われた場所で数々の苦難をくぐり抜け、ようやく地上の近くまで来たようだ。",
-  "maps.points.mines_under_forest.t01.title": "落とし穴に落ちる → 打ち捨てられた洞窟",
   "maps.points.mines_under_forest.title": "ゾンビが崩壊地点で攻撃",
   "maps.points.mines_under_forest.title-2": "人間を食べるモンスターと遭遇する",
   "maps.points.mines_under_forest.title-3": "ゾンビ攻撃",

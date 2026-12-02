@@ -6,9 +6,9 @@ registerUnderkeepMap({
 "zone": "cave_env",
 "focusBounds": [5.5,-38.5,25,19],
 "markers": [
-{"id":241,"key":"cave_exit2_up","xy":[11,-35],"code":"A01","title":"{{t:maps.points.abandoned_mines_cave.a01.title}}","detail":{"{{t:common.landing}}":"13, -35","{{t:common.entrance-direction}}":"{{t:common.east}}"},"destination":{"map":"Mines_under_forest","xy":[13,-35],"id":88,"name":"{{t:maps.names.mines_under_forest}}"},"rotation":90,"nativeRotation":90},
+{"id":241,"key":"cave_exit2_up","xy":[11,-35],"code":"A01","title":"{{t:maps.travel.up}} → {{t:maps.names.mines_under_forest}}","detail":{"{{t:common.landing}}":"13, -35","{{t:common.entrance-direction}}":"{{t:common.east}}"},"destination":{"map":"Mines_under_forest","xy":[13,-35],"id":88,"name":"{{t:maps.names.mines_under_forest}}"},"rotation":90,"nativeRotation":90},
 {"id":253,"key":"cave_exit2_down","xy":[17,-31],"code":"A02","destination":{"map":"Under_Abandoned_Cave","xy":[17,-31],"id":248,"name":"{{t:maps.names.under_abandoned_cave}}"}},
-{"id":91,"key":"mine_stairs_up","xy":[24,-28],"code":"A03","title":"{{t:maps.points.abandoned_mines_cave.a01.title}}","detail":{"{{t:common.landing}}":"24, -28","{{t:common.entrance-direction}}":"{{t:common.west}}"},"destination":{"map":"Mines_under_forest","xy":[24,-28],"id":86,"name":"{{t:maps.names.mines_under_forest}}"},"rotation":270,"nativeRotation":270},
+{"id":91,"key":"mine_stairs_up","xy":[24,-28],"code":"A03","title":"{{t:maps.travel.up}} → {{t:maps.names.mines_under_forest}}","detail":{"{{t:common.landing}}":"24, -28","{{t:common.entrance-direction}}":"{{t:common.west}}"},"destination":{"map":"Mines_under_forest","xy":[24,-28],"id":86,"name":"{{t:maps.names.mines_under_forest}}"},"rotation":270,"nativeRotation":270},
 {"id":392,"key":"encounter_mine_tripwire","xy":[13,-37],"code":"E01","triggerTiles":[[13,-35]],"targets":[[391,["disable"]],[393,["disable"]]],"sources":[[391,["toggle"]]],"displayXY":[13,-35]},
 {"id":394,"key":"encounter_mine_tripwire_zombies","xy":[15,-37],"code":"E02","targets":[[118,["add_status_effect"]],[117,["add_status_effect"]],[393,["disable"]],[391,["disable"]]],"sources":[[393,["toggle"]]],"displayXY":[13,-35]},
 {"id":324,"key":"encounter_deep_abandoned_mine","xy":[10,-33],"code":"E03","triggerTiles":[[12,-35]],"sources":[[325,["toggle"]]],"displayXY":[12,-35]},

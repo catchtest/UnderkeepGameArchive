@@ -1,10 +1,8 @@
 {
-  "maps.points.mausoleum_2.a01.title": "Jdi dolů. → Komnaty ticha",
-  "maps.points.mausoleum_2.a02.title": "Jdi nahoru. → Vstup do mauzolea",
   "maps.points.mausoleum_2.detail": "Na rozdíl od zbytku mauzolea působí tahle místnost nezvykle uspořádaně. Rudé tapisérie visí na stěnách jako němí svědkové.",
   "maps.points.mausoleum_2.detail-5": "V temné kamenné komoře hluboko pod mauzoleem odhaluje mihotání pochodně žalostný pohled. Muž přikovaný ke zdi, zhroucený na studené podlaze.",
-  "maps.points.mausoleum_2.detail-7": "Talrikův zlatý klíč, Žezlo arcimága, Karmínový prsten",
-  "maps.points.mausoleum_2.detail-7.item-links": "[[0,19,\"item_key_hc2_gold\"],[21,35,\"item_staff_of_archmage\"],[37,53,\"item_crimson_ring\"]]",
+  "maps.points.mausoleum_2.detail-7": "Thalricův zlatý klíč, Žezlo arcimága, Karmínový prsten",
+  "maps.points.mausoleum_2.detail-7.item-links": "[[0,20,\"item_key_hc2_gold\"],[22,36,\"item_staff_of_archmage\"],[38,54,\"item_crimson_ring\"]]",
   "maps.points.mausoleum_2.detail-8": "Stáhněte na senzor na (12, 2) a pokračujte v události kněze vyšší úrovně.",
   "maps.points.mausoleum_2.dialogue": "Na rozdíl od zbytku mauzolea působí tahle místnost nezvykle uspořádaně. Rudé tapisérie visí na stěnách jako němí svědkové.",
   "maps.points.mausoleum_2.dialogue-10": "Vykročíte vpřed s připravenou zbraní.",

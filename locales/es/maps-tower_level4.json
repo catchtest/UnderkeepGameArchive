@@ -1,5 +1,4 @@
 {
-  "maps.points.tower_level4.a02.title": "Baja abajo . → Nivel 3 de la Torre",
   "maps.points.tower_level4.detail": "La aparición familiar toma forma ante ti.",
   "maps.points.tower_level4.dialogue": "\"DE TODOS MIS COMPAÑEROS, NINGUNO FUE MÁS FIEL.\"",
   "maps.points.tower_level4.dialogue-2": "\"LO CRIÉ DESDE EL HUEVO.\"",
@@ -15,7 +14,6 @@
   "maps.points.tower_level4.n01.detail": "1 × 1 cuadrícula",
   "maps.points.tower_level4.name": "Puntos de caída en el mapa",
   "maps.points.tower_level4.title": "Los recuerdos del dragón gigante",
-  "maps.points.tower_level4.title-2": "- ¿Por qué no subes? → Nivel 5 de la Torre",
   "maps.points.tower_level4.w01.detail": "Dirección hacia el aterrizaje",
   "maps.points.tower_level4.wall-sign.tower4_1": "A veces tienes que avanzar, así que tienes que dar un paso atrás primero."
 }

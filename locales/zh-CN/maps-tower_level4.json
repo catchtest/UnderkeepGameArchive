@@ -1,5 +1,4 @@
 {
-  "maps.points.tower_level4.a02.title": "下楼 → 高塔三层",
   "maps.points.tower_level4.detail": "熟悉的幻影在你面前成形。",
   "maps.points.tower_level4.dialogue": "在我所有的同伴中，没有人比他更忠诚。",
   "maps.points.tower_level4.dialogue-2": "我从蛋中将他养大。",
@@ -15,7 +14,6 @@
   "maps.points.tower_level4.n01.detail": "1 × 1 格",
   "maps.points.tower_level4.name": "地图内落点",
   "maps.points.tower_level4.title": "巨龙的回忆",
-  "maps.points.tower_level4.title-2": "上楼 → 高塔五层",
   "maps.points.tower_level4.w01.detail": "落地朝向",
   "maps.points.tower_level4.wall-sign.tower4_1": "有时要往前走，得先退一步。"
 }

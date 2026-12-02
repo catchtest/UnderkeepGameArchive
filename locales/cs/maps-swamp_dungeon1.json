@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "Jdi nahoru. → Ponurá slať",
   "maps.points.swamp_dungeon1.b01.detail": "Pokonajte vodcu moře (-15, 2). Tento bod je dočasně k dispozici během událostí po události, což je užitečné pro vodcu, aby se ponořil dolů.",
   "maps.points.swamp_dungeon1.detail": "Hromové probuzení, Lektvar many, Ochranný elixír",
   "maps.points.swamp_dungeon1.detail-10": "Je prázdná.",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "Červené kořeny se šíří ze stěn a temné vody, věci, které je živí, jsou pod hlubšími částmi močvaru.",
   "maps.points.swamp_dungeon1.title": "První fáze bitvy vůdce močálů",
   "maps.points.swamp_dungeon1.title-2": "Druhá fáze bitvy vůdce močálů",
-  "maps.points.swamp_dungeon1.title-3": "Jdi dolů. → Kořenový hrob",
   "maps.points.swamp_dungeon1.title-4": "Po bitvě vůdce močálů",
   "maps.points.swamp_dungeon1.title-5": "Hromové probuzení (Recept)",
   "maps.points.swamp_dungeon1.x01.detail": "Vytváří se v nádobí nebo základně Šeptající zbroj Umístění (5, -17)",

@@ -1,8 +1,4 @@
 {
-  "maps.points.swamp.a01.title": "Иди вниз. → Лощина Обулы",
-  "maps.points.swamp.a02.title": "Иди вниз. → Сердце Трясины",
-  "maps.points.swamp.a03.title": "Проход → Леса Кэрлина",
-  "maps.points.swamp.a05.title": "Иди вниз. → Руины Элдерфена",
   "maps.points.swamp.detail-14": "Нажмите на датчик (31, 33), продолжайте диалог до начала битвы в событии \"Встреча Гильгра\".",
   "maps.points.swamp.detail-2": "\"Гргла... прячься...\"",
   "maps.points.swamp.detail-3": "Управление “Гильгра” (32, 33)",

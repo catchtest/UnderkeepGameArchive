@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "上樓 → 陰森沼澤",
   "maps.points.swamp_dungeon1.b01.detail": "擊敗（-15, 2）的沼澤首領，進入戰後事件時短暫啟用，用於首領下潛的演出。",
   "maps.points.swamp_dungeon1.detail": "雷醒藥劑、法力藥水、守護石靈藥",
   "maps.points.swamp_dungeon1.detail-10": "裡面是空的。",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "猩紅的根鬚從牆壁和渾濁的水中一同蔓延。喂養它們的 東西在沼澤更深處的下面。繼續前進之前，也許最好先 毀掉它。",
   "maps.points.swamp_dungeon1.title": "沼澤首領決戰第一段",
   "maps.points.swamp_dungeon1.title-2": "沼澤首領決戰第二段",
-  "maps.points.swamp_dungeon1.title-3": "下樓 → 根墓",
   "maps.points.swamp_dungeon1.title-4": "沼澤首領戰後",
   "maps.points.swamp_dungeon1.title-5": "雷醒藥劑（配方）",
   "maps.points.swamp_dungeon1.x01.detail": "出現在容器或基座 低語之鎧，位置（5, -17）",

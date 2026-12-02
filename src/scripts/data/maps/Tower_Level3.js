@@ -9,8 +9,8 @@ registerUnderkeepMap({
 "markers": [
 {"id":16,"key":"wall_sign","xy":[3,-15],"detail":{"{{t:common.displayed-text}}":"{{t:maps.points.tower_level3.wall-sign.tower3_2}}"}},
 {"id":40,"key":"wall_sign","xy":[3,-4],"detail":{"{{t:common.displayed-text}}":"{{t:maps.points.tower_level3.wall-sign.tower3_1}}"}},
-{"id":5,"key":"tower_stairs_up","xy":[3,-18],"code":"A01","title":"{{t:maps.points.tower_level3.a01.title}}","detail":{"{{t:common.landing}}":"2, -1"},"detailOrder":["{{t:common.landing}}","{{t:common.entrance-direction}}"],"destination":{"map":"Tower_Level4","xy":[2,-1],"id":2,"name":"{{t:maps.names.tower_level4}}"}},
-{"id":4,"key":"tower_stairs_down","xy":[3,-2],"code":"A03","title":"{{t:maps.points.tower_level3.a03.title}}","detail":{"{{t:common.landing}}":"4, -5","{{t:common.entrance-direction}}":"{{t:common.north}}"},"destination":{"map":"Tower_Level2","xy":[4,-5],"id":2,"name":"{{t:maps.names.tower_level2}}"},"rotation":0,"nativeRotation":0},
+{"id":5,"key":"tower_stairs_up","xy":[3,-18],"code":"A01","title":"{{t:maps.travel.up}} → {{t:maps.names.tower_level4}}","detail":{"{{t:common.landing}}":"2, -1"},"detailOrder":["{{t:common.landing}}","{{t:common.entrance-direction}}"],"destination":{"map":"Tower_Level4","xy":[2,-1],"id":2,"name":"{{t:maps.names.tower_level4}}"}},
+{"id":4,"key":"tower_stairs_down","xy":[3,-2],"code":"A03","title":"{{t:maps.travel.down}} → {{t:maps.names.tower_level2}}","detail":{"{{t:common.landing}}":"4, -5","{{t:common.entrance-direction}}":"{{t:common.north}}"},"destination":{"map":"Tower_Level2","xy":[4,-5],"id":2,"name":"{{t:maps.names.tower_level2}}"},"rotation":0,"nativeRotation":0},
 {"id":95,"key":"encounter_painted_hunt_enter","xy":[-1,-11],"code":"E01","sources":[[64,["trigger"]]],"displayXY":[1,-9]},
 {"id":133,"key":"encounter_tower_thing_memory","xy":[8,-7],"code":"E02","triggerTiles":[[8,-5]],"targets":[[135,["enable","disable"]]],"sources":[[134,["toggle"]]],"displayXY":[8,-5]},
 {"id":109,"key":"enemy_statue_guardian","xy":[12,-20],"code":"B01","detail":{"{{t:common.spawn-condition}}":"{{t:maps.points.tower_level3.b01.detail}}"},"sources":[[102,["enable"]]]},

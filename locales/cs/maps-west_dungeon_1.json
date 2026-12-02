@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_1.a02.title": "Jdi dolů. → Komnaty hádanek",
-  "maps.points.west_dungeon_1.a03.title": "Jdi nahoru. → Kovárna duší - Východní zahrady",
-  "maps.points.west_dungeon_1.a04.title": "Jdi nahoru. → Kovárna duší - Západní zahrady",
   "maps.points.west_dungeon_1.detail": "Stojíte před masivními kamennými dveřmi. V jejich povrchu je vytesáno osm kruhových otvorů, každý zjevně určený pro jeden klíč. Není pochyb - cestu dál otevřete jedině tehdy, když najdete všech osm těchto podivných klíčů.",
   "maps.points.west_dungeon_1.dialogue": "Stojíte před masivními kamennými dveřmi. V jejich povrchu je vytesáno osm kruhových otvorů, každý zjevně určený pro jeden klíč. Není pochyb - cestu dál otevřete jedině tehdy, když najdete všech osm těchto podivných klíčů.",
   "maps.points.west_dungeon_1.dialogue-2": "Následující dialog (s 8 modrými okamihy)",
@@ -9,8 +6,8 @@
   "maps.points.west_dungeon_1.dialogue-4": "Následující dialog (bez požadovaných 8 modrých klíčových oborů)",
   "maps.points.west_dungeon_1.dialogue-5": "Některé klíče vám stále chybí. Ruiny svá tajemství jen tak nevydají.",
   "maps.points.west_dungeon_1.f01.detail": "Náhodná kořist ze slizu, Náhodná kořist ze slizu, Náhodná kořist ze slizu, Náhodná kořist ze slizu",
-  "maps.points.west_dungeon_1.f01.detail-2": "Slime klesá náhodně:Jednoruční sekera, Bitevní sekera, Rezavá sekera, Rezavé kroužkové boty, Zrezivělý Dlouhý meč, Železná velká sekera, Zlaťáky ×3, Zlaťáky ×4, Zlaťáky ×2, Zlaťáky ×5, Léčivý lektvar, Lektvar výdrže",
-  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[20,37,\"item_hand_axe\"],[39,53,\"item_battle_axe\"],[55,68,\"item_rusty_hand_axe\"],[70,91,\"item_rusty_chain_boots\"],[93,113,\"item_rusty_longsword\"],[115,135,\"item_rusty_great_axe\"],[137,144,\"item_coins\"],[149,156,\"item_coins\"],[161,168,\"item_coins\"],[173,180,\"item_coins\"],[185,199,\"item_heal_potion\"],[201,215,\"item_endurance_potion\"]]",
+  "maps.points.west_dungeon_1.f01.detail-2": "Slime klesá náhodně:Jednoruční sekera, Bitevní sekera, Rezavá sekera, Rezavé kroužkové boty, Zrezivělý Dlouhý meč, Rezavá Velká sekera, Zlaťáky ×3, Zlaťáky ×4, Zlaťáky ×2, Zlaťáky ×5, Léčivý lektvar, Lektvar výdrže",
+  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[20,37,\"item_hand_axe\"],[39,53,\"item_battle_axe\"],[55,68,\"item_rusty_hand_axe\"],[70,91,\"item_rusty_chain_boots\"],[93,113,\"item_rusty_longsword\"],[115,134,\"item_rusty_great_axe\"],[136,143,\"item_coins\"],[148,155,\"item_coins\"],[160,167,\"item_coins\"],[172,179,\"item_coins\"],[184,198,\"item_heal_potion\"],[200,214,\"item_endurance_potion\"]]",
   "maps.points.west_dungeon_1.l01.detail": "Ledové kopí, Ochranný štít",
   "maps.points.west_dungeon_1.l01.detail.item-links": "[[0,11,\"item_ice_spear\"],[13,26,\"item_shield_of_protection\"]]",
   "maps.points.west_dungeon_1.l03.detail": "Měsíční ruda, Prsten úderu",

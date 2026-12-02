@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "落とし穴に落ちる → 溶鉱炉",
-  "maps.points.west_dungeon_2.a06.title": "上る → ソウルフォージ - 外の広間",
-  "maps.points.west_dungeon_2.a07.title": "下りる → 溶鉱炉",
   "maps.points.west_dungeon_2.l02.detail": "解錠道具、ルシール",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,4,\"item_key_lockpick\"],[5,9,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "折れた骨、骨",

@@ -1,6 +1,4 @@
 {
-  "maps.points.west_dungeon_3.a02.title": "Jdi nahoru. → Komnaty hádanek",
-  "maps.points.west_dungeon_3.a04.title": "Jdi nahoru. → Výheň",
   "maps.points.west_dungeon_3.b01.detail": "Stiskněte snímač na (-13, -70) a spustíte \"Podzemní obří\" a vyberte \"Obránit pozici, připrav se na bitvu\".",
   "maps.points.west_dungeon_3.b02.detail": "Stáhněte senzor na (-13, -70) a pokračujte v události \"Podzemní obří\".",
   "maps.points.west_dungeon_3.detail": "Zatáhnete za páku.",
@@ -66,7 +64,6 @@
   "maps.points.west_dungeon_3.title-3": "Opustit větvice spálení obří",
   "maps.points.west_dungeon_3.title-4": "Objev tělesné pece",
   "maps.points.west_dungeon_3.title-5": "Podzemní obři",
-  "maps.points.west_dungeon_3.title-6": "Procházka → Komnaty hádanek",
   "maps.points.west_dungeon_3.wall-sign.incinerator_unit_01_sign": "Spálovač číslo jedna\n\nZamkněte všechny dveře spalovací komory.\n\nStáhněte hlavní páku, Ujistěte se, že je pokoj prázdný.",
   "maps.points.west_dungeon_3.wall-sign.master_lever": "Hlavní páku"
 }

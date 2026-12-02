@@ -1,7 +1,4 @@
 {
-  "maps.points.mausoleum.a01.title": "上る → アンダーキープ墓地",
-  "maps.points.mausoleum.a02.title": "下りる → 忘れられし者の牢獄",
-  "maps.points.mausoleum.a04.title": "下りる → 永き眠りの間",
   "maps.points.mausoleum.detail": "足を踏み入れたのは、霊廟の他の場所とは不気味なほど対照的に整然とした部屋だった。巻物に覆われた机、壁際に寄せられた寝台、埃をかぶった書棚が、周囲の荒廃とは異様な対比をなしている。",
   "maps.points.mausoleum.detail-11": "束縛の巻物を持って、(10, -16) の五芒星の陣を調べる。陣が壊れていなければ「書物を読んでみる」を選び、次に「儀式を完成させる。イクサリオンを召喚する」を選ぶ。",
   "maps.points.mausoleum.detail-12": "マルセリオンの金の鍵、深紅の指輪、氷晶の杖、コイン ×6",

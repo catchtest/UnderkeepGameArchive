@@ -6,7 +6,7 @@ registerUnderkeepMap({
 "zone": "cave_env",
 "focusBounds": [-2.5,-65.5,11,11],
 "markers": [
-{"id":88,"key":"cave_exit1","xy":[-1,-56],"code":"A01","title":"{{t:maps.points.mines_under_forest.a01.title}}","detail":{"{{t:common.landing}}":"-1, -56","{{t:common.entrance-direction}}":"{{t:common.east}}"},"destination":{"map":"Starting_forest","xy":[-1,-56],"id":707,"name":"{{t:maps.names.starting_forest}}"},"rotation":90,"nativeRotation":90},
+{"id":88,"key":"cave_exit1","xy":[-1,-56],"code":"A01","title":"{{t:maps.travel.up}} → {{t:maps.names.starting_forest}}","detail":{"{{t:common.landing}}":"-1, -56","{{t:common.entrance-direction}}":"{{t:common.east}}"},"destination":{"map":"Starting_forest","xy":[-1,-56],"id":707,"name":"{{t:maps.names.starting_forest}}"},"rotation":90,"nativeRotation":90},
 {"id":108,"key":"encounter_angry_spiders_ambush","xy":[3,-61],"code":"E01","triggerTiles":[[4,-59]],"targets":[[91,[]],[92,[]],[93,[]],[96,[]],[97,[]]],"sources":[[94,["toggle"]]],"displayXY":[4,-59]},
 {"id":109,"key":"encounter_angry_spiders","xy":[3,-58],"code":"E02","triggerTiles":[[3,-59]],"sources":[[110,["toggle"]]],"displayXY":[3,-59]},
 {"id":66,"key":"enemy_giant_spider","xy":[6,-64],"code":"B01"},

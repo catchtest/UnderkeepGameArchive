@@ -1,5 +1,4 @@
 {
-  "maps.points.swamp_dungeon1.a01.title": "Go upstairs → Grimfen",
   "maps.points.swamp_dungeon1.b01.detail": "Defeat the Marsh Leader (-15, 2). This point becomes temporarily available during post-event events, useful for the leader to dive down.",
   "maps.points.swamp_dungeon1.detail": "Thunderwake Draught, Potion of Mana, Wardstone Elixir",
   "maps.points.swamp_dungeon1.detail-10": "It's empty.",
@@ -120,7 +119,6 @@
   "maps.points.swamp_dungeon1.n01.detail": "Scarlet roots spread from the walls and the murky water. The things that nourish them are beneath the deeper parts of the marsh. It might be better to destroy them before continuing forward.",
   "maps.points.swamp_dungeon1.title": "First Phase of the Battle of the Marsh Leader",
   "maps.points.swamp_dungeon1.title-2": "Second Phase of the Battle of the Marsh Leader",
-  "maps.points.swamp_dungeon1.title-3": "Go downstairs → The Rootgrave",
   "maps.points.swamp_dungeon1.title-4": "After the swamp leader battle",
   "maps.points.swamp_dungeon1.title-5": "Potion of Thunderwake (Recipe)",
   "maps.points.swamp_dungeon1.x01.detail": "Appear in the container or base Whispering Armor Location (5, -17)",

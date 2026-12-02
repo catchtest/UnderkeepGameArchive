@@ -11,21 +11,24 @@
   src: url("noto-serif-jp.woff2") format("woff2");
   font-weight: 200 900;
   font-display: swap;
+  unicode-range: {{jp-range}};
 }
 
 @font-face {
   font-family: "Noto Serif TC";
-  src: url("noto-serif-tc.woff2?t=20261126.1") format("woff2");
+  src: url("noto-serif-tc.woff2") format("woff2");
   font-weight: 200 900;
   font-display: swap;
+  unicode-range: {{tc-range}};
 }
 
 @font-face {
   font-family: "Noto Serif SC";
-  src: url("noto-serif-sc.woff2?t=20261126.1") format("woff2");
+  src: url("noto-serif-sc.woff2") format("woff2");
   font-style: normal;
   font-weight: 200 900;
   font-display: swap;
+  unicode-range: {{sc-range}};
 }
 
 :root { --serif: "Noto Serif", "Noto Serif TC", "Noto Serif SC", serif; }

@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "Geh nach unten . → Spinnenhöhle",
-  "maps.points.starting_forest.a04.title": "Geh nach unten . → Die Hohlgrab-Tunnel",
-  "maps.points.starting_forest.a05.title": "Durchgang → Friedhof von Underkeep",
   "maps.points.starting_forest.choice-xp-2": "Erfordert 30 Gold; 40 XP wird nur einmal vergeben",
   "maps.points.starting_forest.choice-xp-4": "Erfordert 20 Gold; 40 XP wird nur einmal vergeben",
   "maps.points.starting_forest.detail": "\"Das Treffen mit dem Händler\":Händlerschlüssel",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "Ein seltsamer Geruch liegt in der Luft. Säuerlich, süß und leicht giftig. Voraus erstreckt sich eine riesige Apfelplantage, die längst aufgegeben wurde.",
   "maps.points.starting_forest.n07.detail": "Das Grab wurde von einem Tier geöffnet. Die Knochen liegen verstreut und sind sauber abgenagt.",
   "maps.points.starting_forest.n08.detail": "Zerborstene Felsbrocken und zerschmetterte Baumstämme liegen verstreut umher und machen deutlich, dass es unmöglich ist, sich hier einen Weg zu bahnen.",
-  "maps.points.starting_forest.t01.title": "In die Grube fallen → Die Hohlgrab-Tunnel",
   "maps.points.starting_forest.title": "Friedhof Treffen Hinweis",
   "maps.points.starting_forest.title-10": "Waldhut",
   "maps.points.starting_forest.title-11": "Der Turm im Wald",

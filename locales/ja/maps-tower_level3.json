@@ -1,8 +1,6 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "画廊",
   "maps.points.tower_level3.wall-sign.tower3_2": "暗室",
-  "maps.points.tower_level3.a01.title": "上る → 塔・第4層",
-  "maps.points.tower_level3.a03.title": "下りる → 塔・第2層",
   "maps.points.tower_level3.b01.detail": "2つのウィザード像を(1, -11)と(5, -11)でセンサーの外側に押します。(2, -11)と(4, -11)で2つの騎士像をセンサーの内側に押します。隠れドアを開けなさい。",
   "maps.points.tower_level3.detail": "暗い森にいる狼たちを描いた絵だ。一瞬、狼たちがほとんど生きているかのように見える。その下の床の血痕が、この光景の不気味さをいっそう際立たせている。",
   "maps.points.tower_level3.detail-2": "絵のオオカミパックと対話する(1, -9)。",

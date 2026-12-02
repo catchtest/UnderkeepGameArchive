@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_1.a02.title": "Go downstairs → The Silent Riddles",
-  "maps.points.west_dungeon_1.a03.title": "Go upstairs → Soulforge - East Garden",
-  "maps.points.west_dungeon_1.a04.title": "Go upstairs → Soulforge - West Garden",
   "maps.points.west_dungeon_1.detail": "You stand before a massive stone door. Eight circular sockets are carved into its surface, each clearly shaped for a key. There is no doubt: only by finding all eight of these strange keys will the path forward open.",
   "maps.points.west_dungeon_1.dialogue": "You stand before a massive stone door. Eight circular sockets are carved into its surface, each clearly shaped for a key. There is no doubt: only by finding all eight of these strange keys will the path forward open.",
   "maps.points.west_dungeon_1.dialogue-2": "Follow-up dialogue (with 8 blue key orbs)",
@@ -9,8 +6,8 @@
   "maps.points.west_dungeon_1.dialogue-4": "Follow-up dialogue (without the required 8 blue key orbs)",
   "maps.points.west_dungeon_1.dialogue-5": "You are missing some keys. The ruins will not yield their secrets so easily.",
   "maps.points.west_dungeon_1.f01.detail": "Random slime loot, Random slime loot, Random slime loot, Random slime loot",
-  "maps.points.west_dungeon_1.f01.detail-2": "Slime drops randomly:Hand Axe, Battle Axe, Rusty Hand Axe, Rusty Chain Boots, Rusty Longsword, Iron Great Axe, Golden Coins ×3, Golden Coins ×4, Golden Coins ×2, Golden Coins ×5, Potion of Healing, Potion of Stamina",
-  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[21,29,\"item_hand_axe\"],[31,41,\"item_battle_axe\"],[43,57,\"item_rusty_hand_axe\"],[59,76,\"item_rusty_chain_boots\"],[78,93,\"item_rusty_longsword\"],[95,109,\"item_rusty_great_axe\"],[111,123,\"item_coins\"],[128,140,\"item_coins\"],[145,157,\"item_coins\"],[162,174,\"item_coins\"],[179,196,\"item_heal_potion\"],[198,215,\"item_endurance_potion\"]]",
+  "maps.points.west_dungeon_1.f01.detail-2": "Slime drops randomly:Hand Axe, Battle Axe, Rusty Hand Axe, Rusty Chain Boots, Rusty Longsword, Rusty Great Axe, Golden Coins ×3, Golden Coins ×4, Golden Coins ×2, Golden Coins ×5, Potion of Healing, Potion of Stamina",
+  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[21,29,\"item_hand_axe\"],[31,41,\"item_battle_axe\"],[43,57,\"item_rusty_hand_axe\"],[59,76,\"item_rusty_chain_boots\"],[78,93,\"item_rusty_longsword\"],[95,110,\"item_rusty_great_axe\"],[112,124,\"item_coins\"],[129,141,\"item_coins\"],[146,158,\"item_coins\"],[163,175,\"item_coins\"],[180,197,\"item_heal_potion\"],[199,216,\"item_endurance_potion\"]]",
   "maps.points.west_dungeon_1.l01.detail": "Ice Spear, Shield of Protection",
   "maps.points.west_dungeon_1.l01.detail.item-links": "[[0,9,\"item_ice_spear\"],[11,31,\"item_shield_of_protection\"]]",
   "maps.points.west_dungeon_1.l03.detail": "Moonsteel Ore, Ring of Striking",

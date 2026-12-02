@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_2.a01.title": "落坑 → 熔爐",
-  "maps.points.west_dungeon_2.a06.title": "上樓 → 靈魂熔爐－外廳",
-  "maps.points.west_dungeon_2.a07.title": "下樓 → 熔爐",
   "maps.points.west_dungeon_2.l02.detail": "開鎖工具、露西爾",
   "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,4,\"item_key_lockpick\"],[5,8,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "斷骨、骨頭",

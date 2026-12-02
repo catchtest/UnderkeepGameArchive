@@ -1,8 +1,6 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "Galerie",
   "maps.points.tower_level3.wall-sign.tower3_2": "Temná Místnost",
-  "maps.points.tower_level3.a01.title": "Jdi nahoru. → Underkeep - Čtvrté patro",
-  "maps.points.tower_level3.a03.title": "Jdi dolů. → Underkeep - Druhé patro",
   "maps.points.tower_level3.b01.detail": "Dvě čarodějské sochy tlačte na vnější stranu senzorů na (1, -11) a (5, -11). Dvě rytířské sochy tlačte na vnitřní stranu senzorů na (2, -11) a (4, -11). Otevřete skryté dveře.",
   "maps.points.tower_level3.detail": "Obraz zachycuje vlky v temném lese. Na okamžik působí téměř živě. Krvavá skvrna na podlaze pod ním tomu, aby výjev působil méně znepokojivě, příliš nepomáhá.",
   "maps.points.tower_level3.detail-2": "Interagovat s vlčí stádo v obrazu (1, -9)",

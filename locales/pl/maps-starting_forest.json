@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "Idź na dół. → Pajęcza Grota",
-  "maps.points.starting_forest.a04.title": "Idź na dół. → Tunele Hollowgrave",
-  "maps.points.starting_forest.a05.title": "Przejście → Cmentarz w Underkeep",
   "maps.points.starting_forest.choice-xp-2": "Potrzeba 30 złota; 40 XP przyznaje się tylko raz",
   "maps.points.starting_forest.choice-xp-4": "Potrzeba 20 złota; 40 XP jest przyznawane tylko raz",
   "maps.points.starting_forest.detail": "\"W spotkaniu z kupcem\":Klucz Handlarza",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "W powietrzu unosi się dziwny zapach. Kwaśny, słodki i lekko trujący. Przed tobą rozciąga się rozległy, dawno opuszczony sad z jabłoniami.",
   "maps.points.starting_forest.n07.detail": "Grób został rozkopany przez jakieś zwierzę. Kości leżą porozrzucane i całkowicie oczyszczone z mięsa.",
   "maps.points.starting_forest.n08.detail": "Popękane kamienie i połamane drzewa leżą wszędzie dookoła, jasno pokazując, że przedarcie się tędy będzie niemożliwe.",
-  "maps.points.starting_forest.t01.title": "Wpadek do jamy → Tunele Hollowgrave",
   "maps.points.starting_forest.title": "Cmentarz - wskazówek na spotkanie",
   "maps.points.starting_forest.title-10": "Hytka leśna",
   "maps.points.starting_forest.title-11": "Wieża w lesie",

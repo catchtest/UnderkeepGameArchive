@@ -1,8 +1,6 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "畫廊",
   "maps.points.tower_level3.wall-sign.tower3_2": "暗室",
-  "maps.points.tower_level3.a01.title": "上樓 → 高塔第四層",
-  "maps.points.tower_level3.a03.title": "下樓 → 高塔第二層",
   "maps.points.tower_level3.b01.detail": "把兩尊法師雕像推到外側的感應板（1, -11 和 5, -11），兩尊騎士雕像推到內側（2, -11 和 4, -11），開啟暗門。",
   "maps.points.tower_level3.detail": "這幅畫描繪著黑暗森林中的狼群。有那麼一瞬間，牠們看起來幾乎是活的。畫底下地板上的血跡，讓這個場景一點也沒有變得比較不嚇人。",
   "maps.points.tower_level3.detail-2": "與狼群畫作互動（1, -9）",

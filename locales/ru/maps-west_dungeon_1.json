@@ -1,7 +1,4 @@
 {
-  "maps.points.west_dungeon_1.a02.title": "Иди вниз. → Безмолвные загадки",
-  "maps.points.west_dungeon_1.a03.title": "Иди наверх. → Кузня душ - Восточный сад",
-  "maps.points.west_dungeon_1.a04.title": "Иди наверх. → Кузня душ - Западный сад",
   "maps.points.west_dungeon_1.detail": "Перед тобой массивная каменная дверь. На поверхности вырезаны восемь круглых гнёзд, каждое явно предназначено для ключа. Сомнений нет: только найдя все восемь странных ключей, можно открыть путь дальше.",
   "maps.points.west_dungeon_1.dialogue": "Перед тобой массивная каменная дверь. На поверхности вырезаны восемь круглых гнёзд, каждое явно предназначено для ключа. Сомнений нет: только найдя все восемь странных ключей, можно открыть путь дальше.",
   "maps.points.west_dungeon_1.dialogue-2": "Последующий диалог (с 8 синими ключевыми кругами)",
@@ -9,8 +6,8 @@
   "maps.points.west_dungeon_1.dialogue-4": "Последующий диалог (без необходимости 8 синих ключевых кругов)",
   "maps.points.west_dungeon_1.dialogue-5": "У тебя не хватает нескольких ключей. Руины не отдадут свои тайны так легко.",
   "maps.points.west_dungeon_1.f01.detail": "Случайная добыча со слизней, Случайная добыча со слизней, Случайная добыча со слизней, Случайная добыча со слизней",
-  "maps.points.west_dungeon_1.f01.detail-2": "Слимовые капли случайно:Ручной топор, Боевой топор, Ржавый ручной топор, Ржавые кольчужные сапоги, Ржавый длинный меч, Железная большая топора, Золотые монеты ×3, Золотые монеты ×4, Золотые монеты ×2, Золотые монеты ×5, Зелье лечения, Зелье выносливости",
-  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[24,36,\"item_hand_axe\"],[38,50,\"item_battle_axe\"],[52,71,\"item_rusty_hand_axe\"],[73,97,\"item_rusty_chain_boots\"],[99,117,\"item_rusty_longsword\"],[119,142,\"item_rusty_great_axe\"],[144,158,\"item_coins\"],[163,177,\"item_coins\"],[182,196,\"item_coins\"],[201,215,\"item_coins\"],[220,233,\"item_heal_potion\"],[235,253,\"item_endurance_potion\"]]",
+  "maps.points.west_dungeon_1.f01.detail-2": "Слимовые капли случайно:Ручной топор, Боевой топор, Ржавый ручной топор, Ржавые кольчужные сапоги, Ржавый длинный меч, Ржавый двуручный топор, Золотые монеты ×3, Золотые монеты ×4, Золотые монеты ×2, Золотые монеты ×5, Зелье лечения, Зелье выносливости",
+  "maps.points.west_dungeon_1.f01.detail-2.item-links": "[[24,36,\"item_hand_axe\"],[38,50,\"item_battle_axe\"],[52,71,\"item_rusty_hand_axe\"],[73,97,\"item_rusty_chain_boots\"],[99,117,\"item_rusty_longsword\"],[119,141,\"item_rusty_great_axe\"],[143,157,\"item_coins\"],[162,176,\"item_coins\"],[181,195,\"item_coins\"],[200,214,\"item_coins\"],[219,232,\"item_heal_potion\"],[234,252,\"item_endurance_potion\"]]",
   "maps.points.west_dungeon_1.l01.detail": "Ледяное копьё, Щит Защиты",
   "maps.points.west_dungeon_1.l01.detail.item-links": "[[0,13,\"item_ice_spear\"],[15,25,\"item_shield_of_protection\"]]",
   "maps.points.west_dungeon_1.l03.detail": "Лунная сталь, Кольцо сокрушительного удара",

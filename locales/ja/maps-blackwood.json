@@ -4,8 +4,6 @@
   "maps.points.blackwood.detail-11": "黒森魔女との初対面\nブラックウッドの魔女を見たことがあります",
   "maps.points.blackwood.detail-12": "女性は小さな火の残骸のそばに立っており、マントは霧から浸かっています。",
   "maps.points.blackwood.detail-13": "(-5, -20) の感圧板を踏むと、黒き森の壊れた家のイベントが始まる。物を載せても作動する。家の中のスライムがまだ倒されていない場合に発生する。",
-  "maps.points.blackwood.detail-2": "水浸しの手帳 を受け取ります。",
-  "maps.points.blackwood.detail-2.item-links": "[[0,6,\"item_book_blackwood_1\"]]",
   "maps.points.blackwood.detail-3": "スライムは泥に崩れ、硬い物体がその体から滑り落ちます。",
   "maps.points.blackwood.detail-5": "冷たい泥はブーツの底を押します。",
   "maps.points.blackwood.detail-6": "(-5, -20)のタイルは、相手または敵がステップを踏んだとき、またはアイテムまたは別のオブジェクトがそれを保持した場合にアクティブになります。",

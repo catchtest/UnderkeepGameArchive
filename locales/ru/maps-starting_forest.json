@@ -1,7 +1,4 @@
 {
-  "maps.points.starting_forest.a02.title": "Иди вниз. → Паучья пещера",
-  "maps.points.starting_forest.a04.title": "Иди вниз. → Туннели Пустой Могилы",
-  "maps.points.starting_forest.a05.title": "Проход → Кладбище Андеркипа",
   "maps.points.starting_forest.choice-xp-2": "Требуется 30 золота; 40 XP присуждается только один раз",
   "maps.points.starting_forest.choice-xp-4": "Требуется 20 золота; 40 XP присуждается только один раз",
   "maps.points.starting_forest.detail": "\"Встреча с торговцем\":Ключ торговца.",
@@ -385,7 +382,6 @@
   "maps.points.starting_forest.n06.detail": "В воздухе висит странный запах. Кислый, сладкий и слегка ядовитый. Впереди раскинулся огромный, давно заброшенный яблоневый сад.",
   "maps.points.starting_forest.n07.detail": "Могилу разрыло какое-то животное. Вокруг разбросаны дочиста обглоданные кости.",
   "maps.points.starting_forest.n08.detail": "Вокруг разбросаны расколотые камни и переломанные стволы деревьев - очевидно, силой проложить здесь путь невозможно.",
-  "maps.points.starting_forest.t01.title": "Впадая в яму → Туннели Пустой Могилы",
   "maps.points.starting_forest.title": "Находится на кладбище ",
   "maps.points.starting_forest.title-10": "Лесная хижа",
   "maps.points.starting_forest.title-11": "Башня в лесу",
