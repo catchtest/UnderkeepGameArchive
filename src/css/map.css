@@ -79,7 +79,14 @@ h2 { font-size: 18px; font-weight: 650; }
 #catalog, .detail-scroll, .layer-list { min-height: 0; overflow: auto; scrollbar-width: thin; overscroll-behavior: contain; }
 #catalog { padding-right: 4px; }
 
-.group h3 { font-size: 14px; color: var(--soft); padding: 11px 5px 5px; }
+.group + .group { margin-block-start: 12px; }
+.group h3 {
+  display: flex; align-items: center; gap: 8px; padding: 3px 5px 5px;
+  color: var(--gold); font-size: 14px; font-weight: 700; overflow-wrap: anywhere;
+}
+.group h3::after {
+  content: ""; flex: 1; border-block-start: 1px solid var(--border);
+}
 .map-link {
   display: block; border: 1px solid transparent; padding: 6px 7px;
   border-radius: 5px; color: var(--text); line-height: 1.35;

@@ -1474,6 +1474,7 @@ window.UNDERKEEP_ATLAS = {
 "tower_surroundings_gate_door": {"type":"mechanism","title":"{{t:maps.objects.cave_door}}","detail":{"{{t:common.initial-state}}":"{{t:common.close}}"},"sprite":"mtile_door","native":"mtile_door","isChest":false},
 "tower_teleport": {"type":"travel","title":"{{t:maps.objects.tower_teleport}}","sprite":"mtile_teleport","rotation":0,"native":"mtile_teleport","nativeRotation":0,"isChest":false},
 "tower_wall_rich3_secret": {"type":"secret","title":"{{t:maps.objects.cave_secret_wall}}","sprite":"secret_wall_tile","rotation":0,"native":"secret_wall_tile","nativeRotation":0,"isChest":false},
+"tree2": {"type":"gather","title":"{{t:maps.objects.apple-tree}}","sprite":"item_apple","detail":{"{{t:common.drop-rules}}":"{{t:maps.objects.apple-tree.yield}}","{{t:common.loot}}":"{{t:guide.item_food_apple}}"},"itemLinks":{"{{t:common.loot}}":[[0,{{t:guide.item_food_apple|length}},"item_food_apple"]]}},
 "tree_oak1_with_hide": {"type":"treasure","title":"{{t:common.searchable-container}}","sprite":"urn1","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
 "tree_stump_large1_hide": {"type":"treasure","title":"{{t:common.searchable-container}}","sprite":"urn1","rotation":0,"native":null,"nativeRotation":0,"isChest":false,"itemLinks":{"{{t:common.loot}}":[[0,{{t:common.coins|length}},"item_coins"]]}},
 "trigger_play_sound": {"type":"trigger","title":"{{t:maps.objects.trigger_play_sound}}","sprite":"etile_text","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
@@ -1483,6 +1484,7 @@ window.UNDERKEEP_ATLAS = {
 "urn2": {"type":"treasure","title":"{{t:common.clay-jar}}","detail":{"{{t:common.acquire-method}}":"{{t:common.break-to-acquire}}"},"sprite":"urn1","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
 "urn3": {"type":"treasure","title":"{{t:common.clay-jar}}","detail":{"{{t:common.acquire-method}}":"{{t:common.break-to-acquire}}"},"sprite":"urn1","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
 "wall_sign": {"type":"note","title":"{{t:maps.objects.wall-sign}}","sprite":"etile_text","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
+"weapon_rack": {"type":"treasure","title":"{{t:maps.objects.weapon-rack}}","sprite":"etile_item"},
 "wizard_npc_friendly": {"type":"service","title":"{{t:maps.objects.wizard_npc_friendly}}","sprite":"mtile_enemy_friend","rotation":0,"nativeRotation":0,"isChest":false},
 "wizard_npc_illu": {"type":"service","title":"{{t:maps.objects.wizard_npc_illu}}","detail":{"{{t:common.initial-state}}":"{{t:common.hidden}}"},"sprite":"mtile_enemy_friend","rotation":0,"native":null,"nativeRotation":0,"isChest":false}
 }

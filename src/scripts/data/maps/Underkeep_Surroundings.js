@@ -141,6 +141,8 @@ registerUnderkeepMap({
 {"id":397,"key":"forest_bush2_berry","xy":[6,-20],"code":"G57"},
 {"id":398,"key":"forest_bush2_berry","xy":[7,-20],"code":"G58"},
 {"id":57,"key":"crate1_moss","xy":[20,-20],"code":"L17","title":"{{t:maps.points.forgotten_vein.l10.title}}","detail":{"{{t:common.loot}}":"{{t:maps.points.underkeep_surroundings.l17.detail}}"},"detailOrder":["{{t:common.loot}}","{{t:common.acquire-method}}"],"itemLinks":{"{{t:common.loot}}":{{t:maps.points.underkeep_surroundings.l17.detail.item-links|json}}}},
+{"id":922,"key":"weapon_rack","xy":[25,-17],"code":"L18","detail":{"{{t:common.loot}}":"{{t:guide.warrior-skill_flurry_thrust.facts-2}}\n{{t:guide.item_great_axe}}"},"itemLinks":{"{{t:common.loot}}":[[0,{{t:guide.warrior-skill_flurry_thrust.facts-2|length}},"item_sword"],[{{t:guide.warrior-skill_flurry_thrust.facts-2|length}}+1,{{t:guide.warrior-skill_flurry_thrust.facts-2|length}}+1+{{t:guide.item_great_axe|length}},"item_great_axe"]]}},
+{"id":951,"key":"weapon_rack","xy":[28,-17],"code":"L19","detail":{"{{t:common.loot}}":"{{t:guide.item_battle_axe}}"},"itemLinks":{"{{t:common.loot}}":[[0,{{t:guide.item_battle_axe|length}},"item_battle_axe"]]}},
 {"id":1061,"key":"item_mushroom_red","xy":[27,-20],"code":"I80"},
 {"id":625,"key":"flower6","xy":[8,-19],"code":"G60"},
 {"id":615,"key":"flower4","xy":[20,-19],"code":"G61"},
