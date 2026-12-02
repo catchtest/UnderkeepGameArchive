@@ -169,6 +169,8 @@ h2 { font-size: 18px; font-weight: 650; }
   flex-shrink: 0;
 }
 .symbol img { width: 15px; height: 15px; object-fit: contain; }
+.layered-symbol img { grid-area: 1 / 1; }
+.layered-symbol img:last-child { width: 8px; height: 8px; place-self: start end; }
 .puzzle-symbol { border: 1.5px dashed #e5c78e; }
 .selection-card { background: #202e37; border: 1px solid #465b66; border-radius: 6px; padding: 9px; }
 .selection-card + .selection-card { margin-top: 6px; }

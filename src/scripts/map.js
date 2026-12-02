@@ -152,7 +152,7 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     return point.detail?.['{{t:common.initial-state|sq}}'] === '{{t:common.hidden|sq}}' || Boolean(point.detail?.['{{t:common.spawn-condition|sq}}']);
   }
 
-  function symbol(type, sprite = atlas.legendIcons[type], initiallyAbsent = false) {
+  function symbol(type, sprite = atlas.legendIcons[type], initiallyAbsent = false, baseSprite) {
     const [label] = layerTypes[type];
     const tag = underkeepElement('span', undefined, 'symbol');
     tag.setAttribute('aria-hidden', 'true');
@@ -171,6 +171,13 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     art.loading = 'lazy';
     art.src = atlas.art[sprite][0];
     art.alt = '';
+    if (baseSprite) {
+      const base = underkeepElement('img');
+      base.src = atlas.art[baseSprite][0];
+      base.alt = '';
+      tag.classList.add('layered-symbol');
+      tag.append(base);
+    }
     tag.append(art);
     tag.title = label;
     return tag;
@@ -189,6 +196,7 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     scalableSprites = [];
     laidOutZoom = null;
     for (const point of current.markers) {
+      if (point.baseSprite) native.add(point.baseSprite);
       const key = nativeSprite(point);
       if (key) native.add(key);
       else if (point.type !== 'location') extras.add(point.sprite);
@@ -426,7 +434,7 @@ function mountUnderkeepAtlas(signal, loadDetails) {
         'pointer-events': 'all' }, group);
       const wall = candidates.find(point => point.sprite === secretWallSprite);
       if (wall) drawPointSprite(wall, group);
-      const icon = first === wall ? candidates[1] : first;
+      const icon = candidates.find(point => point !== wall && !point.baseSprite);
       if (icon && icon.type !== 'location') drawPointSprite(icon, group);
       let badgeIndex = rubbleLayers.has(first.type) ? 1 : candidates.findIndex(point => miningLayers.has(point.type));
       if (badgeIndex < 0) badgeIndex = candidates.findIndex(point => point.key === 'wall_sign' && point !== icon);
@@ -438,6 +446,12 @@ function mountUnderkeepAtlas(signal, loadDetails) {
         draw('rect', { x: x + .04, y: y + .04, width: .92, height: .92, rx: .16,
           fill: '#302923', stroke: '#e5c27e', 'stroke-width': .08 }, badge);
         drawPointSprite(point, badge);
+      }
+      const tree = candidates.find(point => point.baseSprite);
+      if (tree) {
+        const fruit = draw('svg', { x: x + .5, y, width: .5, height: .5,
+          viewBox: `${x} ${y} 1 1`, 'pointer-events': 'none' }, group);
+        drawPointSprite(tree, fruit);
       }
     }
     if (active.has('location')) {
@@ -653,7 +667,7 @@ function mountUnderkeepAtlas(signal, loadDetails) {
   function appendPointTitle(title, point) {
     const label = underkeepElement('span');
     label.append(point.enemyGuide ? mapReferenceButton('enemies', point.key, point.title) : linkedText(point.title, point.titleLinks));
-    title.append(symbol(point.type, point.sprite, isInitiallyAbsent(point)), label);
+    title.append(symbol(point.type, point.sprite, isInitiallyAbsent(point), point.baseSprite), label);
   }
 
   function paintTooltip(points) {
@@ -663,7 +677,7 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     for (const point of points.slice(0, limit)) {
       const card = underkeepElement('div', undefined, 'tip-card');
       const title = underkeepElement('div', undefined, 'tip-title');
-      title.append(symbol(point.type, point.sprite, isInitiallyAbsent(point)), point.title);
+      title.append(symbol(point.type, point.sprite, isInitiallyAbsent(point), point.baseSprite), point.title);
       card.append(title);
       const details = pointDetails(point);
       for (const key of hoverFields) {
@@ -983,6 +997,9 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     const [x, y, width, height] = current.bounds;
     const mapImage = 'images/maps/' + current.id + '.webp';
     draw('image', { href: underkeepSharedAssets + mapImage + '?v=' + underkeepMapImageRevisions[mapImage], x, y, width, height }, svg);
+    for (const point of current.markers) {
+      if (point.baseSprite) drawPointSprite({ xy: point.xy, native: point.baseSprite }, svg);
+    }
     drawPuzzles();
     markerLayer = draw('g', {}, svg);
     hoverFrame = drawCellFrame({ id: 'hover-cell', stroke: '#ffe4a7', visibility: 'hidden' }, svg);
@@ -1474,7 +1491,7 @@ window.UNDERKEEP_ATLAS = {
 "tower_surroundings_gate_door": {"type":"mechanism","title":"{{t:maps.objects.cave_door}}","detail":{"{{t:common.initial-state}}":"{{t:common.close}}"},"sprite":"mtile_door","native":"mtile_door","isChest":false},
 "tower_teleport": {"type":"travel","title":"{{t:maps.objects.tower_teleport}}","sprite":"mtile_teleport","rotation":0,"native":"mtile_teleport","nativeRotation":0,"isChest":false},
 "tower_wall_rich3_secret": {"type":"secret","title":"{{t:maps.objects.cave_secret_wall}}","sprite":"secret_wall_tile","rotation":0,"native":"secret_wall_tile","nativeRotation":0,"isChest":false},
-"tree2": {"type":"gather","title":"{{t:maps.objects.apple-tree}}","sprite":"item_apple","detail":{"{{t:common.drop-rules}}":"{{t:maps.objects.apple-tree.yield}}","{{t:common.loot}}":"{{t:guide.item_food_apple}}"},"itemLinks":{"{{t:common.loot}}":[[0,{{t:guide.item_food_apple|length}},"item_food_apple"]]}},
+"tree2": {"type":"gather","baseSprite":"mtile_tree","title":"{{t:maps.objects.apple-tree}}","sprite":"item_apple","detail":{"{{t:common.drop-rules}}":"{{t:maps.objects.apple-tree.yield}}","{{t:common.loot}}":"{{t:guide.item_food_apple}}"},"itemLinks":{"{{t:common.loot}}":[[0,{{t:guide.item_food_apple|length}},"item_food_apple"]]}},
 "tree_oak1_with_hide": {"type":"treasure","title":"{{t:common.searchable-container}}","sprite":"urn1","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
 "tree_stump_large1_hide": {"type":"treasure","title":"{{t:common.searchable-container}}","sprite":"urn1","rotation":0,"native":null,"nativeRotation":0,"isChest":false,"itemLinks":{"{{t:common.loot}}":[[0,{{t:common.coins|length}},"item_coins"]]}},
 "trigger_play_sound": {"type":"trigger","title":"{{t:maps.objects.trigger_play_sound}}","sprite":"etile_text","rotation":0,"native":null,"nativeRotation":0,"isChest":false},
