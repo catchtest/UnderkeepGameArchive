@@ -262,8 +262,13 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
       return formatRange(Math.max(min, totalMin - (maxSum - max)) + extra,
         Math.min(max, totalMax - (minSum - min)) + extra);
     });
-    const hp = Number(raceFacts['{{t:guide.human.facts-2|sq}}']) + Number(jobFacts['{{t:guide.warrior.facts-2|sq}}']);
-    return [...ranges, formatRange(totalMin + wisdomModifier, totalMax + wisdomModifier), hp > 0 ? '+' + hp : String(hp)];
+    const classHpModifier = jobFacts['{{t:guide.warrior.facts-2|sq}}'];
+    let hpModifier = '—';
+    if (classHpModifier !== undefined) {
+      const hp = Number(raceFacts['{{t:guide.human.facts-2|sq}}']) + Number(classHpModifier);
+      hpModifier = hp > 0 ? '+' + hp : String(hp);
+    }
+    return [...ranges, formatRange(totalMin + wisdomModifier, totalMax + wisdomModifier), hpModifier];
   }
 
   function showCharacterPanels(bio, r, otherPanel) {

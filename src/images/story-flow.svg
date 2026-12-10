@@ -50,7 +50,7 @@
       <text x="307" y="300.28">{{t:walkthrough.story-flow.line-05}}</text>
     </g>
     <g>
-      <rect x="247.5" y="624.59" width="151" height="24" rx="12" />
+      <rect x="215" y="624.59" width="216" height="24" rx="12" />
       <text x="323" y="641.59">{{t:walkthrough.story-flow.line-06}}</text>
     </g>
     <g>
