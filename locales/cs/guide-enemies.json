@@ -3,7 +3,7 @@
   "guide.enemy_applecritter2": "Jabložrout",
   "guide.enemy_barlo_rat": "Pan Knoflíček",
   "guide.enemy_barlo_rat-2": "Vypouštěná magie",
-  "guide.enemy_barlo_rat.spawn-condition": "Vezměte Barlovu panenku z Krysího hnízda a nechte si ji v batohu družiny. Jakmile uplyne čekací doba a políčko přímo před družinou je volné, objeví se na něm Pan Knoflíček. Po každém objevení se čekací doba náhodně nastaví na 50–70 kol. Vrácením panenky Barlovi tato setkání skončí.",
+  "guide.enemy_barlo_rat.spawn-condition": "Vezměte z oblasti „Krysí hnízdo“ předmět „Barlova panenka“ a ponechte ho v batohu družiny. Po uplynutí čekací doby se Pan Knoflíček objeví na sousedním poli přímo před družinou, pokud se na něm může objevit. Po každém výskytu se čekací doba náhodně nastaví na 50–70 kol. Vrácením panenky Barlovi se tato setkání ukončí.",
   "guide.enemy_basilisk_boss": "Hrůzosmyk Hlubinný",
   "guide.enemy_basilisk_boss-2": "Vzdálený paprsek",
   "guide.enemy_basilisk_boss.abilities": "Při zásahu vrací útočníkovi fyzické poškození.",

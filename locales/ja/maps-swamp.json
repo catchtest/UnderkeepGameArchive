@@ -1,7 +1,7 @@
 {
   "maps.points.swamp.detail-14": "(31, 33) の感圧板を踏み、「グルグラとの出会い」の会話を戦闘が始まるまで進める。",
   "maps.points.swamp.detail-2": "「グルグラ…………かくれる…………」",
-  "maps.points.swamp.detail-3": "(32, 33) の「グルグラ」を操作する",
+  "maps.points.swamp.detail-3": "グルグラ（32, 33）に話しかける。",
   "maps.points.swamp.detail-5": "まだ敵が生きています(邪悪なエント年)\n敵敗(邪悪なエント)",
   "maps.points.swamp.detail-6": "「霧の迷路に詳しいか？」を選ぶと、グルグラの魚を受け取る。霧の迷路に到達したあと、まだそこから出ていない場合に選べる。",
   "maps.points.swamp.detail-6.item-links": "[[17,23,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "激しい水しぶきとともに、それは濁った水の下へと姿を消した。",
   "maps.points.swamp.dialogue-85": "次の瞬間、太い肉質の触手が沼から噴き出し、こちらへ鞭のように襲いかかってくる。",
   "maps.points.swamp.dialogue-9": "隠れ家にいろいろ溜め込んでるな。何か売ってくれないか？",
-  "maps.points.swamp.f13.detail": "(34, 27)または(34, 23)でセンサーをオンにし、沼地リーダーに会った後、会話を続けます。リーダーが水に飛び込むと、触手が現れます。",
+  "maps.points.swamp.f13.detail": "(34, 27) または (34, 23) の感圧板を踏み、「物体X」との会話を進める。水に潜ると触手が現れる。",
   "maps.points.swamp.l06.detail": "帽子、 エクトプラズム、 小スタミナポーション、 心泉の霊薬、 鉄肌のポーション（レシピ）、 錆びた剣",
   "maps.points.swamp.l06.detail.item-links": "[[0,2,\"item_bandage_helmet\"],[4,11,\"item_ingredient_ectoplasm\"],[13,23,\"item_minor_endurance_potion\"],[25,30,\"item_potion_heal_and_mana\"],[32,45,\"item_recipe_armor\"],[47,51,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "熾鋼のアミュレット、月花弁、特大回復ポーション、毒ポーション（レシピ）、深紅の刃の指輪",

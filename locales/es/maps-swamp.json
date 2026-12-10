@@ -1,7 +1,7 @@
 {
-  "maps.points.swamp.detail-14": "Ponga el sensor en (31, 33), continúa el diálogo hasta que comience la batalla en el evento \"Meeting Gielgra\".",
+  "maps.points.swamp.detail-14": "Pisa la placa de presión en (31, 33) y continúa el diálogo con Grgla hasta que empiece el combate.",
   "maps.points.swamp.detail-2": "\"Grgla... esconde...\"",
-  "maps.points.swamp.detail-3": "Controles “Gielgra” (32, 33)",
+  "maps.points.swamp.detail-3": "Habla con Grgla (32, 33).",
   "maps.points.swamp.detail-5": "Todavía hay enemigos vivos (Ent Malvado)\nEnemigo derrotado (Ent Malvado)",
   "maps.points.swamp.detail-6": "Recibir Pescado de Grgla(Opción: \"¿Sabes algo sobre el Labirinto de la Niebla?\", han llegado al Labirinto de la Niebla, aún no han salido del Labirinto de la Niebla)",
   "maps.points.swamp.detail-6.item-links": "[[8,24,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "Con un violento chapoteo, desaparece bajo las turbias aguas.",
   "maps.points.swamp.dialogue-85": "Instantes después, unos gruesos zarcillos carnosos brotan del pantano y se abalanzan sobre ti.",
   "maps.points.swamp.dialogue-9": "Tienes muchas cosas en tu piel. ¿Vendes algo?",
-  "maps.points.swamp.f13.detail": "Ponga el sensor en (34, 27) o (34, 23), y continúe la conversación después de encontrarse con el líder del pantano.",
+  "maps.points.swamp.f13.detail": "Pisa la placa de presión en (34, 27) o (34, 23), y continúa el diálogo con «La Cosa». Los tentáculos aparecen cuando se sumerge.",
   "maps.points.swamp.l06.detail": "Gorro, Ectoplasma, Poción de estamina menor, Elixir de claridad mental, Poción de piel de hierro (Receta), Espada oxidada",
   "maps.points.swamp.l06.detail.item-links": "[[0,5,\"item_bandage_helmet\"],[7,17,\"item_ingredient_ectoplasm\"],[19,43,\"item_minor_endurance_potion\"],[45,70,\"item_potion_heal_and_mana\"],[72,105,\"item_recipe_armor\"],[107,121,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "Amuleto de acero de brasas, Pétalo lunar, Poción de curación superior, Poción de veneno (Receta), Anillo del filo carmesí",

@@ -1,7 +1,7 @@
 {
-  "maps.points.swamp.detail-14": "Stáhněte senzor na (31, 33), pokračujte v dialogu až do začátku bitvy v události \"Meeting Gielgra\".",
+  "maps.points.swamp.detail-14": "Stoupněte na tlakovou desku v (31, 33) a pokračujte v rozhovoru s Grglou, dokud nezačne boj.",
   "maps.points.swamp.detail-2": "\"Grgla... schovat...\"",
-  "maps.points.swamp.detail-3": "Ovládání “Gielgra” (32, 33)",
+  "maps.points.swamp.detail-3": "Promluvte s Grglou (32, 33).",
   "maps.points.swamp.detail-5": "Stále žijí nepřátelé (Stromonoš)\nPoražený nepřítel (Stromonoš)",
   "maps.points.swamp.detail-6": "Přijímat Grglova ryba(Vyběr: \"Víte něco o Misty Maze?\", Přijeli do Misty Maze, ještě neopustili Misty Maze)",
   "maps.points.swamp.detail-6.item-links": "[[9,21,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "S prudkým žbluňknutím zmizí pod kalnou vodou.",
   "maps.points.swamp.dialogue-85": "O několik okamžiků později z močálu vyrazí silné masité úponky a vyšlehnou vaším směrem.",
   "maps.points.swamp.dialogue-9": "Máš v doupěti spoustu věcí. Je něco na prodej?",
-  "maps.points.swamp.f13.detail": "Najděte senzor (34, 27) nebo (34, 23), a pokračujte v rozhovoru po setkání s vodou močvaru.",
+  "maps.points.swamp.f13.detail": "Stoupněte na tlakovou desku v (34, 27) nebo (34, 23). Pokračujte v rozhovoru s nepřítelem „Jožin z Bažin“. Jakmile se ponoří do vody, objeví se chapadla.",
   "maps.points.swamp.l06.detail": "Čapka, Ektoplazma, Malý lektvar výdrže, Pramen mysli, Železná kůže (Recept), Rezavý meč",
   "maps.points.swamp.l06.detail.item-links": "[[0,5,\"item_bandage_helmet\"],[7,17,\"item_ingredient_ectoplasm\"],[19,38,\"item_minor_endurance_potion\"],[40,52,\"item_potion_heal_and_mana\"],[54,75,\"item_recipe_armor\"],[77,87,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "Žárový amulet, Měsíční lístek, Velký léčivý lektvar, Jed (Recept), Prsten karmínového ostří",

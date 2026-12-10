@@ -1,7 +1,7 @@
 {
-  "maps.points.swamp.detail-14": "Step on the sensor at (31, 33), continue the dialogue until the battle begins in the \"Meeting Gielgra\" event.",
+  "maps.points.swamp.detail-14": "Step on the pressure plate at (31, 33) and continue talking with Grgla until the fight begins.",
   "maps.points.swamp.detail-2": "\"Grgla... hide...\"",
-  "maps.points.swamp.detail-3": "Controls “Gielgra” (32, 33)",
+  "maps.points.swamp.detail-3": "Talk to Grgla (32, 33).",
   "maps.points.swamp.detail-5": "There are still enemies alive (Evil Ent)\nEnemy defeated (Evil Ent)",
   "maps.points.swamp.detail-6": "Receive Grgla's Fish(Option: \"Do you know anything about the Misty Maze?\", Have arrived at the Misty Maze, Have not yet left the Misty Maze)",
   "maps.points.swamp.detail-6.item-links": "[[8,20,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "With a violent splash it disappears beneath the murky water.",
   "maps.points.swamp.dialogue-85": "Moments later, thick fleshy tendrils burst from the swamp and lash toward you.",
   "maps.points.swamp.dialogue-9": "You have a lot of things in your hide. Do you sell anything?",
-  "maps.points.swamp.f13.detail": "Step on the sensor at (34, 27) or (34, 23), and continue the conversation after encountering the swamp leader. When the leader dives into the water, the tentacles will appear.",
+  "maps.points.swamp.f13.detail": "Step on the pressure plate at (34, 27) or (34, 23) and continue the dialogue with The Thing. The tentacles appear when The Thing dives into the water.",
   "maps.points.swamp.l06.detail": "Hat, Ectoplasm, Potion of Minor Stamina, Mindwell Elixir, Ironhide Potion (Recipe), Rusty Sword",
   "maps.points.swamp.l06.detail.item-links": "[[0,3,\"item_bandage_helmet\"],[5,14,\"item_ingredient_ectoplasm\"],[16,39,\"item_minor_endurance_potion\"],[41,56,\"item_potion_heal_and_mana\"],[58,82,\"item_recipe_armor\"],[84,95,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "Embersteel Amulet, Moonpetal, Potion of Mega Healing, Potion of Poison (Recipe), Crimson Edge Ring",

@@ -3,7 +3,7 @@
   "guide.enemy_applecritter2": "Grimapple",
   "guide.enemy_barlo_rat": "Guardia de Muñecas",
   "guide.enemy_barlo_rat-2": "La magia del vacío",
-  "guide.enemy_barlo_rat.spawn-condition": "Recoge la Muñeca de Barlo en el Nido de Rata y guárdala en la mochila del grupo. Cuando termine el tiempo de reutilización y esté libre la casilla justo delante del grupo, aparecerá allí la Guardia de Muñecas. Cada aparición reinicia el contador a un valor aleatorio de entre 50 y 70 turnos. Si devuelves la muñeca a Barlo, dejará de aparecer.",
+  "guide.enemy_barlo_rat.spawn-condition": "Recoge la «Muñeca de Barlo» en «Nido de Rata» y guárdala en la mochila del grupo. Al agotarse el tiempo de espera, si la casilla justo delante del grupo admite una aparición, surge allí la Guardia de Muñecas. Cada aparición reinicia la espera a un valor aleatorio de entre 50 y 70 turnos. Devuelve la muñeca a Barlo para poner fin a estas apariciones.",
   "guide.enemy_basilisk_boss": "Dreadboil de las Profundidades",
   "guide.enemy_basilisk_boss-2": "Rayos de deslumbramiento",
   "guide.enemy_basilisk_boss.abilities": "Al recibir un golpe, devuelve daño físico al atacante.",

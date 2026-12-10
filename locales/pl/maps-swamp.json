@@ -1,7 +1,7 @@
 {
-  "maps.points.swamp.detail-14": "Pośpiesz czujnik na (31, 33), kontynuuj dialog do momentu rozpoczęcia bitwy w wydarzeniu \"Meeting Gielgra\".",
+  "maps.points.swamp.detail-14": "Stań na płycie naciskowej w (31, 33) i rozmawiaj z Grglą, aż rozpocznie się walka.",
   "maps.points.swamp.detail-2": "\"Grgla... chować się...\"",
-  "maps.points.swamp.detail-3": "Ustawienia Kontrolera “Gielgra” (32, 33)",
+  "maps.points.swamp.detail-3": "Porozmawiaj z Grglą (32, 33).",
   "maps.points.swamp.detail-5": "Nadal żyją wrogowie (Agresywny Drzewiec)\nPokonany wróg (Agresywny Drzewiec)",
   "maps.points.swamp.detail-6": "Otrzymywać Ryba od Grgli(Opcja: \"Wiesz coś o Misty Maze?\", Przybyli do Misty Maze, jeszcze nie opuścili Misty Maze)",
   "maps.points.swamp.detail-6.item-links": "[[11,24,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "Z potężnym pluskiem znika pod mętną taflą wody.",
   "maps.points.swamp.dialogue-85": "Po chwili z bagna wystrzeliwują grube, mięsiste macki i uderzają w twoją stronę.",
   "maps.points.swamp.dialogue-9": "Masz w swojej kryjówce mnóstwo rzeczy. Sprzedajesz coś?",
-  "maps.points.swamp.f13.detail": "Stań na płycie naciskowej w (34, 27) lub (34, 23) i kontynuuj rozmowę po pierwszym spotkaniu z bossem bagien. Gdy zanurkuje, pojawią się macki.",
+  "maps.points.swamp.f13.detail": "Stań na płycie naciskowej w (34, 27) lub (34, 23) i kontynuuj rozmowę z przeciwnikiem „Stwór z Bagien”. Gdy się zanurzy, pojawią się macki.",
   "maps.points.swamp.l06.detail": "Kapelusz, Ektoplazma, Mała Mikstura Kondycji, Mikstura Spokojnej Głowy, Tonik Żelaznej Skóry (Receptura), Zardzewiały Miecz",
   "maps.points.swamp.l06.detail.item-links": "[[0,8,\"item_bandage_helmet\"],[10,20,\"item_ingredient_ectoplasm\"],[22,44,\"item_minor_endurance_potion\"],[46,70,\"item_potion_heal_and_mana\"],[72,104,\"item_recipe_armor\"],[106,123,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "Amulet Żaru, Księżycowy Kwiat, Duża Mikstura Leczenia, Trująca Mikstura (Receptura), Pierścień Karmazynowego Ostrza",

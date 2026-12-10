@@ -3,7 +3,7 @@
   "guide.enemy_applecritter2": "Düsterapfel",
   "guide.enemy_barlo_rat": "Puppenwächter",
   "guide.enemy_barlo_rat-2": "Leere Magie",
-  "guide.enemy_barlo_rat.spawn-condition": "Nehmen Sie Barlo's Puppe aus dem Rattennest und behalten Sie sie im Rucksack der Gruppe. Sobald die Wartezeit abgelaufen und das Feld direkt vor der Gruppe frei ist, erscheint dort der Puppenwächter. Jedes Erscheinen setzt die Wartezeit zufällig auf 50–70 Runden. Sobald Barlo seine Puppe zurückhat, endet das.",
+  "guide.enemy_barlo_rat.spawn-condition": "Hole „Barlo's Puppe“ aus „Rattennest“ und behalte sie im Rucksack der Gruppe. Sobald die Wartezeit abgelaufen ist und das angrenzende Feld direkt vor der Gruppe ein Erscheinen zulässt, erscheint dort der Puppenwächter. Danach wird die Wartezeit zufällig auf 50–70 Runden gesetzt. Gib Barlo die Puppe zurück, um die Begegnungen zu beenden.",
   "guide.enemy_basilisk_boss": "Tiefen-Schreckenswinder",
   "guide.enemy_basilisk_boss-2": "Daze Beam",
   "guide.enemy_basilisk_boss.abilities": "Wirft bei einem Treffer physischen Schaden auf den Angreifer zurück.",

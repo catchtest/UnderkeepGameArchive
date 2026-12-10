@@ -107,7 +107,7 @@
   "maps.points.swamp_dungeon1.dialogue-96": "\"...Better.\"",
   "maps.points.swamp_dungeon1.dialogue-97": "Choose “Throw a Poison Potion.”",
   "maps.points.swamp_dungeon1.dialogue-98": "A cloud of foul green vapor bursts from its throat.",
-  "maps.points.swamp_dungeon1.f08.detail": "Step on the sensor at (-15, 0) to trigger the Battle of the Marsh Leader. Progress the dialogue until Tentacles appear.",
+  "maps.points.swamp_dungeon1.f08.detail": "Step on the pressure plate at (-15, 0) to start the final encounter with The Thing. Continue the dialogue until the tentacles appear.",
   "maps.points.swamp_dungeon1.l01.detail": "After completing the mechanism at that location:Whispering Armor",
   "maps.points.swamp_dungeon1.l01.detail.item-links": "[[48,64,\"item_whispering_armor\"]]",
   "maps.points.swamp_dungeon1.l08.detail": "Armor of Emberspike, Potion of Resurrection (Recipe)",

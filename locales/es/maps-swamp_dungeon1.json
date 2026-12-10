@@ -107,7 +107,7 @@
   "maps.points.swamp_dungeon1.dialogue-96": "\"...Mejor.\"",
   "maps.points.swamp_dungeon1.dialogue-97": "Elige “Lanza una poción venenosa.”",
   "maps.points.swamp_dungeon1.dialogue-98": "Una nube de vapor verde y repugnante brota de su garganta.",
-  "maps.points.swamp_dungeon1.f08.detail": "Ponga el sensor en (-15, 0) para activar la Batalla del Líder del Marisco.",
+  "maps.points.swamp_dungeon1.f08.detail": "Pisa la placa de presión en (-15, 0) para iniciar el encuentro final con «La Cosa». Continúa el diálogo hasta que aparezcan los tentáculos.",
   "maps.points.swamp_dungeon1.l01.detail": "Después de completar el mecanismo en esa ubicación:Armadura susurrante",
   "maps.points.swamp_dungeon1.l01.detail.item-links": "[[51,70,\"item_whispering_armor\"]]",
   "maps.points.swamp_dungeon1.l08.detail": "Armadura de púas ardientes, Poción de resurrección (Receta)",
