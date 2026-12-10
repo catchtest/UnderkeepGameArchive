@@ -3,7 +3,7 @@
   "maps.points.mausoleum_3.detail-3": "La estancia que se encuentra tras la puerta apenas se parece a una cripta.",
   "maps.points.mausoleum_3.detail-5": "Llave dorada de Zerethic, Báculo de bolas de fuego, Anillo carmesí",
   "maps.points.mausoleum_3.detail-5.item-links": "[[0,24,\"item_key_hc3_gold\"],[26,50,\"item_staff_of_fireball\"],[52,66,\"item_crimson_ring\"]]",
-  "maps.points.mausoleum_3.detail-6": "Ponga el sensor en (10, -4) para activar el evento de aparición de Zerics.",
+  "maps.points.mausoleum_3.detail-6": "Pisa la casilla (10, -4) para iniciar el encuentro con «Zerethic, el Devorador de Corazones».",
   "maps.points.mausoleum_3.detail-7": "Poción de maná menor ×2",
   "maps.points.mausoleum_3.detail-7.item-links": "[[0,20,\"item_minor_mana_potion\"]]",
   "maps.points.mausoleum_3.dialogue": "La escalera desemboca en un vestíbulo bañado en rojo. La piedra rezuma con un brillo enfermizo, y las juntas palpitan como venas bajo el suelo.",
@@ -30,6 +30,6 @@
   "maps.points.mausoleum_3.l17.detail": "Nudilleras de latón, Poción de veneno",
   "maps.points.mausoleum_3.l17.detail.item-links": "[[0,19,\"item_brass_knuckles\"],[21,37,\"item_potion_poison\"]]",
   "maps.points.mausoleum_3.title": "Entra en el mausoleo rojo",
-  "maps.points.mausoleum_3.title-2": "Zerics aparece por primera vez",
+  "maps.points.mausoleum_3.title-2": "Primer encuentro: Zerethic, el Devorador de Corazones",
   "maps.points.mausoleum_3.wall-sign.test_subject_01": "Sujeto de experimento"
 }

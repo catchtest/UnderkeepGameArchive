@@ -1,7 +1,7 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "Galerie",
   "maps.points.tower_level3.wall-sign.tower3_2": "Salle Obscure",
-  "maps.points.tower_level3.b01.detail": "Poussant deux statues de sorciers vers les panneaux de détection sur le côté (1, -11 et 5, -11), et deux statues de chevaliers vers le centre (2, -11 et 4, -11), ouvrant les portes secrètes.",
+  "maps.points.tower_level3.b01.detail": "Poussez les deux statues de sorciers vers les plaques extérieures, en (1, -11) et (5, -11), et les deux statues de chevaliers vers les plaques intérieures, en (2, -11) et (4, -11), pour ouvrir le passage secret.",
   "maps.points.tower_level3.detail": "La peinture représente des loups dans une sombre forêt. Pour un instant, ils semblent presque vivants. La tache de sang sur le sol, juste en dessous, n'aide en rien à rendre la scène moins troublante.",
   "maps.points.tower_level3.detail-2": "Interaction avec les loups représentés dans la peinture (1, -9)",
   "maps.points.tower_level3.detail-3": "La chambre de pierre est imprégnée d’une odeur de pourriture humide. La mucilage ancienne colle au sol, et des taches sombres se répandent entre les pierres.",

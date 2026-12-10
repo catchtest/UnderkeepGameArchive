@@ -3,7 +3,7 @@
   "maps.points.mausoleum_3.detail-3": "La chambre au-delà de la porte ne ressemble en rien à une crypte.",
   "maps.points.mausoleum_3.detail-5": "Clé dorée de Zerethic, Bâton de boule de feu, Anneau cramoisi",
   "maps.points.mausoleum_3.detail-5.item-links": "[[0,21,\"item_key_hc3_gold\"],[23,44,\"item_staff_of_fireball\"],[46,61,\"item_crimson_ring\"]]",
-  "maps.points.mausoleum_3.detail-6": "Surmontez le panneau situé à (10, -4), pour déclencher l’événement d’apparition de Zericks.",
+  "maps.points.mausoleum_3.detail-6": "Marchez sur la case (10, -4) pour déclencher la rencontre avec Zerethic le Mange-Cœur.",
   "maps.points.mausoleum_3.detail-7": "Potion de mana mineure ×2",
   "maps.points.mausoleum_3.detail-7.item-links": "[[0,22,\"item_minor_mana_potion\"]]",
   "maps.points.mausoleum_3.dialogue": "L'escalier plonge dans une salle noyée de rouge. La pierre suinte d'une lueur malsaine, les joints pulsant comme des veines sous le sol.",
@@ -30,6 +30,6 @@
   "maps.points.mausoleum_3.l17.detail": "Poings de laiton, Potion d'empoisonnement",
   "maps.points.mausoleum_3.l17.detail.item-links": "[[0,16,\"item_brass_knuckles\"],[18,41,\"item_potion_poison\"]]",
   "maps.points.mausoleum_3.title": "Entrez dans le tombeau rouge",
-  "maps.points.mausoleum_3.title-2": "Zericks apparaît pour la première fois",
+  "maps.points.mausoleum_3.title-2": "Première rencontre avec Zerethic le Mange-Cœur",
   "maps.points.mausoleum_3.wall-sign.test_subject_01": "Sujet d’expérimentation"
 }
