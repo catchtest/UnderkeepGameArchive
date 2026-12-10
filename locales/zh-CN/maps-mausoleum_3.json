@@ -3,7 +3,7 @@
   "maps.points.mausoleum_3.detail-3": "门后的石室几乎不像墓穴。",
   "maps.points.mausoleum_3.detail-5": "泽瑞西克的金钥匙、火球法杖、猩红戒指",
   "maps.points.mausoleum_3.detail-5.item-links": "[[0,8,\"item_key_hc3_gold\"],[9,13,\"item_staff_of_fireball\"],[14,18,\"item_crimson_ring\"]]",
-  "maps.points.mausoleum_3.detail-6": "踩上（10, -4）的感应板，触发泽瑞西克的登场事件。",
+  "maps.points.mausoleum_3.detail-6": "踩上（10, -4）的触发格，触发食心者 泽瑞西克的登场事件。",
   "maps.points.mausoleum_3.detail-7": "次级法力药水 ×2",
   "maps.points.mausoleum_3.detail-7.item-links": "[[0,6,\"item_minor_mana_potion\"]]",
   "maps.points.mausoleum_3.dialogue": "楼梯井向下落入一座被红色淹没的大厅。石头渗出病态的光，接缝像地板下的血管般搏动。",
@@ -30,6 +30,6 @@
   "maps.points.mausoleum_3.l17.detail": "黄铜指虎、毒药水",
   "maps.points.mausoleum_3.l17.detail.item-links": "[[0,4,\"item_brass_knuckles\"],[5,8,\"item_potion_poison\"]]",
   "maps.points.mausoleum_3.title": "进入红色陵墓",
-  "maps.points.mausoleum_3.title-2": "泽瑞西克初次现身",
+  "maps.points.mausoleum_3.title-2": "食心者 泽瑞西克初次现身",
   "maps.points.mausoleum_3.wall-sign.test_subject_01": "实验对象"
 }

@@ -3,7 +3,7 @@
   "maps.points.mausoleum_3.detail-3": "Komnata za dveřmi má jen pramálo společného s kryptou.",
   "maps.points.mausoleum_3.detail-5": "Zerethicův zlatý klíč, Hůl z ohnivého dřeva, Karmínový prsten",
   "maps.points.mausoleum_3.detail-5.item-links": "[[0,21,\"item_key_hc3_gold\"],[23,43,\"item_staff_of_fireball\"],[45,61,\"item_crimson_ring\"]]",
-  "maps.points.mausoleum_3.detail-6": "Stáhněte senzor na (10, -4) a spustíte Zerickovou událost.",
+  "maps.points.mausoleum_3.detail-6": "Vstupte na pole (10, -4) a zahajte setkání s nepřítelem „Zerethic, Požírač srdcí“.",
   "maps.points.mausoleum_3.detail-7": "Malý lektvar many ×2",
   "maps.points.mausoleum_3.detail-7.item-links": "[[0,17,\"item_minor_mana_potion\"]]",
   "maps.points.mausoleum_3.dialogue": "Schodiště ústí do sálu zalitého rudým světlem. Kámen se nezdravě leskne a spáry pulzují jako žíly ukryté pod podlahou.",
@@ -30,6 +30,6 @@
   "maps.points.mausoleum_3.l17.detail": "Mosazný boxer, Jed",
   "maps.points.mausoleum_3.l17.detail.item-links": "[[0,13,\"item_brass_knuckles\"],[15,18,\"item_potion_poison\"]]",
   "maps.points.mausoleum_3.title": "Vstupte do červeného mauzolea",
-  "maps.points.mausoleum_3.title-2": "Zerics se objeví poprvé",
+  "maps.points.mausoleum_3.title-2": "První setkání: Zerethic, Požírač srdcí",
   "maps.points.mausoleum_3.wall-sign.test_subject_01": "Předmětem experimentu"
 }

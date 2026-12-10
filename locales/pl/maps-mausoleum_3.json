@@ -3,7 +3,7 @@
   "maps.points.mausoleum_3.detail-3": "Komnata przed tobą zupełnie nie wygląda jak krypta.",
   "maps.points.mausoleum_3.detail-5": "Złoty Klucz Zerethica, Kostur Kuli Ognia, Szkarłatny Pierścień",
   "maps.points.mausoleum_3.detail-5.item-links": "[[0,21,\"item_key_hc3_gold\"],[23,40,\"item_staff_of_fireball\"],[42,62,\"item_crimson_ring\"]]",
-  "maps.points.mausoleum_3.detail-6": "Pośpiesz czujnik na poziomie (10, -4) aby wywołać wydarzenie pojawienia się Zerics.",
+  "maps.points.mausoleum_3.detail-6": "Wejdź na pole (10, -4), aby rozpocząć spotkanie z bossem „Zerethic, Pożeracz Serc”.",
   "maps.points.mausoleum_3.detail-7": "Mała Mikstura Many ×2",
   "maps.points.mausoleum_3.detail-7.item-links": "[[0,18,\"item_minor_mana_potion\"]]",
   "maps.points.mausoleum_3.dialogue": "Schody kierują się w dół, do korytarza tonącego w czerwieni. Kamień jarzy się obrzydliwym blaskiem, a szczeliny pod stopami pulsują jak żyły.",
@@ -30,6 +30,6 @@
   "maps.points.mausoleum_3.l17.detail": "Mosiężny Kastet, Trucizna",
   "maps.points.mausoleum_3.l17.detail.item-links": "[[0,15,\"item_brass_knuckles\"],[17,25,\"item_potion_poison\"]]",
   "maps.points.mausoleum_3.title": "Wejdź do czerwonego mauzoleum",
-  "maps.points.mausoleum_3.title-2": "Zerics pojawia się po raz pierwszy",
+  "maps.points.mausoleum_3.title-2": "Pierwsze spotkanie z bossem „Zerethic, Pożeracz Serc”",
   "maps.points.mausoleum_3.wall-sign.test_subject_01": "Przedmiotem eksperymentu"
 }

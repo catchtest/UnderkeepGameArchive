@@ -3,7 +3,7 @@
   "maps.points.mausoleum_3.detail-3": "The chamber beyond the door bears little resemblance to a crypt.",
   "maps.points.mausoleum_3.detail-5": "Golden Key of Zerethic, Staff of Fireball, Crimson Ring",
   "maps.points.mausoleum_3.detail-5.item-links": "[[0,22,\"item_key_hc3_gold\"],[24,41,\"item_staff_of_fireball\"],[43,55,\"item_crimson_ring\"]]",
-  "maps.points.mausoleum_3.detail-6": "Step on the sensor at (10, -4) to trigger Zerics' appearance event.",
+  "maps.points.mausoleum_3.detail-6": "Step on the trigger tile at (10, -4) to encounter Zerethic the Heart Eater.",
   "maps.points.mausoleum_3.detail-7": "Potion of Minor Mana ×2",
   "maps.points.mausoleum_3.detail-7.item-links": "[[0,20,\"item_minor_mana_potion\"]]",
   "maps.points.mausoleum_3.dialogue": "The stairwell drops into a hall drowned in red. The stone sweats with a sickly glow, seams pulsing like veins beneath the floor.",
@@ -30,6 +30,6 @@
   "maps.points.mausoleum_3.l17.detail": "Brass Knuckles, Potion of Poison",
   "maps.points.mausoleum_3.l17.detail.item-links": "[[0,14,\"item_brass_knuckles\"],[16,32,\"item_potion_poison\"]]",
   "maps.points.mausoleum_3.title": "Enter the red mausoleum",
-  "maps.points.mausoleum_3.title-2": "Zerics appears for the first time",
+  "maps.points.mausoleum_3.title-2": "First encounter with Zerethic the Heart Eater",
   "maps.points.mausoleum_3.wall-sign.test_subject_01": "Subject of experiment"
 }

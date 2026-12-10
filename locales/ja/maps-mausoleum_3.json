@@ -3,7 +3,7 @@
   "maps.points.mausoleum_3.detail-3": "扉の向こうの部屋は、地下墓所とは似ても似つかない。",
   "maps.points.mausoleum_3.detail-5": "ゼレシックの金の鍵、ファイアボールの杖、深紅の指輪",
   "maps.points.mausoleum_3.detail-5.item-links": "[[0,9,\"item_key_hc3_gold\"],[10,19,\"item_staff_of_fireball\"],[20,25,\"item_crimson_ring\"]]",
-  "maps.points.mausoleum_3.detail-6": "(10, -4) の感圧板を踏むと、ゼレシックが出現する。",
+  "maps.points.mausoleum_3.detail-6": "(10, -4) の発動マスを踏むと、心臓喰らいのゼレシックが現れる。",
   "maps.points.mausoleum_3.detail-7": "小マナポーション ×2",
   "maps.points.mausoleum_3.detail-7.item-links": "[[0,8,\"item_minor_mana_potion\"]]",
   "maps.points.mausoleum_3.dialogue": "階段を下りた先は、赤に沈んだ広間だ。石は病的な光を滲ませ、床下の継ぎ目が血管のように脈打っている。",
@@ -30,6 +30,6 @@
   "maps.points.mausoleum_3.l17.detail": "真鍮のナックル、 毒ポーション",
   "maps.points.mausoleum_3.l17.detail.item-links": "[[0,7,\"item_brass_knuckles\"],[9,15,\"item_potion_poison\"]]",
   "maps.points.mausoleum_3.title": "赤い霊に入ります。",
-  "maps.points.mausoleum_3.title-2": "ゼリックスが初登場",
+  "maps.points.mausoleum_3.title-2": "心臓喰らいのゼレシックの初登場",
   "maps.points.mausoleum_3.wall-sign.test_subject_01": "実験科目"
 }

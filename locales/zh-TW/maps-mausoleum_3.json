@@ -3,7 +3,7 @@
   "maps.points.mausoleum_3.detail-3": "門後的房間一點也不像地窖。",
   "maps.points.mausoleum_3.detail-5": "澤瑞希克的金鑰匙、火球法杖、緋紅戒指",
   "maps.points.mausoleum_3.detail-5.item-links": "[[0,8,\"item_key_hc3_gold\"],[9,13,\"item_staff_of_fireball\"],[14,18,\"item_crimson_ring\"]]",
-  "maps.points.mausoleum_3.detail-6": "踩上（10, -4）的感應板，觸發澤瑞西克的登場事件。",
+  "maps.points.mausoleum_3.detail-6": "踩上（10, -4）的感應格，觸發噬心者澤瑞希克的登場事件。",
   "maps.points.mausoleum_3.detail-7": "初級法力藥水 ×2",
   "maps.points.mausoleum_3.detail-7.item-links": "[[0,6,\"item_minor_mana_potion\"]]",
   "maps.points.mausoleum_3.dialogue": "樓梯往下通進一座淹沒在紅色中的大廳。石頭滲著病態的光芒，接縫像地板下的血管一樣搏動。",
@@ -30,6 +30,6 @@
   "maps.points.mausoleum_3.l17.detail": "黃銅指虎、毒藥",
   "maps.points.mausoleum_3.l17.detail.item-links": "[[0,4,\"item_brass_knuckles\"],[5,7,\"item_potion_poison\"]]",
   "maps.points.mausoleum_3.title": "進入紅色陵墓",
-  "maps.points.mausoleum_3.title-2": "澤瑞西克初次現身",
+  "maps.points.mausoleum_3.title-2": "噬心者澤瑞希克初次現身",
   "maps.points.mausoleum_3.wall-sign.test_subject_01": "實驗對象"
 }
