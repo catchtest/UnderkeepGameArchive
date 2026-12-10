@@ -5,7 +5,7 @@
   "maps.points.undertower.detail-5": "目の前で、トレンの傷がふさがっていく。折れた骨が皮膚の下でつながっていく。",
   "maps.points.undertower.detail-6": "「トレン・マリク」(-1, -11)を破る。",
   "maps.points.undertower.detail-7": "トレンが (-1, -12) のポータルに入る。",
-  "maps.points.undertower.detail-8": "トレンをポータルに押し込むとエンディングに進む。大魔導師が生きていれば、アチーブメントも解除される。",
+  "maps.points.undertower.detail-8": "トレンを生きたままポータルに押し込むと戦闘が終わります。三体の守護者をすべて見逃し、大魔導師の協力を受け入れていれば、最良の結末と対応する実績が解除されます。",
   "maps.points.undertower.dialogue": "塔の下、どれほど深くまで来たのだろう？",
   "maps.points.undertower.dialogue-10": "その声は落ち着いている。どこか満足げですらある。聞き覚えのある声だ。",
   "maps.points.undertower.dialogue-11": "トレン?(一度だけ)",
@@ -110,7 +110,7 @@
   "maps.points.undertower.f02.detail": "「トレン・マリクとの最後の対話」で「もういい。死ね」か「ここで終わりだ」を選ぶと、戦闘が始まる。",
   "maps.points.undertower.title": "トレンマリクの最後の出会いは",
   "maps.points.undertower.title-2": "殺害する枝トレン.",
-  "maps.points.undertower.title-3": "トレンをテレポーターに押し込む枝",
+  "maps.points.undertower.title-3": "トレンを生きたままポータルに押し込む結末",
   "maps.points.undertower.title-4": "デーモン生成点",
   "maps.points.undertower.title-5": "デモン・テレポーター"
 }

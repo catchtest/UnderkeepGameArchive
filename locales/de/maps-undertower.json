@@ -5,7 +5,7 @@
   "maps.points.undertower.detail-5": "Torrens Wunden schließen sich vor euren Augen. Gebrochene Knochen fügen sich unter seiner Haut wieder zusammen.",
   "maps.points.undertower.detail-6": "Niederlage “Torren Malik.” (-1, -11)",
   "maps.points.undertower.detail-7": "Torren betritt das Portal bei (-1, -12).",
-  "maps.points.undertower.detail-8": "Stoße Torren in das Portal, um das Ende auszulösen. Lebt der Erzmagier noch, schaltest du auch den Erfolg frei.",
+  "maps.points.undertower.detail-8": "Stoße Torren lebend ins Portal, um den Kampf zu beenden. Wenn du alle drei Wächter verschont und die Hilfe des Erzmagiers angenommen hast, erreichst du das beste Ende und schaltest den dazugehörigen Erfolg frei.",
   "maps.points.undertower.dialogue": "Wie tief unter den Turm seid ihr vorgedrungen?",
   "maps.points.undertower.dialogue-10": "Seine Stimme ist ruhig. Fast zufrieden. Ihr erkennt sie.",
   "maps.points.undertower.dialogue-11": "Torren? (nur einmal)",
@@ -110,7 +110,7 @@
   "maps.points.undertower.f02.detail": "Wählen Sie im letzten Gespräch mit Torren Malik „Genug. Stirb.“ oder „Das endet hier.“, um den Kampf zu beginnen.",
   "maps.points.undertower.title": "Die letzte Begegnung von Torren Malik",
   "maps.points.undertower.title-2": "Der Zweig, der Torren tötet",
-  "maps.points.undertower.title-3": "Zweig, der Torren in den Teleporter schiebt",
+  "maps.points.undertower.title-3": "Ende: Torren lebend ins Portal stoßen",
   "maps.points.undertower.title-4": "Demon-Generationspunkt",
   "maps.points.undertower.title-5": "Demonen-Teleporter"
 }
