@@ -5,8 +5,8 @@
   "maps.points.west_dungeon_2.l06.detail.item-links": "[[0,2,\"item_bones01\"],[3,5,\"item_bones03\"]]",
   "maps.points.west_dungeon_2.l08.detail": "老鼠口糧 ×2、心泉靈藥、毒藥",
   "maps.points.west_dungeon_2.l08.detail.item-links": "[[0,4,\"item_food_ration\"],[8,12,\"item_potion_heal_and_mana\"],[13,15,\"item_potion_poison\"]]",
-  "maps.points.west_dungeon_2.l11.detail": "完成該處機關後：鐵鑰匙（將機關調到正確位置）",
-  "maps.points.west_dungeon_2.l11.detail.item-links": "[[8,11,\"item_key_iron_dungeon\"]]",
+  "maps.points.west_dungeon_2.l11.detail": "只點亮時鐘上 2 點鐘和 7 點鐘位置的火把，其餘十座保持熄滅，便可在基座取得鐵鑰匙。",
+  "maps.points.west_dungeon_2.l11.detail.item-links": "[[39,42,\"item_key_iron_dungeon\"]]",
   "maps.points.west_dungeon_2.l15.detail": "治療藥水、解毒藥水",
   "maps.points.west_dungeon_2.l15.detail.item-links": "[[0,4,\"item_heal_potion\"],[5,9,\"item_potion_cure_poison\"]]",
   "maps.points.west_dungeon_2.wall-sign.apple_riddle": "果園裡最甜美的收穫。\n落下的那一刻便注定毀去。",
@@ -16,6 +16,6 @@
   "maps.points.west_dungeon_2.wall-sign.small_things_decide_great": "微小之物，足以決定大事。",
   "maps.points.west_dungeon_2.wall-sign.test_of_dexterity": "敏捷試煉",
   "maps.points.west_dungeon_2.wall-sign.timer_riddle_time": "2 : 35",
-  "maps.points.west_dungeon_2.x08.detail": "出現在容器或基座 鐵鑰匙（將機關調到正確位置），位置（-5, -74）",
-  "maps.points.west_dungeon_2.x08.detail.item-links": "[[9,12,\"item_key_iron_dungeon\"]]"
+  "maps.points.west_dungeon_2.x08.detail": "只點亮時鐘上 2 點鐘和 7 點鐘位置的火把，其餘十座保持熄滅。鐵鑰匙會出現在（-5, -74）的基座。",
+  "maps.points.west_dungeon_2.x08.detail.item-links": "[[32,35,\"item_key_iron_dungeon\"]]"
 }

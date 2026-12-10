@@ -5,8 +5,8 @@
   "maps.points.west_dungeon_2.l06.detail.item-links": "[[0,8,\"item_bones01\"],[10,12,\"item_bones03\"]]",
   "maps.points.west_dungeon_2.l08.detail": "Ration de rat ×2, Élixir puits-spirituel, Potion d'empoisonnement",
   "maps.points.west_dungeon_2.l08.detail.item-links": "[[0,13,\"item_food_ration\"],[18,40,\"item_potion_heal_and_mana\"],[42,65,\"item_potion_poison\"]]",
-  "maps.points.west_dungeon_2.l11.detail": "Après avoir terminé le niveau :Clé de fer(Placer le mécanisme à la bonne position)",
-  "maps.points.west_dungeon_2.l11.detail.item-links": "[[31,41,\"item_key_iron_dungeon\"]]",
+  "maps.points.west_dungeon_2.l11.detail": "Allumez uniquement les torches placées à deux heures et à sept heures. Laissez les dix autres éteintes, puis prenez la Clé de fer sur le piédestal.",
+  "maps.points.west_dungeon_2.l11.detail.item-links": "[[119,129,\"item_key_iron_dungeon\"]]",
   "maps.points.west_dungeon_2.l15.detail": "Potion de guérison, Potion de contre-venin",
   "maps.points.west_dungeon_2.l15.detail.item-links": "[[0,18,\"item_heal_potion\"],[20,42,\"item_potion_cure_poison\"]]",
   "maps.points.west_dungeon_2.wall-sign.apple_riddle": "Le plus délicieux fruit du jardin.\nDès son apparition, il est destiné à être détruit.",
@@ -16,6 +16,6 @@
   "maps.points.west_dungeon_2.wall-sign.small_things_decide_great": "Un objet minuscule, capable de décider de grandes choses.",
   "maps.points.west_dungeon_2.wall-sign.test_of_dexterity": "Épreuve de Dextérité",
   "maps.points.west_dungeon_2.wall-sign.timer_riddle_time": "2 : 35",
-  "maps.points.west_dungeon_2.x08.detail": "Apparaître dans le contenant ou sur la base Clé de fer(Placer le mécanisme à la bonne position), position (-5, -74)",
-  "maps.points.west_dungeon_2.x08.detail.item-links": "[[44,54,\"item_key_iron_dungeon\"]]"
+  "maps.points.west_dungeon_2.x08.detail": "Allumez uniquement les torches placées à deux heures et à sept heures. Si les dix autres restent éteintes, la Clé de fer apparaît sur le piédestal en (-5, -74).",
+  "maps.points.west_dungeon_2.x08.detail.item-links": "[[110,120,\"item_key_iron_dungeon\"]]"
 }

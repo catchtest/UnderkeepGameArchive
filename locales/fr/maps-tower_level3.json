@@ -1,9 +1,9 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "Galerie",
   "maps.points.tower_level3.wall-sign.tower3_2": "Salle Obscure",
-  "maps.points.tower_level3.b01.detail": "Poussez les deux statues de sorciers vers les plaques extérieures, en (1, -11) et (5, -11), et les deux statues de chevaliers vers les plaques intérieures, en (2, -11) et (4, -11), pour ouvrir le passage secret.",
+  "maps.points.tower_level3.b01.detail": "Poussez les deux statues de sorciers sur les plaques de pression extérieures, en (1, -11) et (5, -11), et les deux statues de chevaliers sur les plaques intérieures, en (2, -11) et (4, -11). Le passage secret s’ouvre.",
   "maps.points.tower_level3.detail": "La peinture représente des loups dans une sombre forêt. Pour un instant, ils semblent presque vivants. La tache de sang sur le sol, juste en dessous, n'aide en rien à rendre la scène moins troublante.",
-  "maps.points.tower_level3.detail-2": "Interaction avec les loups représentés dans la peinture (1, -9)",
+  "maps.points.tower_level3.detail-2": "Interagissez avec le tableau représentant la meute de loups en (1, -9).",
   "maps.points.tower_level3.detail-3": "La chambre de pierre est imprégnée d’une odeur de pourriture humide. La mucilage ancienne colle au sol, et des taches sombres se répandent entre les pierres.",
   "maps.points.tower_level3.dialogue": "La chambre empeste la pourriture humide. Une vieille vase colle au sol et des taches sombres rampent sur la pierre.",
   "maps.points.tower_level3.dialogue-2": "Pourtant des peintures couvrent les murs. Des marais sous des ciels pâles. De l'eau noire, des roseaux, des collines lointaines. Certaines sont remarquablement réussies.",

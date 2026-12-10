@@ -1,9 +1,9 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "Galeria",
   "maps.points.tower_level3.wall-sign.tower3_2": "Cuarto Oscuro",
-  "maps.points.tower_level3.b01.detail": "Empuje las dos estatuas de brujos al lado exterior de los sensores en (1, -11) y (5, -11). Empuje las dos estatuas de caballeros al lado interior de los sensores en (2, -11) y (4, -11). Abre la puerta oculta.",
+  "maps.points.tower_level3.b01.detail": "Empuja las dos estatuas de magos sobre las placas de presión exteriores en (1, -11) y (5, -11), y las dos de caballeros sobre las interiores en (2, -11) y (4, -11). Así se abre el pasadizo oculto.",
   "maps.points.tower_level3.detail": "El cuadro representa lobos en un bosque oscuro. Por un instante, parecen casi vivos. La mancha de sangre en el suelo bajo el cuadro no hace que la escena resulte mucho menos inquietante.",
-  "maps.points.tower_level3.detail-2": "Interactúa con la manada de lobos en la pintura (1, -9)",
+  "maps.points.tower_level3.detail-2": "Interactúa con la pintura del Clan Lobo en (1, -9).",
   "maps.points.tower_level3.detail-3": "La cámara de piedra está llena de un olor húmedo y podrido.",
   "maps.points.tower_level3.dialogue": "La cámara apesta a humedad y putrefacción. Una sustancia viscosa y antigua se adhiere al suelo y manchas oscuras se extienden por la piedra.",
   "maps.points.tower_level3.dialogue-2": "Sin embargo, las paredes están cubiertas de cuadros. Marismas bajo cielos pálidos. Aguas negras, juncos, colinas lejanas. Algunos son extraordinariamente buenos.",

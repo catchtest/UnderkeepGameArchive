@@ -5,8 +5,8 @@
   "maps.points.west_dungeon_2.l06.detail.item-links": "[[0,11,\"item_bones01\"],[13,17,\"item_bones03\"]]",
   "maps.points.west_dungeon_2.l08.detail": "Rat Ration ×2, Mindwell Elixir, Potion of Poison",
   "maps.points.west_dungeon_2.l08.detail.item-links": "[[0,10,\"item_food_ration\"],[15,30,\"item_potion_heal_and_mana\"],[32,48,\"item_potion_poison\"]]",
-  "maps.points.west_dungeon_2.l11.detail": "After completing the mechanism at that location:Iron Key(Align the mechanism in the correct position.)",
-  "maps.points.west_dungeon_2.l11.detail.item-links": "[[48,56,\"item_key_iron_dungeon\"]]",
+  "maps.points.west_dungeon_2.l11.detail": "Light only the torches at 2 and 7 o’clock, leaving the other ten unlit. Then take the Iron Key from the pedestal.",
+  "maps.points.west_dungeon_2.l11.detail.item-links": "[[86,94,\"item_key_iron_dungeon\"]]",
   "maps.points.west_dungeon_2.l15.detail": "Potion of Healing, Potion of Cure Poison",
   "maps.points.west_dungeon_2.l15.detail.item-links": "[[0,17,\"item_heal_potion\"],[19,40,\"item_potion_cure_poison\"]]",
   "maps.points.west_dungeon_2.wall-sign.apple_riddle": "The sweetest harvest in the orchard.\nDestined to be destroyed the moment it falls.",
@@ -16,6 +16,6 @@
   "maps.points.west_dungeon_2.wall-sign.small_things_decide_great": "A tiny thing, capable of determining great events.",
   "maps.points.west_dungeon_2.wall-sign.test_of_dexterity": "Test of Dexterity",
   "maps.points.west_dungeon_2.wall-sign.timer_riddle_time": "2 : 35",
-  "maps.points.west_dungeon_2.x08.detail": "Appear in the container or base Iron Key(Align the mechanism in the correct position), position (-5, -74)",
-  "maps.points.west_dungeon_2.x08.detail.item-links": "[[32,40,\"item_key_iron_dungeon\"]]"
+  "maps.points.west_dungeon_2.x08.detail": "Light only the torches at 2 and 7 o’clock, leaving the other ten unlit. The Iron Key appears on the pedestal at (-5, -74).",
+  "maps.points.west_dungeon_2.x08.detail.item-links": "[[76,84,\"item_key_iron_dungeon\"]]"
 }
