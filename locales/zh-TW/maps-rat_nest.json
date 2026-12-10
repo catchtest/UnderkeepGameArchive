@@ -27,7 +27,7 @@
   "maps.points.rat_nest.dialogue-7": "準備戰鬥。（隊伍有戰士）",
   "maps.points.rat_nest.dialogue-8": "瞄準鼠后的頭射一箭。（隊伍有遊俠）",
   "maps.points.rat_nest.dialogue-9": "欣賞這個群落。（隊伍有蛞蝓人）",
-  "maps.points.rat_nest.f21.detail": "踩上（39, -48）的感應板，在老鼠窩首領事件中推進對話至戰鬥開始。",
+  "maps.points.rat_nest.f21.detail": "踩上（39, -48）的感應板，在「老鼠窩首領遭遇」中推進對話至戰鬥開始。",
   "maps.points.rat_nest.f32.detail": "「老鼠窩首領遭遇」有引用此個體，關卡資料未指定它的現身條件。",
   "maps.points.rat_nest.l01.detail": "骨頭、碎骨、麵包",
   "maps.points.rat_nest.l01.detail.item-links": "[[0,2,\"item_bones03\"],[3,5,\"item_bones06\"],[6,8,\"item_food_bread\"]]",

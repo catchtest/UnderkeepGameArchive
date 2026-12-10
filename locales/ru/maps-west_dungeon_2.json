@@ -5,8 +5,8 @@
   "maps.points.west_dungeon_2.l06.detail.item-links": "[[0,15,\"item_bones01\"],[17,22,\"item_bones03\"]]",
   "maps.points.west_dungeon_2.l08.detail": "Крысиный паёк ×2, Эликсир Ясного Разума, Зелье яда",
   "maps.points.west_dungeon_2.l08.detail.item-links": "[[0,13,\"item_food_ration\"],[18,39,\"item_potion_heal_and_mana\"],[41,50,\"item_potion_poison\"]]",
-  "maps.points.west_dungeon_2.l11.detail": "После завершения механизма на данном месте:Железный ключ.(Устройте механизм в правильном положении.)",
-  "maps.points.west_dungeon_2.l11.detail.item-links": "[[43,57,\"item_key_iron_dungeon\"]]",
+  "maps.points.west_dungeon_2.l11.detail": "Зажгите только факелы на отметках двух и семи часов. Остальные десять оставьте погашенными, затем возьмите с пьедестала предмет «Железный ключ.».",
+  "maps.points.west_dungeon_2.l11.detail.item-links": "[[129,143,\"item_key_iron_dungeon\"]]",
   "maps.points.west_dungeon_2.l15.detail": "Зелье лечения, Зелье противоядия",
   "maps.points.west_dungeon_2.l15.detail.item-links": "[[0,13,\"item_heal_potion\"],[15,32,\"item_potion_cure_poison\"]]",
   "maps.points.west_dungeon_2.wall-sign.apple_riddle": "Самый сладкий урожай в саду.\nОн должен быть уничтожен в тот момент, когда он упадет.",
@@ -16,6 +16,6 @@
   "maps.points.west_dungeon_2.wall-sign.small_things_decide_great": "Маленькая вещь, способная определить великие события.",
   "maps.points.west_dungeon_2.wall-sign.test_of_dexterity": "Испытание ловкости",
   "maps.points.west_dungeon_2.wall-sign.timer_riddle_time": "2 : 35",
-  "maps.points.west_dungeon_2.x08.detail": "Появляется в контейнере или базе Железный ключ.(Установка механизма в правильном положении), положение (-5, -74)",
-  "maps.points.west_dungeon_2.x08.detail.item-links": "[[33,47,\"item_key_iron_dungeon\"]]"
+  "maps.points.west_dungeon_2.x08.detail": "Зажгите только факелы на отметках двух и семи часов. Если остальные десять погашены, на пьедестале в точке (-5, -74) появится предмет «Железный ключ.».",
+  "maps.points.west_dungeon_2.x08.detail.item-links": "[[135,149,\"item_key_iron_dungeon\"]]"
 }

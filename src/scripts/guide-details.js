@@ -203,7 +203,7 @@ const guideDetails = (() => {
       if (method === '{{t:common.shop-purchase|sq}}') type = 'shop';
       else if (method === '{{t:common.enemy-drop|sq}}') type = 'enemy';
       else if (method.startsWith('{{t:common.dig-grave|sq}}') || method.startsWith('{{t:common.random-drop|sq}}')) type = 'random';
-      else if (method.startsWith('{{t:common.loot-container|sq}}') || method === '{{t:common.open-chest|sq}}') type = 'container';
+      else if (method.startsWith('{{t:common.loot-container|sq}}') || method === '{{t:common.open-chest|sq}}' || method === '{{t:common.searchable-junk|sq}}') type = 'container';
       else if (method === '{{t:common.ground-pickup|sq}}' || method === '{{t:common.gather|sq}}') type = 'gather';
       group.dataset.method = type;
       if (!staticGroups) group.open = !acquisition && count <= 5;

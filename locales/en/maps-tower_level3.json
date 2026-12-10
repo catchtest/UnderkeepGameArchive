@@ -1,9 +1,9 @@
 {
   "maps.points.tower_level3.wall-sign.tower3_1": "Gallery",
   "maps.points.tower_level3.wall-sign.tower3_2": "Dark Room",
-  "maps.points.tower_level3.b01.detail": "Push the two wizard statues to the outer side of the sensors at (1, -11) and (5, -11). Push the two knight statues to the inner side of the sensors at (2, -11) and (4, -11). Open the hidden door.",
+  "maps.points.tower_level3.b01.detail": "Push the two wizard statues onto the outer pressure plates at (1, -11) and (5, -11), and the two knight statues onto the inner plates at (2, -11) and (4, -11). This opens the hidden passage.",
   "maps.points.tower_level3.detail": "The painting depicts wolves in a dark forest. For a moment, they seem almost alive. The bloodstain on the floor beneath it does little to make the scene less unsettling.",
-  "maps.points.tower_level3.detail-2": "Interact with the wolf pack in the painting (1, -9)",
+  "maps.points.tower_level3.detail-2": "Interact with the Wolf Clan painting at (1, -9).",
   "maps.points.tower_level3.detail-3": "The stone chamber is filled with a damp, rotting smell. Old mucus clings to the floor, and dark stains spread between the stones.",
   "maps.points.tower_level3.dialogue": "The chamber reeks of damp rot. Old slime clings to the floor and dark stains creep across the stone.",
   "maps.points.tower_level3.dialogue-2": "Yet paintings cover the walls. Marshes beneath pale skies. Black water, reeds, distant hills. Some are remarkably good.",

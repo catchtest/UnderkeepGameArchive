@@ -5,8 +5,8 @@
   "maps.points.west_dungeon_2.l06.detail.item-links": "[[0,4,\"item_bones01\"],[5,6,\"item_bones03\"]]",
   "maps.points.west_dungeon_2.l08.detail": "ネズミ肉の携行食 × 2、 心泉の霊薬、 毒ポーション",
   "maps.points.west_dungeon_2.l08.detail.item-links": "[[0,8,\"item_food_ration\"],[14,19,\"item_potion_heal_and_mana\"],[21,27,\"item_potion_poison\"]]",
-  "maps.points.west_dungeon_2.l11.detail": "鉄の鍵(正しい位置に機構を合わせる)その位置で機構を完成させた後。",
-  "maps.points.west_dungeon_2.l11.detail.item-links": "[[0,3,\"item_key_iron_dungeon\"]]",
+  "maps.points.west_dungeon_2.l11.detail": "時計の2時と7時の位置にある松明だけを灯し、残りの十本は消したままにする。台座から鉄の鍵を取る。",
+  "maps.points.west_dungeon_2.l11.detail.item-links": "[[41,44,\"item_key_iron_dungeon\"]]",
   "maps.points.west_dungeon_2.l15.detail": "回復ポーション、 解毒ポーション",
   "maps.points.west_dungeon_2.l15.detail.item-links": "[[0,7,\"item_heal_potion\"],[9,16,\"item_potion_cure_poison\"]]",
   "maps.points.west_dungeon_2.wall-sign.apple_riddle": "果樹園で最も甘い収穫。\nそれが落ちる瞬間に破壊される運命。",
@@ -16,6 +16,6 @@
   "maps.points.west_dungeon_2.wall-sign.small_things_decide_great": "素晴らしい出来事を決定できる小さなもの。",
   "maps.points.west_dungeon_2.wall-sign.test_of_dexterity": "敏捷の試練",
   "maps.points.west_dungeon_2.wall-sign.timer_riddle_time": "2 : 35",
-  "maps.points.west_dungeon_2.x08.detail": "コンテナーまたはベース 鉄の鍵 (正しい位置にメカニズムを合わせる)、位置 (-5, -74) に表示されます。",
-  "maps.points.west_dungeon_2.x08.detail.item-links": "[[12,15,\"item_key_iron_dungeon\"]]"
+  "maps.points.west_dungeon_2.x08.detail": "時計の2時と7時の位置にある松明だけを灯し、残りの十本は消したままにする。(-5, -74) の台座に鉄の鍵が現れる。",
+  "maps.points.west_dungeon_2.x08.detail.item-links": "[[51,54,\"item_key_iron_dungeon\"]]"
 }
