@@ -5,7 +5,7 @@
   "maps.points.undertower.detail-5": "Las heridas de Torren se cierran ante tus ojos. Huesos rotos se suturan bajo su piel.",
   "maps.points.undertower.detail-6": "La derrota “Torren Malik.” (-1, -11)",
   "maps.points.undertower.detail-7": "Torren entra en el portal de (-1, -12).",
-  "maps.points.undertower.detail-8": "Empujar a Torren al portal desencadena el final. Si el archimago sigue vivo, también desbloqueas el logro.",
+  "maps.points.undertower.detail-8": "Empujar a Torren vivo al portal pone fin al combate. Si perdonaste a los tres guardianes y aceptaste la ayuda del archimago, desbloqueas el mejor final y su logro.",
   "maps.points.undertower.dialogue": "¿Hasta qué profundidad bajo la torre has llegado?",
   "maps.points.undertower.dialogue-10": "Su voz es tranquila. Casi complacida. La reconoces.",
   "maps.points.undertower.dialogue-11": "¿Torren? (solo una vez)",
@@ -110,7 +110,7 @@
   "maps.points.undertower.f02.detail": "Durante la última conversación con Torren Malik, elige «Basta. Muere.» o «Esto termina aquí.» para iniciar el combate.",
   "maps.points.undertower.title": "El último encuentro de Torren Malik",
   "maps.points.undertower.title-2": "La rama que mata a Torren",
-  "maps.points.undertower.title-3": "La rama que empuja a Torren en el teletransportador",
+  "maps.points.undertower.title-3": "Final: empujar a Torren vivo por el portal",
   "maps.points.undertower.title-4": "Punto de generación de demonios",
   "maps.points.undertower.title-5": "El teleportador demonio"
 }

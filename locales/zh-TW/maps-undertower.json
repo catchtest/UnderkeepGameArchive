@@ -5,7 +5,7 @@
   "maps.points.undertower.detail-5": "托倫的傷口在你眼前癒合。斷裂的骨頭在他的皮膚底下接合。",
   "maps.points.undertower.detail-6": "擊敗「托倫・馬利克」（-1, -11）",
   "maps.points.undertower.detail-7": "托倫進入 (-1, -12) 的傳送門。",
-  "maps.points.undertower.detail-8": "托倫被推入傳送門後會觸發結局。大法師仍存活時，會同時解鎖成就。",
+  "maps.points.undertower.detail-8": "把活著的托倫推入傳送門會結束戰鬥。若三名守護者都沒被殺死，且隊伍答應與大法師合作，就會達成最佳結局並解鎖對應成就。",
   "maps.points.undertower.dialogue": "你們已經到了高塔底下多深的地方？",
   "maps.points.undertower.dialogue-10": "他的聲音很平靜。幾乎帶著滿意。你認得這個聲音。",
   "maps.points.undertower.dialogue-11": "托倫？（僅可選一次）",
@@ -110,7 +110,7 @@
   "maps.points.undertower.f02.detail": "在「托倫・馬利克的最終會面」中選擇「夠了。去死吧。」或「到此為止了。」，即可開戰。",
   "maps.points.undertower.title": "托倫・馬利克的最終會面",
   "maps.points.undertower.title-2": "擊殺托倫的分支",
-  "maps.points.undertower.title-3": "把托倫推入傳送門的分支",
+  "maps.points.undertower.title-3": "把托倫活著推入傳送門的分支",
   "maps.points.undertower.title-4": "惡魔生成點",
   "maps.points.undertower.title-5": "惡魔傳送門"
 }

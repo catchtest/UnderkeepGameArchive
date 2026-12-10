@@ -3,7 +3,7 @@
   "guide.enemy_applecritter2": "グリムアップル",
   "guide.enemy_barlo_rat": "ぬいぐるみの番兵",
   "guide.enemy_barlo_rat-2": "虚無魔法",
-  "guide.enemy_barlo_rat.spawn-condition": "ネズミの巣で「バーロのぬいぐるみ」を取り、パーティーの荷物に入れておく。待ち時間がゼロになり、パーティーの正面のマスに空きがあれば、そこに「ぬいぐるみの番兵」が出現する。出現するたびに待ち時間が50～70ターンの間でランダムに設定される。ぬいぐるみをバーロに返すと出現しなくなる。",
+  "guide.enemy_barlo_rat.spawn-condition": "ネズミの巣で「バーロのぬいぐるみ」を取り、パーティーの荷物に入れておく。待ち時間がゼロになり、パーティーの正面の隣接マスに敵が出現できる場合、そこに「ぬいぐるみの番兵」が現れる。出現するたび、待ち時間が50～70ターンの間でランダムに設定される。ぬいぐるみをバーロに返すと、この出現条件を満たさなくなる。",
   "guide.enemy_basilisk_boss": "深淵の大蛇ドレッドコイル",
   "guide.enemy_basilisk_boss-2": "目くらましの光線",
   "guide.enemy_basilisk_boss.abilities": "攻撃を受けると、攻撃者に物理ダメージを反射する。",

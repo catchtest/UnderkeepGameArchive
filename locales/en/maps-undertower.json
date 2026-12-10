@@ -5,7 +5,7 @@
   "maps.points.undertower.detail-5": "Torren's wounds close before your eyes. Broken bones knit beneath his skin.",
   "maps.points.undertower.detail-6": "Defeat “Torren Malik.” (-1, -11)",
   "maps.points.undertower.detail-7": "Torren enters the portal at (-1, -12).",
-  "maps.points.undertower.detail-8": "Pushing Torren into the portal triggers the ending. If the Archmage is still alive, you also unlock the achievement.",
+  "maps.points.undertower.detail-8": "Pushing Torren alive into the portal ends the fight. If you spared all three guardians and accepted the Archmage’s help, this unlocks the best ending and its achievement.",
   "maps.points.undertower.dialogue": "How deep beneath the tower have you come?",
   "maps.points.undertower.dialogue-10": "His voice is calm. Almost pleased. You recognize it.",
   "maps.points.undertower.dialogue-11": "Torren? (once only)",
@@ -110,7 +110,7 @@
   "maps.points.undertower.f02.detail": "During the final conversation with Torren Malik, choose “Enough. Die.” or “This ends here.” to start the fight.",
   "maps.points.undertower.title": "Torren Malik's final encounter",
   "maps.points.undertower.title-2": "Branch that kills Torren",
-  "maps.points.undertower.title-3": "Branch that pushes Torren into the teleporter",
+  "maps.points.undertower.title-3": "Ending route: push Torren alive through the portal",
   "maps.points.undertower.title-4": "Demon generation point",
   "maps.points.undertower.title-5": "Demon teleporter"
 }

@@ -5,7 +5,7 @@
   "maps.points.undertower.detail-5": "Les blessures de Torren se referment sous vos yeux. Ses os brisés se ressoudent sous sa peau.",
   "maps.points.undertower.detail-6": "Défaite “Torren Malik.” (-1, -11)",
   "maps.points.undertower.detail-7": "Torren entre dans le portail en (-1, -12).",
-  "maps.points.undertower.detail-8": "Pousser Torren dans le portail déclenche la fin. Si l’archimage est encore en vie, vous débloquez également le succès.",
+  "maps.points.undertower.detail-8": "Pousser Torren vivant dans le portail met fin au combat. Si vous avez épargné les trois gardiens et accepté l’aide de l’archimage, vous débloquez la meilleure fin et le succès associé.",
   "maps.points.undertower.dialogue": "À quelle profondeur sous la tour êtes-vous parvenus ?",
   "maps.points.undertower.dialogue-10": "Sa voix est calme. Presque satisfaite. Vous la reconnaissez.",
   "maps.points.undertower.dialogue-11": "Torren ? (une seule fois)",
@@ -110,7 +110,7 @@
   "maps.points.undertower.f02.detail": "Lors de la dernière conversation avec Torren Malik, choisissez « Ça suffit. Meurs. » ou « Cela s'arrête ici. » pour engager le combat.",
   "maps.points.undertower.title": "La rencontre finale de Torren Malik",
   "maps.points.undertower.title-2": "Branche qui tue Torren",
-  "maps.points.undertower.title-3": "Branche qui pousse Torren dans la porte de transfert",
+  "maps.points.undertower.title-3": "Fin : pousser Torren vivant dans le portail",
   "maps.points.undertower.title-4": "Point de création des démons",
   "maps.points.undertower.title-5": "Porte de transfert des démons"
 }

@@ -5,7 +5,7 @@
   "maps.points.undertower.detail-5": "Rany Torrena zasklepiają się na waszych oczach. Połamane kości zrastają się pod skórą.",
   "maps.points.undertower.detail-6": "Pokona “Torren Malik.” (-1, -11)",
   "maps.points.undertower.detail-7": "Torren wchodzi do portalu na (-1, -12).",
-  "maps.points.undertower.detail-8": "Wepchnięcie Torrena do portalu uruchamia zakończenie. Jeśli Arcymag wciąż żyje, odblokujesz również osiągnięcie.",
+  "maps.points.undertower.detail-8": "Wepchnięcie żywego Torrena do portalu kończy walkę. Jeśli oszczędzisz wszystkich trzech strażników i przyjmiesz pomoc Arcymaga, odblokujesz najlepsze zakończenie i związane z nim osiągnięcie.",
   "maps.points.undertower.dialogue": "Jak głęboko pod wieżą już jesteś?",
   "maps.points.undertower.dialogue-10": "Jego głos jest spokojny. Niemal zadowolony. Znasz ten głos.",
   "maps.points.undertower.dialogue-11": "Torren? (tylko raz)",
@@ -110,7 +110,7 @@
   "maps.points.undertower.f02.detail": "Podczas ostatniej rozmowy z Torrenem Malikiem wybierz „Dosyć gadania. Zdychaj!” lub „Nie pozwolę na to.”, aby rozpocząć walkę.",
   "maps.points.undertower.title": "Ostatnie spotkanie Torrena Malika",
   "maps.points.undertower.title-2": "Oddział, który zabił Torrena",
-  "maps.points.undertower.title-3": "Oddział, który wpycha Torren w teleporter",
+  "maps.points.undertower.title-3": "Zakończenie: wepchnij żywego Torrena do portalu",
   "maps.points.undertower.title-4": "Punkty generowania demonów",
   "maps.points.undertower.title-5": "Teleporter demoniczny"
 }
