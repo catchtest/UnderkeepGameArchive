@@ -1,7 +1,7 @@
 {
-  "maps.points.swamp.detail-14": "Steigen Sie auf den Sensor bei (31, 33), führen Sie den Dialog fort, bis die Schlacht im Event \"Meeting Gielgra\" beginnt.",
+  "maps.points.swamp.detail-14": "Betritt die Druckplatte bei (31, 33) und setze das Gespräch mit Grgla fort, bis der Kampf beginnt.",
   "maps.points.swamp.detail-2": "\"Grgla ... verstecken ...\"",
-  "maps.points.swamp.detail-3": "Steuerung “Gielgra” (32, 33)",
+  "maps.points.swamp.detail-3": "Sprich mit Grgla (32, 33).",
   "maps.points.swamp.detail-5": "Es gibt noch Feinde am Leben (Böser Ent)\nFeind besiegt (Böser Ent)",
   "maps.points.swamp.detail-6": "Empfangen Grgla's Fisch(Option: \"Weißt du etwas über das Nebellabyrinth?\", sind in das Nebellabyrinth angekommen, haben das Nebellabyrinth noch nicht verlassen)",
   "maps.points.swamp.detail-6.item-links": "[[10,23,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "Mit einem heftigen Platschen verschwindet es unter dem trüben Wasser.",
   "maps.points.swamp.dialogue-85": "Augenblicke später brechen dicke, fleischige Ranken aus dem Sumpf und peitschen auf euch zu.",
   "maps.points.swamp.dialogue-9": "Du hast eine Menge Dinge in deinem Versteck. Verkaufst du etwas?",
-  "maps.points.swamp.f13.detail": "Steigen Sie auf den Sensor an (34, 27) oder (34, 23), und setzen Sie das Gespräch fort, nachdem Sie den Sumpfführer getroffen haben.",
+  "maps.points.swamp.f13.detail": "Betritt die Druckplatte bei (34, 27) oder (34, 23). Setze das Gespräch mit „Das Etwas“ fort. Sobald der Gegner ins Wasser taucht, erscheinen die Tentakel.",
   "maps.points.swamp.l06.detail": "Hut, Ektoplasma, Schwacher Ausdauertrank, Elixier des Wohlbefindens, Eisenhaut-Trank (Rezept), Rostiges Schwert",
   "maps.points.swamp.l06.detail.item-links": "[[0,3,\"item_bandage_helmet\"],[5,15,\"item_ingredient_ectoplasm\"],[17,40,\"item_minor_endurance_potion\"],[42,67,\"item_potion_heal_and_mana\"],[69,93,\"item_recipe_armor\"],[95,111,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "Glutstahl-Amulett, Mondblüte, Großer Heiltrank, Gifttrank (Rezept), Ring der Karmesin-Klinge",

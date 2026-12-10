@@ -1,7 +1,7 @@
 {
   "maps.points.swamp.detail-14": "踩上（31, 33）的感應板，在「遇見咕魯拉」事件中繼續對話至戰鬥開始。",
   "maps.points.swamp.detail-2": "「咕魯拉……躲起來……」",
-  "maps.points.swamp.detail-3": "操作「咕魯拉」（32, 33）",
+  "maps.points.swamp.detail-3": "與咕魯拉（32, 33）交談。",
   "maps.points.swamp.detail-5": "仍有敵人存活（邪惡樹人）\n擊敗敵人（邪惡樹人）",
   "maps.points.swamp.detail-6": "直接獲得 咕魯拉的魚（選項「你知道迷霧迷宮的事嗎？」、已抵達迷霧迷宮、尚未走出迷霧迷宮）",
   "maps.points.swamp.detail-6.item-links": "[[5,10,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "伴隨著一陣猛烈的水花，牠消失在混濁的水面下。",
   "maps.points.swamp.dialogue-85": "片刻之後，粗大的肉質觸手從沼澤中爆出，朝你們抽打過來。",
   "maps.points.swamp.dialogue-9": "你的窩裡有好多東西。你有賣什麼嗎？",
-  "maps.points.swamp.f13.detail": "踩上（34, 27）或（34, 23）的感應板，初遇沼澤首領後繼續對話。首領潛入水中時，觸手會出現。",
+  "maps.points.swamp.f13.detail": "踩上（34, 27）或（34, 23）的感應板，繼續與「那東西」對話。牠潛入水中時，觸手會出現。",
   "maps.points.swamp.l06.detail": "帽子、靈質、初級耐力藥水、心泉靈藥、鐵膚藥水（配方）、生鏽的劍",
   "maps.points.swamp.l06.detail.item-links": "[[0,2,\"item_bandage_helmet\"],[3,5,\"item_ingredient_ectoplasm\"],[6,12,\"item_minor_endurance_potion\"],[13,17,\"item_potion_heal_and_mana\"],[18,26,\"item_recipe_armor\"],[27,31,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "燼鋼護符、月瓣花、超級治療藥水、毒藥（配方）、緋刃戒指",

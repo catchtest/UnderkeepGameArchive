@@ -3,7 +3,7 @@
   "guide.enemy_applecritter2": "Mornepomme",
   "guide.enemy_barlo_rat": "Garde poupée",
   "guide.enemy_barlo_rat-2": "Magie de l’espace",
-  "guide.enemy_barlo_rat.spawn-condition": "Prenez la Poupée de Barlo dans le Nid de Rats et gardez-la dans le sac du groupe. Une fois le délai écoulé, si la case juste devant le groupe est libre, le Garde poupée y apparaît. À chaque apparition, le délai est réinitialisé à une valeur aléatoire entre 50 et 70 tours. Rendez la poupée à Barlo pour mettre fin à ces apparitions.",
+  "guide.enemy_barlo_rat.spawn-condition": "Prenez la « Poupée de Barlo » au « Nid de Rats » et gardez-la dans le sac du groupe. Une fois le délai écoulé, si la case adjacente juste devant le groupe permet une apparition, le Garde poupée y apparaît. Le délai est alors réinitialisé à une valeur aléatoire entre 50 et 70 tours. Rendez la poupée à Barlo pour mettre fin à ces apparitions.",
   "guide.enemy_basilisk_boss": "Spirale Effrayante des Profondeurs",
   "guide.enemy_basilisk_boss-2": "Rayon de choc",
   "guide.enemy_basilisk_boss.abilities": "Lorsqu'il est touché, renvoie des dégâts physiques à l'attaquant.",

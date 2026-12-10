@@ -107,7 +107,7 @@
   "maps.points.swamp_dungeon1.dialogue-96": "「…………ましに、なった」",
   "maps.points.swamp_dungeon1.dialogue-97": "「薬を捨てる」を選択します。",
   "maps.points.swamp_dungeon1.dialogue-98": "喉の奥から、悪臭を放つ緑色の煙がどっと噴き出す。",
-  "maps.points.swamp_dungeon1.f08.detail": "(-15, 0)でセンサーを踏んで、マーシュリーダーの戦いをトリガーします。テンタクルが表示されるまでダイアログを進めます。",
+  "maps.points.swamp_dungeon1.f08.detail": "(-15, 0) の感圧板を踏んで「物体X」との最終戦を始める。触手が現れるまで会話を進める。",
   "maps.points.swamp_dungeon1.l01.detail": "メカニズムを完成させた後、囁きの鎧。",
   "maps.points.swamp_dungeon1.l01.detail.item-links": "[[13,17,\"item_whispering_armor\"]]",
   "maps.points.swamp_dungeon1.l08.detail": "熾棘の鎧、 蘇生ポーション（レシピ）",

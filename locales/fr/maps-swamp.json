@@ -1,7 +1,7 @@
 {
-  "maps.points.swamp.detail-14": "Se placer sur la plaque de détection de (31, 33), poursuivre le dialogue jusqu'à l'attaque en cas de rencontre avec Gergla.",
+  "maps.points.swamp.detail-14": "Montez sur la plaque de pression en (31, 33) et poursuivez la conversation avec Grgla jusqu’au début du combat.",
   "maps.points.swamp.detail-2": "\"Grgla... cache...\"",
-  "maps.points.swamp.detail-3": "Contrôles “Gergla” (32, 33)",
+  "maps.points.swamp.detail-3": "Parlez à Grgla (32, 33).",
   "maps.points.swamp.detail-5": "Des ennemis survivent toujours (Ent maléfique)\nEnnemi vaincu (Ent maléfique)",
   "maps.points.swamp.detail-6": "Reçoivez Poisson de Grgla(Option : “Sais-tu quelque chose sur le labyrinthe brumeux ?”, Arrivé dans le labyrinthe brumeux, Pas encore sorti du labyrinthe brumeux)",
   "maps.points.swamp.detail-6.item-links": "[[9,25,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "Dans un violent éclaboussement, elle disparaît sous l'eau trouble.",
   "maps.points.swamp.dialogue-85": "Quelques instants plus tard, de grosses vrilles de chair jaillissent du marais et fouettent l'air dans votre direction.",
   "maps.points.swamp.dialogue-9": "Tu caches beaucoup de choses. Tu vends quelque chose ?",
-  "maps.points.swamp.f13.detail": "Surfe sur la plaque de détection située à (34, 27) ou (34, 23). Après avoir rencontré le chef des marais, continue la conversation. Lorsque le chef se déplace dans l’eau, les tentacules apparaissent.",
+  "maps.points.swamp.f13.detail": "Marchez sur la plaque de pression en (34, 27) ou (34, 23) et poursuivez le dialogue avec « La Chose ». Les tentacules apparaissent lorsque la créature plonge.",
   "maps.points.swamp.l06.detail": "Chapeau, Ectoplasme, Potion de vigueur mineure, Élixir puits-spirituel, Potion peau-de-fer (Recette), Épée rouillée",
   "maps.points.swamp.l06.detail.item-links": "[[0,7,\"item_bandage_helmet\"],[9,19,\"item_ingredient_ectoplasm\"],[21,46,\"item_minor_endurance_potion\"],[48,70,\"item_potion_heal_and_mana\"],[72,100,\"item_recipe_armor\"],[102,115,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "Amulette d'acier-de-braise, Pétale de lune, Potion de méga guérison, Potion d'empoisonnement (Recette), Anneau tranchant cramoisi",

@@ -1,7 +1,7 @@
 {
   "maps.points.swamp.detail-14": "踩上（31, 33）的感应板，在「遇见格尔格拉」事件中继续对话至战斗开始。",
   "maps.points.swamp.detail-2": "“格尔格拉……躲……”",
-  "maps.points.swamp.detail-3": "操作「格尔格拉」（32, 33）",
+  "maps.points.swamp.detail-3": "与格尔格拉（32, 33）交谈。",
   "maps.points.swamp.detail-5": "仍有敌人存活（邪恶树人）\n击败敌人（邪恶树人）",
   "maps.points.swamp.detail-6": "直接获得 格尔格拉的鱼（选项「你知道雾中迷宫的事吗？」、已抵达迷雾迷宫、尚未走出迷雾迷宫）",
   "maps.points.swamp.detail-6.item-links": "[[5,11,\"item_grgla_fish\"]]",
@@ -92,7 +92,7 @@
   "maps.points.swamp.dialogue-84": "伴随剧烈水花，它消失在浑浊水下。",
   "maps.points.swamp.dialogue-85": "片刻后，粗厚多肉的触须从沼泽中爆出，抽向你。",
   "maps.points.swamp.dialogue-9": "你的藏身处理有不少东西。你卖东西吗？",
-  "maps.points.swamp.f13.detail": "踩上（34, 27）或（34, 23）的感应板，初遇沼泽首领后继续对话。首领潜入水中时，触手会出现。",
+  "maps.points.swamp.f13.detail": "踩上（34, 27）或（34, 23）的感应板，继续与「那个东西」对话。它潜入水中时，触手会出现。",
   "maps.points.swamp.l06.detail": "帽子、灵质、次级体力药水、心泉药剂、铁皮药水（配方）、生锈的剑",
   "maps.points.swamp.l06.detail.item-links": "[[0,2,\"item_bandage_helmet\"],[3,5,\"item_ingredient_ectoplasm\"],[6,12,\"item_minor_endurance_potion\"],[13,17,\"item_potion_heal_and_mana\"],[18,26,\"item_recipe_armor\"],[27,31,\"item_rusty_sword\"]]",
   "maps.points.swamp.l08.detail": "烬钢护符、月瓣花、强效治疗药水、毒药水（配方）、绯红之刃戒指",

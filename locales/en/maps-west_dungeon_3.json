@@ -2,7 +2,7 @@
   "maps.points.west_dungeon_3.b01.detail": "Step on the sensor at (-13, -70) to trigger the \"Underground Giant\", and select \"Defend the position. Prepare for battle\".",
   "maps.points.west_dungeon_3.b02.detail": "Step on the sensor at (-13, -70) and continue with the \"Underground Giant\" event.",
   "maps.points.west_dungeon_3.detail": "You pull the lever.",
-  "maps.points.west_dungeon_3.detail-10": "The team touches the Invisibility sensor for the first time at (-10, -63).",
+  "maps.points.west_dungeon_3.detail-10": "The party steps on the hidden pressure plate at (-10, -63) for the first time.",
   "maps.points.west_dungeon_3.detail-2": "Controls “Ratchet” (-3, -62), The target must be within the institution's range, All designated doors are closed",
   "maps.points.west_dungeon_3.detail-3": "The lever at (-3, -62) activates this mechanism if the required door is already open.",
   "maps.points.west_dungeon_3.detail-4": "Controls “Ratchet” (-3, -62), The target must be outside the machine range, All designated doors are closed",

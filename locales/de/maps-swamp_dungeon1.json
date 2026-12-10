@@ -107,7 +107,7 @@
   "maps.points.swamp_dungeon1.dialogue-96": "\"...Besser.\"",
   "maps.points.swamp_dungeon1.dialogue-97": "Wähle “Einen Gifttrank werfen.”",
   "maps.points.swamp_dungeon1.dialogue-98": "Eine Wolke aus üblem grünen Dampf bricht aus ihrer Kehle.",
-  "maps.points.swamp_dungeon1.f08.detail": "Drücken Sie den Sensor auf (-15, 0), um die Schlacht des Marsh-Führers auszulösen.",
+  "maps.points.swamp_dungeon1.f08.detail": "Betritt die Druckplatte bei (-15, 0), um die letzte Begegnung mit „Das Etwas“ auszulösen. Setze das Gespräch fort, bis die Tentakel erscheinen.",
   "maps.points.swamp_dungeon1.l01.detail": "Nach Abschluss des Mechanismus an diesem Standort:Flüsternde Rüstung",
   "maps.points.swamp_dungeon1.l01.detail.item-links": "[[50,68,\"item_whispering_armor\"]]",
   "maps.points.swamp_dungeon1.l08.detail": "Glutdorn-Rüstung, Trank der Auferstehung (Rezept)",

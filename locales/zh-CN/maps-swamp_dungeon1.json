@@ -107,7 +107,7 @@
   "maps.points.swamp_dungeon1.dialogue-96": "「……好点了。」",
   "maps.points.swamp_dungeon1.dialogue-97": "选择「扔一瓶毒药水。」",
   "maps.points.swamp_dungeon1.dialogue-98": "一团恶臭的绿雾从它喉咙里爆出。",
-  "maps.points.swamp_dungeon1.f08.detail": "踩上（-15, 0）的感应板，触发沼泽首领决战，推进对话至触手出现。",
+  "maps.points.swamp_dungeon1.f08.detail": "踩上（-15, 0）的感应板，触发与「那个东西」的最终战。继续对话，直到触手出现。",
   "maps.points.swamp_dungeon1.l01.detail": "完成该处机关后：低语护甲",
   "maps.points.swamp_dungeon1.l01.detail.item-links": "[[8,12,\"item_whispering_armor\"]]",
   "maps.points.swamp_dungeon1.l08.detail": "烬刺护甲、复活药水（配方）",
