@@ -867,7 +867,7 @@
   "guide.item_viperstrike_dagger.intro": "一刀。迅速。安静。高效。",
   "guide.item_void_dagger": "虚空之牙",
   "guide.item_void_dagger.intro": "据说它来自第一寂静。刃薄得不可思议，也极其稀有。",
-  "guide.item_voidshard.hidden-effects": "对没有法力的角色使用时，碎片仍会消耗。",
+  "guide.item_voidshard.hidden-effects": "即使角色的职业不使用法力，对该角色使用虚空碎片也会消耗这枚碎片。",
   "guide.item_voidshard.hidden-effects-2": "在「那个东西」第二阶段的对话中投掷虚空碎片，会永久对它施加「虚空碎片效果」。",
   "guide.item_voidshard.intro": "一块注满虚空精华的水晶碎片。使用时会碎裂，释放出一阵原始法力。",
   "guide.item_voidshard.uses": "在烧焦的无名墓消耗一枚虚空碎片，召唤灵魂看守。",
