@@ -53,11 +53,11 @@
   "maps.points.undertower.dialogue-5": "Портал.",
   "maps.points.undertower.dialogue-50": "Он жестом указывает на портал.",
   "maps.points.undertower.dialogue-51": "\"По ту сторону ждёт армия - мои слуги. Я намерен открыть путь и забрать то, что мне было обещано.\"",
-  "maps.points.undertower.dialogue-52": "Выбрать “Продолжайте.” (Горы, обработанные “Источник?”)",
+  "maps.points.undertower.dialogue-52": "Выберите «Продолжайте.» (Источник уничтожен)",
   "maps.points.undertower.dialogue-53": "\"...Источник под кладбищем... наконец исчез.\"",
   "maps.points.undertower.dialogue-54": "\"Целый орден посвятил этой цели своё существование.\"",
   "maps.points.undertower.dialogue-55": "\"А потом пришли вы, проникли в самое сердце культа и закончили всё за меня.\"",
-  "maps.points.undertower.dialogue-56": "Выбрать “Продолжайте.” (Необработанные холмы “Источник?”)",
+  "maps.points.undertower.dialogue-56": "Выберите «Продолжайте.» (Источник ещё жив)",
   "maps.points.undertower.dialogue-57": "\"Источник под мавзолеем всё ещё жив.\"",
   "maps.points.undertower.dialogue-58": "\"Вы расправились с культом, и теперь его разум блуждает среди безумия и снов.\"",
   "maps.points.undertower.dialogue-59": "\"Он больше не может защищать башню.\"",
@@ -79,7 +79,7 @@
   "maps.points.undertower.dialogue-73": "\"Башня открыта... наконец.\"",
   "maps.points.undertower.dialogue-74": "Что находится за тем порталом? (только один раз)",
   "maps.points.undertower.dialogue-75": "Зачем ты это делаешь? (только один раз)",
-  "maps.points.undertower.dialogue-76": "Выбрать “Ты можешь пропустить этот раздел?, Расскажите нам прямо, что лежит за порталом.” / “Что находится за тем порталом?”",
+  "maps.points.undertower.dialogue-76": "Выберите «Можете опустить эту часть и просто сказать, что находится по ту сторону портала?» / «Что находится за тем порталом?»",
   "maps.points.undertower.dialogue-77": "Он переводит взгляд на красный свет.",
   "maps.points.undertower.dialogue-78": "\"Мир, не тронутый нашим.\"",
   "maps.points.undertower.dialogue-79": "\"Его хозяева ждали достаточно долго.\"",
@@ -112,5 +112,7 @@
   "maps.points.undertower.title-2": "Ветвь , которая убивает Торрена ",
   "maps.points.undertower.title-3": "Концовка: столкните Торрена в портал живым",
   "maps.points.undertower.title-4": "Демонская точка",
-  "maps.points.undertower.title-5": "Демонский телепортер"
+  "maps.points.undertower.title-5": "Демонский телепортер",
+  "maps.points.undertower.swamp-dead": "Болотный зверь мёртв",
+  "maps.points.undertower.swamp-alive": "Болотный зверь ещё жив"
 }

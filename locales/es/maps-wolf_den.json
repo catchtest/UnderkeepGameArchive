@@ -1,6 +1,6 @@
 {
-  "maps.points.wolf_den.l01.detail": "Poción de estamina, Poción de curación, Yelmo del toro",
-  "maps.points.wolf_den.l01.loot-links": "[[0,18,\"item_endurance_potion\"],[20,38,\"item_heal_potion\"],[40,54,\"item_helm_of_bull\"]]",
+  "maps.points.wolf_den.l01.detail": "Poción de aguante, Poción de curación, Yelmo del toro",
+  "maps.points.wolf_den.l01.loot-links": "[[0,17,\"item_endurance_potion\"],[19,37,\"item_heal_potion\"],[39,53,\"item_helm_of_bull\"]]",
   "maps.points.wolf_den.n01.detail": "Bosque de Caerlin (23, -45)",
   "maps.points.wolf_den.n02.detail": "Bosque de Caerlin (16, -44)",
   "maps.points.wolf_den.n03.detail": "Bosque de Caerlin (12, -43)",

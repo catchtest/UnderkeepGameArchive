@@ -53,11 +53,11 @@
   "maps.points.undertower.dialogue-5": "传送门。",
   "maps.points.undertower.dialogue-50": "他朝传送门示意。",
   "maps.points.undertower.dialogue-51": "「门后等着我的军队，我的仆从。我要打开道路，拿回应许之物。」",
-  "maps.points.undertower.dialogue-52": "选择「继续说。」（已处理陵墓的「源头」）",
+  "maps.points.undertower.dialogue-52": "选择「继续说。」（源头已被摧毁）",
   "maps.points.undertower.dialogue-53": "「……墓园下的源头……终于没了。」",
   "maps.points.undertower.dialogue-54": "「整个教团都为此献出了一切。」",
   "maps.points.undertower.dialogue-55": "「然后你们来了，走进教团的核心，替我完成了任务。」",
-  "maps.points.undertower.dialogue-56": "选择「继续说。」（尚未处理陵墓的「源头」）",
+  "maps.points.undertower.dialogue-56": "选择「继续说。」（源头仍存活）",
   "maps.points.undertower.dialogue-57": "「陵墓下的源头还活着。」",
   "maps.points.undertower.dialogue-58": "「你们处理了教团，它的心智如今在疯狂与梦境中游荡。」",
   "maps.points.undertower.dialogue-59": "「它再也保护不了高塔。」",
@@ -112,5 +112,7 @@
   "maps.points.undertower.title-2": "击杀托伦的分支",
   "maps.points.undertower.title-3": "把托伦活着推入传送门的分支",
   "maps.points.undertower.title-4": "恶魔生成点",
-  "maps.points.undertower.title-5": "恶魔传送门"
+  "maps.points.undertower.title-5": "恶魔传送门",
+  "maps.points.undertower.swamp-dead": "沼泽巨兽已死",
+  "maps.points.undertower.swamp-alive": "沼泽巨兽仍活着"
 }
