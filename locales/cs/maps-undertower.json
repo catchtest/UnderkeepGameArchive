@@ -53,11 +53,11 @@
   "maps.points.undertower.dialogue-5": "Portál.",
   "maps.points.undertower.dialogue-50": "Pokyne směrem k portálu.",
   "maps.points.undertower.dialogue-51": "\"Za portálem čeká armáda. Kdysi jsem jim slíbil cestu do tohoto světa. Teď svůj slib splním... a oni splní ten svůj.\"",
-  "maps.points.undertower.dialogue-52": "Vybrat “Pokračuj.” (Zpracované kopce “Zdroj?”)",
+  "maps.points.undertower.dialogue-52": "Vyberte „Pokračuj.“ (Zdroj je zničen)",
   "maps.points.undertower.dialogue-53": "\"Ta věc pod hřbitovem... Zdroj... konečně umlčený.\"",
   "maps.points.undertower.dialogue-54": "\"Vybudoval jsem celý řád, který měl za úkol Zdroj časem zlikvidovat.\"",
   "maps.points.undertower.dialogue-55": "\"Pak jste přišli vy. Nakráčeli jste si to přímo do srdce kultu, zničili ho a dokonce jste se zbavili i všech svědků.\"",
-  "maps.points.undertower.dialogue-56": "Vybrat “Pokračuj.” (Hromy, které nebyly zpracovány “Zdroj?”)",
+  "maps.points.undertower.dialogue-56": "Vyberte „Pokračuj.“ (Zdroj stále žije)",
   "maps.points.undertower.dialogue-57": "\"Zdroj. Ta věc pod mauzoleem stále žije.\"",
   "maps.points.undertower.dialogue-58": "\"Jeho mysl ale už jen bloudí mezi šílenstvím a sny. Navíc jste odstranili všechny svědky, výborně.\"",
   "maps.points.undertower.dialogue-59": "\"Jeden strážce ze hry.\"",
@@ -112,5 +112,7 @@
   "maps.points.undertower.title-2": "Podnik , který zabije Torrena ",
   "maps.points.undertower.title-3": "Zakončení: zatlačte živého Torrena do portálu",
   "maps.points.undertower.title-4": "Démonská generace",
-  "maps.points.undertower.title-5": "Demonský teleporter"
+  "maps.points.undertower.title-5": "Demonský teleporter",
+  "maps.points.undertower.swamp-dead": "Stvůra z bažin je mrtvá",
+  "maps.points.undertower.swamp-alive": "Stvůra z bažin stále žije"
 }

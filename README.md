@@ -4,6 +4,8 @@
 
 [Underkeep遊戲圖鑑](https://catchtest.github.io/UnderkeepGameArchive/)
 
+遊戲資料版本為 [1.0.7](https://store.steampowered.com/news/app/2411200/view/685272972590580548)。遊戲內建七種語言，繁中、簡中與日文採用下方列出的民間翻譯。
+
 ## 網站內容
 
 - **互動地圖**　按地區查找出入口、敵人、事件、戰利品和商店，也可用圖層篩選標記。點選謎題的虛線框內可查看目標與解法。

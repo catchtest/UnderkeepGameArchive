@@ -53,11 +53,11 @@
   "maps.points.undertower.dialogue-5": "Le portail.",
   "maps.points.undertower.dialogue-50": "Il désigne le portail.",
   "maps.points.undertower.dialogue-51": "\"Au-delà, une armée m'attend, mes serviteurs. J'ai l'intention d'ouvrir la voie et de réclamer ce qui m'a été promis.\"",
-  "maps.points.undertower.dialogue-52": "Choisir “Continuez.” (Les tombes qui ont été traitées “La Source ?”)",
+  "maps.points.undertower.dialogue-52": "Choisir « Continuez. » (la Source est détruite)",
   "maps.points.undertower.dialogue-53": "\"... la Source sous le cimetière... enfin disparue.\"",
   "maps.points.undertower.dialogue-54": "\"Un ordre entier a dédié son existence à cette tâche.\"",
   "maps.points.undertower.dialogue-55": "\"Puis vous êtes arrivés, vous êtes entrés au cœur du culte, et vous avez terminé le travail pour moi.\"",
-  "maps.points.undertower.dialogue-56": "Choisir “Continuez.” (Les tombes qui n’ont pas encore été traitées “La Source ?”)",
+  "maps.points.undertower.dialogue-56": "Choisir « Continuez. » (la Source est encore en vie)",
   "maps.points.undertower.dialogue-57": "\"La Source sous le mausolée est toujours vivante.\"",
   "maps.points.undertower.dialogue-58": "\"Vous vous êtes occupés du culte et son esprit erre maintenant dans la folie et les rêves.\"",
   "maps.points.undertower.dialogue-59": "\"Il ne peut plus protéger la tour.\"",
@@ -79,7 +79,7 @@
   "maps.points.undertower.dialogue-73": "\"La tour est ouverte... enfin.\"",
   "maps.points.undertower.dialogue-74": "Qu'y a-t-il au-delà de ce portail ? (une seule fois)",
   "maps.points.undertower.dialogue-75": "Pourquoi faites-vous cela ? (une seule fois)",
-  "maps.points.undertower.dialogue-76": "Choisir “Pouvez-vous éviter cette section ?, Dites-nous directement qu’est-ce qu’il y a derrière la porte de transfert ?” / “Qu'y a-t-il au-delà de ce portail ?”",
+  "maps.points.undertower.dialogue-76": "Choisir « Pouvez-vous sauter cette partie et nous dire ce qui se trouve au-delà du portail ? » / « Qu'y a-t-il au-delà de ce portail ? »",
   "maps.points.undertower.dialogue-77": "Il tourne les yeux vers la lumière rouge.",
   "maps.points.undertower.dialogue-78": "\"Un monde intact, jamais touché par le nôtre.\"",
   "maps.points.undertower.dialogue-79": "\"Ses maîtres ont assez attendu.\"",
@@ -112,5 +112,7 @@
   "maps.points.undertower.title-2": "Branche qui tue Torren",
   "maps.points.undertower.title-3": "Fin : pousser Torren vivant dans le portail",
   "maps.points.undertower.title-4": "Point de création des démons",
-  "maps.points.undertower.title-5": "Porte de transfert des démons"
+  "maps.points.undertower.title-5": "Porte de transfert des démons",
+  "maps.points.undertower.swamp-dead": "La bête du marais est morte",
+  "maps.points.undertower.swamp-alive": "La bête du marais est encore en vie"
 }

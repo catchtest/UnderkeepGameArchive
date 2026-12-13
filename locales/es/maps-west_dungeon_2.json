@@ -1,6 +1,6 @@
 {
-  "maps.points.west_dungeon_2.l02.detail": "Herramientas de ganzuado, Lucille",
-  "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,24,\"item_key_lockpick\"],[26,33,\"item_lucille_full_game\"]]",
+  "maps.points.west_dungeon_2.l02.detail": "Juego de ganzúas, Lucille",
+  "maps.points.west_dungeon_2.l02.detail.item-links": "[[0,16,\"item_key_lockpick\"],[18,25,\"item_lucille_full_game\"]]",
   "maps.points.west_dungeon_2.l06.detail": "Hueso roto, Hueso",
   "maps.points.west_dungeon_2.l06.detail.item-links": "[[0,10,\"item_bones01\"],[12,17,\"item_bones03\"]]",
   "maps.points.west_dungeon_2.l08.detail": "Ración de rata ×2, Elixir de claridad mental, Poción de veneno",

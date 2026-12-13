@@ -2,7 +2,7 @@ registerUnderkeepMap({
 "id": "Abandoned_Mines_Cave",
 "bounds": [3,-41,30,24],
 "tileCount": 476,
-"sourceCount": 229,
+"sourceCount": 228,
 "zone": "cave_env",
 "focusBounds": [5.5,-38.5,25,19],
 "markers": [

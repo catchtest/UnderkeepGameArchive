@@ -53,11 +53,11 @@
   "maps.points.undertower.dialogue-5": "Portal.",
   "maps.points.undertower.dialogue-50": "Wskazuje w stronę portalu.",
   "maps.points.undertower.dialogue-51": "\"Za nim czeka armia moich sług. Zamierzam otworzyć drogę i sięgnąć po to, co zostało mi obiecane.\"",
-  "maps.points.undertower.dialogue-52": "Wybierz “Mów dalej.” (Wzgórza przetworzone “Źródło?”)",
+  "maps.points.undertower.dialogue-52": "Wybierz „Mów dalej.” (Źródło zniszczone)",
   "maps.points.undertower.dialogue-53": "\"... Źródło pod cmentarzem... wreszcie zniknęło.\"",
   "maps.points.undertower.dialogue-54": "\"Cały zakon poświęcił swoje istnienie temu jednemu zadaniu.\"",
   "maps.points.undertower.dialogue-55": "\"A potem przybyliście, weszliście prosto w serce kultu i wykonaliście całą robotę za mnie.\"",
-  "maps.points.undertower.dialogue-56": "Wybierz “Mów dalej.” (Wzgórza nieprzetworzone “Źródło?”)",
+  "maps.points.undertower.dialogue-56": "Wybierz „Mów dalej.” (Źródło nadal żyje)",
   "maps.points.undertower.dialogue-57": "\"Źródło pod Mauzoleum wciąż żyje.\"",
   "maps.points.undertower.dialogue-58": "\"Rozbiliście kult, a jego umysł błąka się teraz gdzieś między szaleństwem a snem.\"",
   "maps.points.undertower.dialogue-59": "\"Nie potrafi już chronić wieży.\"",
@@ -79,7 +79,7 @@
   "maps.points.undertower.dialogue-73": "\"Wieża stoi otwarta... w końcu.\"",
   "maps.points.undertower.dialogue-74": "Co znajduje się po drugiej stronie portalu? (tylko raz)",
   "maps.points.undertower.dialogue-75": "Dlaczego to robisz? (tylko raz)",
-  "maps.points.undertower.dialogue-76": "Wybierz “Możesz przejść tę sekcję?, Powiedz nam dokładnie, co leży za portalem.” / “Co znajduje się po drugiej stronie portalu?”",
+  "maps.points.undertower.dialogue-76": "Wybierz „Możesz darować sobie tę część i powiedzieć nam, co jest za portalem?” / „Co znajduje się po drugiej stronie portalu?”",
   "maps.points.undertower.dialogue-77": "Kieruje wzrok ku czerwonej poświacie.",
   "maps.points.undertower.dialogue-78": "\"Świat, którego nasz jeszcze nie dotknął.\"",
   "maps.points.undertower.dialogue-79": "\"Jego władcy czekali wystarczająco długo.\"",
@@ -112,5 +112,7 @@
   "maps.points.undertower.title-2": "Oddział, który zabił Torrena",
   "maps.points.undertower.title-3": "Zakończenie: wepchnij żywego Torrena do portalu",
   "maps.points.undertower.title-4": "Punkty generowania demonów",
-  "maps.points.undertower.title-5": "Teleporter demoniczny"
+  "maps.points.undertower.title-5": "Teleporter demoniczny",
+  "maps.points.undertower.swamp-dead": "Bestia z bagien nie żyje",
+  "maps.points.undertower.swamp-alive": "Bestia z bagien wciąż żyje"
 }

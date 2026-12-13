@@ -53,11 +53,11 @@
   "maps.points.undertower.dialogue-5": "Das Portal.",
   "maps.points.undertower.dialogue-50": "Er deutet auf das Portal.",
   "maps.points.undertower.dialogue-51": "\"Dahinter wartet eine Armee, meine Diener. Ich werde den Weg öffnen und mir nehmen, was versprochen wurde.\"",
-  "maps.points.undertower.dialogue-52": "Wähle “Fahr fort.” (Bearbeitete Hügel “Die Quelle?”)",
+  "maps.points.undertower.dialogue-52": "Wähle „Fahr fort.“ (Quelle zerstört)",
   "maps.points.undertower.dialogue-53": "\"... die Quelle unter dem Friedhof... endlich verschwunden.\"",
   "maps.points.undertower.dialogue-54": "\"Ein ganzer Orden widmete seine Existenz dieser Aufgabe.\"",
   "maps.points.undertower.dialogue-55": "\"Dann seid ihr angekommen, mitten in das Herz des Kults marschiert und habt die Aufgabe für mich zu Ende gebracht.\"",
-  "maps.points.undertower.dialogue-56": "Wähle “Fahr fort.” (Nicht verarbeitete Hügel “Die Quelle?”)",
+  "maps.points.undertower.dialogue-56": "Wähle „Fahr fort.“ (Quelle noch am Leben)",
   "maps.points.undertower.dialogue-57": "\"Die Quelle unter dem Mausoleum lebt noch.\"",
   "maps.points.undertower.dialogue-58": "\"Ihr habt euch um den Kult gekümmert, und nun irrt ihr Geist durch Wahnsinn und Träume.\"",
   "maps.points.undertower.dialogue-59": "\"Sie kann den Turm nicht länger beschützen.\"",
@@ -79,7 +79,7 @@
   "maps.points.undertower.dialogue-73": "\"Der Turm steht offen... endlich.\"",
   "maps.points.undertower.dialogue-74": "Was liegt hinter diesem Portal? (nur einmal)",
   "maps.points.undertower.dialogue-75": "Warum tust du das? (nur einmal)",
-  "maps.points.undertower.dialogue-76": "Auswählen “Können Sie diesen Abschnitt überspringen?, Sagen Sie uns direkt, was hinter dem Portal liegt.” / “Was liegt hinter diesem Portal?”",
+  "maps.points.undertower.dialogue-76": "Wähle „Kannst du diesen Teil überspringen und uns sagen, was hinter dem Portal liegt?“ / „Was liegt hinter diesem Portal?“",
   "maps.points.undertower.dialogue-77": "Er richtet seinen Blick auf das rote Licht.",
   "maps.points.undertower.dialogue-78": "\"Eine Welt, die von unserer unberührt geblieben ist.\"",
   "maps.points.undertower.dialogue-79": "\"Ihre Herren haben lange genug gewartet.\"",
@@ -112,5 +112,7 @@
   "maps.points.undertower.title-2": "Der Zweig, der Torren tötet",
   "maps.points.undertower.title-3": "Ende: Torren lebend ins Portal stoßen",
   "maps.points.undertower.title-4": "Demon-Generationspunkt",
-  "maps.points.undertower.title-5": "Demonen-Teleporter"
+  "maps.points.undertower.title-5": "Demonen-Teleporter",
+  "maps.points.undertower.swamp-dead": "Das Sumpfmonster ist tot",
+  "maps.points.undertower.swamp-alive": "Das Sumpfmonster lebt noch"
 }

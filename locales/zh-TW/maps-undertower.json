@@ -53,11 +53,11 @@
   "maps.points.undertower.dialogue-5": "傳送門。",
   "maps.points.undertower.dialogue-50": "他朝傳送門比了比。",
   "maps.points.undertower.dialogue-51": "「門的另一邊有一支軍隊在等著，那是我的僕人。我打算打開道路，取回當初承諾給我的東西。」",
-  "maps.points.undertower.dialogue-52": "選擇「說下去。」（已處理陵墓的「源核」）",
+  "maps.points.undertower.dialogue-52": "選擇「說下去。」（源核已被摧毀）",
   "maps.points.undertower.dialogue-53": "「……墓園底下的源核……終於沒了。」",
   "maps.points.undertower.dialogue-54": "「一整個教團把他們的存在奉獻給了那個任務。」",
   "maps.points.undertower.dialogue-55": "「然後你們來了，走進教團的心臟，替我完成了這個任務。」",
-  "maps.points.undertower.dialogue-56": "選擇「說下去。」（尚未處理陵墓的「源核」）",
+  "maps.points.undertower.dialogue-56": "選擇「說下去。」（源核仍存活）",
   "maps.points.undertower.dialogue-57": "「陵墓底下的源核還活著。」",
   "maps.points.undertower.dialogue-58": "「你們解決了那個教團，而它的心智如今在瘋狂與夢境之間遊蕩。」",
   "maps.points.undertower.dialogue-59": "「它再也無法保護高塔了。」",
@@ -79,7 +79,7 @@
   "maps.points.undertower.dialogue-73": "「高塔敞開了……終於。」",
   "maps.points.undertower.dialogue-74": "那道傳送門後面有什麼？（僅可選一次）",
   "maps.points.undertower.dialogue-75": "你為什麼要這麼做？（僅可選一次）",
-  "maps.points.undertower.dialogue-76": "選擇「你能跳過那段，直接告訴我們傳送門後是什麼嗎？」／「那道傳送門後面有什麼？」",
+  "maps.points.undertower.dialogue-76": "選擇「能跳過這段，直接告訴我們傳送門後面有什麼嗎？」／「那道傳送門後面有什麼？」",
   "maps.points.undertower.dialogue-77": "他把目光轉向紅光。",
   "maps.points.undertower.dialogue-78": "「一個未曾被我們觸碰過的世界。」",
   "maps.points.undertower.dialogue-79": "「它的主人們已經等得夠久了。」",
@@ -112,5 +112,7 @@
   "maps.points.undertower.title-2": "擊殺托倫的分支",
   "maps.points.undertower.title-3": "把托倫活著推入傳送門的分支",
   "maps.points.undertower.title-4": "惡魔生成點",
-  "maps.points.undertower.title-5": "惡魔傳送門"
+  "maps.points.undertower.title-5": "惡魔傳送門",
+  "maps.points.undertower.swamp-dead": "沼澤巨獸已死",
+  "maps.points.undertower.swamp-alive": "沼澤巨獸仍活著"
 }

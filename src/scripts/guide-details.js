@@ -416,6 +416,7 @@ const guideDetails = (() => {
       sheet.append(list);
     }
     if (r.intro) sheet.append(attributeElement('p', r.intro, 'intro'));
+    if (r.group === '{{t:common.weapon|sq}}') sheet.append(node('p', '{{t:guide.ui.swap-weapons|sq}}'));
     if (skill) sheet.append(skill);
     if (salePrice !== undefined) {
       const footer = node('div', undefined, 'item-sale-price');

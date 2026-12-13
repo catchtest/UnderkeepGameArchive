@@ -42,7 +42,7 @@ registerUnderkeepMap({
 {"id":41,"key":"item_mushroom1","xy":[7,-61],"code":"I09"},
 {"id":47,"key":"item_mushroom1","xy":[4,-60],"code":"I10"},
 {"id":89,"key":"item_mushroom1","xy":[2,-59],"code":"I12"},
-{"id":36,"key":"item_mushroom1","xy":[5,-59],"code":"I14"},
+{"id":36,"key":"item_mushroom1","xy":[7,-60],"code":"I14"},
 {"id":42,"key":"item_mushroom1","xy":[6,-59],"code":"I15"},
 {"id":37,"key":"item_mushroom1","xy":[4,-58],"code":"I16"},
 {"id":38,"key":"item_mushroom1","xy":[4,-58],"code":"I17"},
