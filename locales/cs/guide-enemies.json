@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "Padlý dobrodruh",
   "guide.enemy_zombie_sword.sources": "Objeví se při prohledání nádoby",
   "guide.enemy-effect": "Šance: {chance}% · Doba trvání v kolech: {duration}",
-  "guide.enemy-effect-power": " · Síla účinku: {power}"
+  "guide.enemy-effect-power": " · Síla účinku: {power}",
+  "guide.enemy_evil_gift": "Nevyžádaný dárek"
 }

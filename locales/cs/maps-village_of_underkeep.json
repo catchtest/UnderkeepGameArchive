@@ -713,5 +713,12 @@
   "maps.points.village_of_underkeep.x23.detail": "\"Návštěva obchodu Barlo\":Mrazík(Vyběr: \"Najdeme je\".)",
   "maps.points.village_of_underkeep.x23.detail.item-links": "[[25,31,\"item_barlo_mushroom_blue\"]]",
   "maps.points.village_of_underkeep.orc-report-2": "\"Počkat... vy jste to opravdu dokázali?\"",
-  "maps.points.village_of_underkeep.orc-report-3": "Tiše hvízdne, napůl obdivně a napůl vyčerpaně. \"Do háje, vy jste vážně dobří. Nečekal jsem, že se z toho tábora vůbec někdo vrátí živý.\""
+  "maps.points.village_of_underkeep.orc-report-3": "Tiše hvízdne, napůl obdivně a napůl vyčerpaně. \"Do háje, vy jste vážně dobří. Nečekal jsem, že se z toho tábora vůbec někdo vrátí živý.\"",
+  "maps.points.village_of_underkeep.xmas-tree": "Vánoční strom",
+  "maps.points.village_of_underkeep.xmas-tree-detail": "Interakcí zapnete nebo vypnete světla a vánoční melodii.",
+  "maps.points.village_of_underkeep.xmas-gift": "Vánoční dárek",
+  "maps.points.village_of_underkeep.xmas-gift-detail": "Pod vánočním stromem jsou tři dárky. Každou krabici lze otevřít jednou.",
+  "maps.points.village_of_underkeep.xmas-mimic-detail": "Nepřítel se objeví po otevření dárku na východním okraji vesnice.",
+  "maps.points.village_of_underkeep.xmas-loot": "Bezedný vak, Babiččin kouzelný svetr, Plášť skoro neviditelnosti, Yippee-Ki-Yay, První sněhová koule , Elfská horká čokoláda, Orčí perníček, Durokův vánoční vaječný koňak, Ponožky zklamání, Pomstychtivý kapr\nLedový nůž na máslo, Štít osobní zimy, Santův pomocník, Rudolfův náhradní nos, Gizmova vánoční svačinka\nKoruna sněhuláčího krále, Vánoční bezová hůlka",
+  "maps.points.village_of_underkeep.xmas-loot.item-links": "[[0,11,\"item_xmas_sack_of_holding\"],[13,36,\"item_xmas_sweater\"],[38,64,\"item_xmas_invisibility_cloak\"],[66,79,\"item_xmas_crossbow\"],[81,101,\"item_xmas_snowball\"],[103,124,\"item_xmas_hot_chocolate\"],[126,139,\"item_xmas_gingerbread\"],[141,170,\"item_xmas_eggnog\"],[172,188,\"item_xmas_socks\"],[190,207,\"item_xmas_carp\"],[208,227,\"item_xmas_butter_knife\"],[229,245,\"item_xmas_snow_globe\"],[247,262,\"item_xmas_santa_axe\"],[264,285,\"item_xmas_rudolph_nose\"],[287,311,\"item_xmas_gizmo\"],[312,336,\"item_xmas_snowman_crown\"],[338,358,\"item_xmas_elder_wand\"]]"
 }

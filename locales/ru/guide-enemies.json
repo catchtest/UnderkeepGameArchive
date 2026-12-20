@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "Павший мечник",
   "guide.enemy_zombie_sword.sources": "Появляется при обыске ёмкости",
   "guide.enemy-effect": "Шанс: {chance}% · Длительность в ходах: {duration}",
-  "guide.enemy-effect-power": " · Сила эффекта: {power}"
+  "guide.enemy-effect-power": " · Сила эффекта: {power}",
+  "guide.enemy_evil_gift": "Неприятный сюрприз"
 }

@@ -147,5 +147,19 @@
   "maps.points.swamp.x34.dialogue-2": "\"Przyjaciel ostatnio niedobrze. Biedny przyjaciel. Może czerwone korzenie pod spodem. Złe korzenie.\"",
   "maps.points.swamp.x34.dialogue-3": "\"Jeśli znajdziecie przyjaciela... dajcie mu rybę, tak? Najlepsza ryba. Nie zapomnijcie.\"",
   "maps.points.swamp.x34.dialogue-4": "Wycofuje się we mgłę, wciąż coś mamrocząc. Nie masz wątpliwości, że wraca do swojej bezpiecznej kryjówki.",
-  "maps.points.swamp.x34.title": "Punkty wyjścia z Misty Maze"
+  "maps.points.swamp.x34.title": "Punkty wyjścia z Misty Maze",
+  "maps.points.swamp.xmas-carp-trade": "Wymiana świątecznego karpia",
+  "maps.points.swamp.xmas-carp-hint": "Pokaż Grgli przedmiot „Świąteczny karp zemsty” i podaruj mu go, aby otrzymać „Jedyny Świąteczny Pierścień”.",
+  "maps.points.swamp.xmas-carp-hint.item-links": "[[23,45,\"item_xmas_carp\"],[78,105,\"item_xmas_one_ring\"]]",
+  "guide.grgla_xmas_carp_choice": "Pokaż Grgli świątecznego karpia.",
+  "guide.grgla_xmas_carp_01": "Grgla węszy. Jego oczy robią się wielkie.",
+  "guide.grgla_xmas_carp_02": "\"Hmmmpf... rybka? Grgla czuje rybkę!\"",
+  "guide.grgla_xmas_carp_03": "\"Masz rybkę dla biednego Grgli? Tak? Tak?\"",
+  "guide.grgla_xmas_carp_choice_give": "Jest twój, Grgla. Wesołych Świąt!",
+  "guide.grgla_xmas_carp_choice_keep": "Zatrzymaj rybę.",
+  "guide.grgla_xmas_carp_give_01": "Grgla chwyta karpia i mocno go przytula.",
+  "guide.grgla_xmas_carp_give_02": "\"Dziękuję, mój skarbie! Śliczna rybka! Dziś w nocy Grgla nie spać sam!\"",
+  "guide.grgla_xmas_carp_give_03": "Grzebie w swoich skarbach i wyciąga złoty pierścień.",
+  "guide.grgla_xmas_carp_give_04": "\"Masz! Mały prezent dla ciebie. Grgla go lubi. Ale Grgla bardziej lubi rybkę.\"",
+  "guide.grgla_xmas_carp_keep_01": "\"Hmmmpf... biedny Grgla. Nie ma ślicznej rybki.\""
 }

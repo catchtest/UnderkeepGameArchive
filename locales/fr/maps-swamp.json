@@ -147,5 +147,19 @@
   "maps.points.swamp.x34.dialogue-2": "\"Ami pas bien ces temps-ci. Pauvre ami. Peut-être racines rouges dessous. Mauvaises racines.\"",
   "maps.points.swamp.x34.dialogue-3": "\"Si vous voyez ami... donner poisson, oui ? Meilleur poisson. Ne pas oublier.\"",
   "maps.points.swamp.x34.dialogue-4": "Il recule dans la brume, marmonnant encore. Vous n'avez aucun doute qu'il retourne vers la sécurité de sa cachette.",
-  "maps.points.swamp.x34.title": "Point de sortie du Labyrinthe brumeux"
+  "maps.points.swamp.x34.title": "Point de sortie du Labyrinthe brumeux",
+  "maps.points.swamp.xmas-carp-trade": "Échange de la carpe de Noël",
+  "maps.points.swamp.xmas-carp-hint": "Montrez à Grgla l’objet Carpe de Noël vengeresse et offrez-le-lui pour recevoir L'Anneau Unique de Noël.",
+  "maps.points.swamp.xmas-carp-hint.item-links": "[[24,48,\"item_xmas_carp\"],[80,103,\"item_xmas_one_ring\"]]",
+  "guide.grgla_xmas_carp_choice": "Montrer la carpe de Noël à Grgla.",
+  "guide.grgla_xmas_carp_01": "Grgla renifle l'air. Ses yeux s'écarquillent.",
+  "guide.grgla_xmas_carp_02": "\"Hmmmpf... petit poisson ? Grgla sent petit poisson !\"",
+  "guide.grgla_xmas_carp_03": "\"Tu as petit poisson pour pauvre Grgla ? Oui ? Oui ?\"",
+  "guide.grgla_xmas_carp_choice_give": "Elle est à toi, Grgla. Joyeux Noël !",
+  "guide.grgla_xmas_carp_choice_keep": "Garder le poisson.",
+  "guide.grgla_xmas_carp_give_01": "Grgla s'empare de la carpe et la serre fort contre lui.",
+  "guide.grgla_xmas_carp_give_02": "\"Merci, mon trésor ! Joli petit poisson ! Cette nuit, Grgla pas dormir tout seul !\"",
+  "guide.grgla_xmas_carp_give_03": "Il fouille parmi ses trésors et en sort un anneau d'or.",
+  "guide.grgla_xmas_carp_give_04": "\"Tiens ! Petit cadeau pour toi. Grgla aime bien. Mais Grgla préfère petit poisson.\"",
+  "guide.grgla_xmas_carp_keep_01": "\"Hmmmpf... pauvre Grgla. Pas de joli petit poisson.\""
 }

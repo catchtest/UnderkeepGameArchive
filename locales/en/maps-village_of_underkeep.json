@@ -713,5 +713,12 @@
   "maps.points.village_of_underkeep.x23.detail": "\"Visiting Barlo's shop\":Frostwick(Option: \"We will find them.\")",
   "maps.points.village_of_underkeep.x23.detail.item-links": "[[24,33,\"item_barlo_mushroom_blue\"]]",
   "maps.points.village_of_underkeep.orc-report-2": "\"Wait... you actually did it?\"",
-  "maps.points.village_of_underkeep.orc-report-3": "He lets out a low whistle, half impressed, half exhausted. \"Damn, you really are good. Didn't think anyone would come back from that camp in one piece.\""
+  "maps.points.village_of_underkeep.orc-report-3": "He lets out a low whistle, half impressed, half exhausted. \"Damn, you really are good. Didn't think anyone would come back from that camp in one piece.\"",
+  "maps.points.village_of_underkeep.xmas-tree": "Christmas tree",
+  "maps.points.village_of_underkeep.xmas-tree-detail": "Interact to toggle the lights and the Christmas jingle.",
+  "maps.points.village_of_underkeep.xmas-gift": "Christmas present",
+  "maps.points.village_of_underkeep.xmas-gift-detail": "Three presents lie under the tree. Each box can be opened once.",
+  "maps.points.village_of_underkeep.xmas-mimic-detail": "The enemy appears when you open the present at the eastern edge of the village.",
+  "maps.points.village_of_underkeep.xmas-loot": "Sack of Holding, Grandma's Enchanted Sweater, Cloak of Almost Invisibility, Yippee-Ki-Yay, Stoneborn's First Snowball, Elven Hot Chocolate, Orcish Gingerbread Warrior, Durok's Christmas Eggnog, The Socks of Disappointment, Christmas Carp of Vengeance\nFrostmourne's Butter Knife, Shield of Personal Winter, Santa's Little Helper, Rudolph's Spare Nose, Gizmo's Christmas Snack\nCrown of the Snowman King, The Elder Wand of Christmas",
+  "maps.points.village_of_underkeep.xmas-loot.item-links": "[[0,15,\"item_xmas_sack_of_holding\"],[17,44,\"item_xmas_sweater\"],[46,74,\"item_xmas_invisibility_cloak\"],[76,89,\"item_xmas_crossbow\"],[91,117,\"item_xmas_snowball\"],[119,138,\"item_xmas_hot_chocolate\"],[140,166,\"item_xmas_gingerbread\"],[168,192,\"item_xmas_eggnog\"],[194,221,\"item_xmas_socks\"],[223,250,\"item_xmas_carp\"],[251,277,\"item_xmas_butter_knife\"],[279,304,\"item_xmas_snow_globe\"],[306,327,\"item_xmas_santa_axe\"],[329,349,\"item_xmas_rudolph_nose\"],[351,374,\"item_xmas_gizmo\"],[375,400,\"item_xmas_snowman_crown\"],[402,429,\"item_xmas_elder_wand\"]]"
 }

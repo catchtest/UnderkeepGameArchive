@@ -147,5 +147,19 @@
   "maps.points.swamp.x34.dialogue-2": "\"Mi amigo no se encuentra bien últimamente. Pobre amigo. Quizás tenga raíces rojas por debajo. Malas raíces.\"",
   "maps.points.swamp.x34.dialogue-3": "\"Si veis amigo... dais pescado, ¿sí? El mejor pescado. Prohibido olvidar\".",
   "maps.points.swamp.x34.dialogue-4": "Retrocede entre la niebla, murmurando aún. No cabe duda de que se dirige de nuevo a la seguridad de su escondite.",
-  "maps.points.swamp.x34.title": "Puntos de salida de la mezcla de la niebla"
+  "maps.points.swamp.x34.title": "Puntos de salida de la mezcla de la niebla",
+  "maps.points.swamp.xmas-carp-trade": "Intercambio de la carpa navideña",
+  "maps.points.swamp.xmas-carp-hint": "Enseña a Grgla el objeto Carpa navideña de la venganza y dáselo para recibir El Anillo Único de Navidad.",
+  "maps.points.swamp.xmas-carp-hint.item-links": "[[25,54,\"item_xmas_carp\"],[77,103,\"item_xmas_one_ring\"]]",
+  "guide.grgla_xmas_carp_choice": "Mostrarle a Grgla la carpa navideña.",
+  "guide.grgla_xmas_carp_01": "Grgla olfatea el aire. Sus ojos se abren de par en par.",
+  "guide.grgla_xmas_carp_02": "\"Hmmmpf... ¿Pececito? ¡Grgla huele pececito!\"",
+  "guide.grgla_xmas_carp_03": "\"¿Tienes pececito para pobre Grgla? ¿Sí? ¿Sí?\"",
+  "guide.grgla_xmas_carp_choice_give": "Es tuya, Grgla. ¡Feliz Navidad!",
+  "guide.grgla_xmas_carp_choice_keep": "Quedarse con el pez.",
+  "guide.grgla_xmas_carp_give_01": "Grgla agarra la carpa y la abraza con fuerza.",
+  "guide.grgla_xmas_carp_give_02": "\"¡Gracias, mi tesoro! ¡Pececito precioso! ¡Esta noche Grgla no dormir solo!\"",
+  "guide.grgla_xmas_carp_give_03": "Rebusca entre sus tesoros y saca un anillo de oro.",
+  "guide.grgla_xmas_carp_give_04": "\"¡Toma! Regalito para ti. A Grgla le gusta. Pero a Grgla le gusta más pececito.\"",
+  "guide.grgla_xmas_carp_keep_01": "\"Hmmmpf... pobre Grgla. Sin pececito precioso.\""
 }

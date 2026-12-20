@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "Épéiste déchu",
   "guide.enemy_zombie_sword.sources": "Apparaît lorsque le groupe fouille un contenant",
   "guide.enemy-effect": "Probabilité: {chance}% · Durée en tours: {duration}",
-  "guide.enemy-effect-power": " · Intensité: {power}"
+  "guide.enemy-effect-power": " · Intensité: {power}",
+  "guide.enemy_evil_gift": "Mauvaise surprise"
 }

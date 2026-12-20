@@ -147,5 +147,19 @@
   "maps.points.swamp.x34.dialogue-2": "\"Friend not well lately. Poor friend. Maybe red roots below. Bad roots.\"",
   "maps.points.swamp.x34.dialogue-3": "\"If you see friend... give fish, yes? Best fish. Do not forget.\"",
   "maps.points.swamp.x34.dialogue-4": "He backs into the fog, still muttering. You have no doubt he is heading back to the safety of his hideout.",
-  "maps.points.swamp.x34.title": "Exit points from Misty Maze"
+  "maps.points.swamp.x34.title": "Exit points from Misty Maze",
+  "maps.points.swamp.xmas-carp-trade": "Christmas carp trade",
+  "maps.points.swamp.xmas-carp-hint": "Show Grgla the Christmas Carp of Vengeance and give it to him to receive the The One Christmas Ring.",
+  "maps.points.swamp.xmas-carp-hint.item-links": "[[15,42,\"item_xmas_carp\"],[77,99,\"item_xmas_one_ring\"]]",
+  "guide.grgla_xmas_carp_choice": "Show Grgla the Christmas carp.",
+  "guide.grgla_xmas_carp_01": "Grgla sniffs the air. His eyes widen.",
+  "guide.grgla_xmas_carp_02": "\"Hmmmpf... fishy? Grgla smells fishy!\"",
+  "guide.grgla_xmas_carp_03": "\"You have fishy for poor Grgla? Yes? Yes?\"",
+  "guide.grgla_xmas_carp_choice_give": "It's yours, Grgla. Merry Christmas!",
+  "guide.grgla_xmas_carp_choice_keep": "Keep the fish.",
+  "guide.grgla_xmas_carp_give_01": "Grgla snatches the carp and hugs it tightly.",
+  "guide.grgla_xmas_carp_give_02": "\"Thank you, precious! Lovely fishy! Tonight Grgla not sleep alone!\"",
+  "guide.grgla_xmas_carp_give_03": "He rummages through his treasures and pulls out a golden ring.",
+  "guide.grgla_xmas_carp_give_04": "\"Here! Little gift for you. Grgla like it. But Grgla likes fishy more.\"",
+  "guide.grgla_xmas_carp_keep_01": "\"Hmmmpf... poor Grgla. No lovely fishy.\""
 }

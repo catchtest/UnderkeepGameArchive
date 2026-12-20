@@ -4,7 +4,7 @@
 
 [Underkeep遊戲圖鑑](https://catchtest.github.io/UnderkeepGameArchive/)
 
-遊戲資料版本為 [1.0.7](https://store.steampowered.com/news/app/2411200/view/685272972590580548)。遊戲內建七種語言，繁中、簡中與日文採用下方列出的民間翻譯。
+遊戲資料版本為 [1.0.8](https://store.steampowered.com/news/app/2411200/view/777597495540711765)。除遊戲內建的七種語言外，繁中與日文採用 1.08 版民間翻譯，簡中採用《Underkeep 正式版汉化补丁》v1.8。
 
 ## 網站內容
 

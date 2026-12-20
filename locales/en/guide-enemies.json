@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "Fallen Swordsman",
   "guide.enemy_zombie_sword.sources": "Spawns when a container is searched",
   "guide.enemy-effect": "Chance: {chance}% · Duration (turns): {duration}",
-  "guide.enemy-effect-power": " · Intensity: {power}"
+  "guide.enemy-effect-power": " · Intensity: {power}",
+  "guide.enemy_evil_gift": "Unpleasant Surprise"
 }

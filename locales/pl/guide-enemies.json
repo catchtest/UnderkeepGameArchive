@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "Upadły Miecznik",
   "guide.enemy_zombie_sword.sources": "Pojawia się podczas przeszukiwania pojemnika",
   "guide.enemy-effect": "Szansa: {chance}% · Czas trwania w turach: {duration}",
-  "guide.enemy-effect-power": " · Siła efektu: {power}"
+  "guide.enemy-effect-power": " · Siła efektu: {power}",
+  "guide.enemy_evil_gift": "Niemiła niespodzianka"
 }

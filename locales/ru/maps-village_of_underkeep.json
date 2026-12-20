@@ -713,5 +713,12 @@
   "maps.points.village_of_underkeep.x23.detail": "\"Поездка в магазин Барло\":Морозник(Выбор: \"Мы их найдем\".)",
   "maps.points.village_of_underkeep.x23.detail.item-links": "[[26,34,\"item_barlo_mushroom_blue\"]]",
   "maps.points.village_of_underkeep.orc-report-2": "\"Погоди... вы и правда это сделали?\"",
-  "maps.points.village_of_underkeep.orc-report-3": "Он тихо присвистывает - наполовину впечатлённый, наполовину измученный. \"Чёрт, вы и правда хороши. Не думал, что кто-нибудь вернётся из этого лагеря целым.\""
+  "maps.points.village_of_underkeep.orc-report-3": "Он тихо присвистывает - наполовину впечатлённый, наполовину измученный. \"Чёрт, вы и правда хороши. Не думал, что кто-нибудь вернётся из этого лагеря целым.\"",
+  "maps.points.village_of_underkeep.xmas-tree": "Рождественская ёлка",
+  "maps.points.village_of_underkeep.xmas-tree-detail": "Взаимодействие включает или выключает огни и рождественскую мелодию.",
+  "maps.points.village_of_underkeep.xmas-gift": "Рождественский подарок",
+  "maps.points.village_of_underkeep.xmas-gift-detail": "Под ёлкой лежат три подарка. Каждую коробку можно открыть один раз.",
+  "maps.points.village_of_underkeep.xmas-mimic-detail": "Враг появляется, если открыть подарок на восточной окраине деревни.",
+  "maps.points.village_of_underkeep.xmas-loot": "Бездонный мешок, Зачарованный свитер бабушки, Плащ почти невидимости, Йиппи-кай-эй, Первый снежок Камнерождённого, Эльфийский горячий шоколад, Орочий пряничный воин, Рождественский эгг-ног Дурока, Носки разочарования, Рождественский карп возмездия\nНож для масла Ледяной Скорби, Щит личной зимы, Маленький помощник Санты, Запасной нос Рудольфа, Рождественская закуска Гизмо\nКорона Короля Снеговиков, Рождественская Бузинная палочка",
+  "maps.points.village_of_underkeep.xmas-loot.item-links": "[[0,15,\"item_xmas_sack_of_holding\"],[17,44,\"item_xmas_sweater\"],[46,68,\"item_xmas_invisibility_cloak\"],[70,82,\"item_xmas_crossbow\"],[84,113,\"item_xmas_snowball\"],[115,141,\"item_xmas_hot_chocolate\"],[143,164,\"item_xmas_gingerbread\"],[166,195,\"item_xmas_eggnog\"],[197,216,\"item_xmas_socks\"],[218,247,\"item_xmas_carp\"],[248,276,\"item_xmas_butter_knife\"],[278,293,\"item_xmas_snow_globe\"],[295,319,\"item_xmas_santa_axe\"],[321,342,\"item_xmas_rudolph_nose\"],[344,372,\"item_xmas_gizmo\"],[373,397,\"item_xmas_snowman_crown\"],[399,430,\"item_xmas_elder_wand\"]]"
 }

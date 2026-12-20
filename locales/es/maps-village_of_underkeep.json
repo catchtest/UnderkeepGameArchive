@@ -469,7 +469,7 @@
   "maps.points.village_of_underkeep.dialogue-490": "¿Un dragón, eh? Ja. Era de esperarse. Por aquí nunca hay lobos, bandidos ni mal tiempo. Siempre tiene que ser un maldito dragón.",
   "maps.points.village_of_underkeep.dialogue-491": "\"Sea lo que sea que busquen, son lo suficientemente tercos como para seguir adelante. Los enanos suelen serlo. Si alguien puede llevar a una expedición medio muerta hasta la meta, son los de su calaña.\"",
   "maps.points.village_of_underkeep.dialogue-492": "Elige “¿Alguna vez has fabricado armas encantadas?”",
-  "maps.points.village_of_underkeep.dialogue-493": "¿Queréis cosas brillantes? Hablad con Khelebar. ¿Yo? Yo fabrico acero que no se rompe cuando más lo necesitas. Torren sonríe. \"Y esa, francamente, es la verdadera magia.\"",
+  "maps.points.village_of_underkeep.dialogue-493": "¿Queréis cosas brillantes? Hablad con Khelebar. ¿Yo? Yo fabrico acero que no se rompe cuando más lo necesitas. Él sonríe. \"Y esa, francamente, es la verdadera magia.\"",
   "maps.points.village_of_underkeep.dialogue-494": "Elige «Comercio» («Corazón del bárbaro» · árbol aún sin examinar durante la misión · Yelmo del bárbaro falta)",
   "maps.points.village_of_underkeep.dialogue-495": "\"Sin rencores. Pero tampoco hay trato. Traedme mi yelmo. Entonces hablaremos.\"",
   "maps.points.village_of_underkeep.dialogue-496": "Elige «Comercio» («Corazón del bárbaro» · árbol examinado durante la misión · Yelmo del bárbaro falta)",
@@ -713,5 +713,12 @@
   "maps.points.village_of_underkeep.x23.detail": "\"Visita en la tienda de Barlo\":Mecha de escarcha(Opción: \"Los encontraremos\".)",
   "maps.points.village_of_underkeep.x23.detail.item-links": "[[31,48,\"item_barlo_mushroom_blue\"]]",
   "maps.points.village_of_underkeep.orc-report-2": "\"Espera... ¿lo habéis logrado?\"",
-  "maps.points.village_of_underkeep.orc-report-3": "Deja escapar un silbido bajo, medio impresionado, medio exhausto. \"Joder, Pues sí que sois buenos. Jamás pensé que vería regresar con vida a alguien de ese campamento.\""
+  "maps.points.village_of_underkeep.orc-report-3": "Deja escapar un silbido bajo, medio impresionado, medio exhausto. \"Joder, Pues sí que sois buenos. Jamás pensé que vería regresar con vida a alguien de ese campamento.\"",
+  "maps.points.village_of_underkeep.xmas-tree": "Árbol de Navidad",
+  "maps.points.village_of_underkeep.xmas-tree-detail": "Interactúa para encender o apagar las luces y el villancico.",
+  "maps.points.village_of_underkeep.xmas-gift": "Regalo de Navidad",
+  "maps.points.village_of_underkeep.xmas-gift-detail": "Hay tres regalos bajo el árbol. Cada caja se puede abrir una vez.",
+  "maps.points.village_of_underkeep.xmas-mimic-detail": "El enemigo aparece al abrir el regalo en el extremo este de la aldea.",
+  "maps.points.village_of_underkeep.xmas-loot": "Saco de contención, Jersey encantado de la abuela, Capa de casi invisibilidad, Yippee-Ki-Yay, Primera bola de nieve de un Nacido de la piedra, Chocolate caliente élfico, Guerrero orco de jengibre, Ponche de huevo navideño de Durok, Los calcetines de la decepción, Carpa navideña de la venganza\nCuchillo de mantequilla de Agonía de Escarcha, Escudo del invierno personal, El pequeño ayudante de Papá Noel, Nariz de repuesto de Rodolfo, Aperitivo navideño de Gizmo\nCorona del Rey de los Muñecos de Nieve, La Varita de Saúco de Navidad",
+  "maps.points.village_of_underkeep.xmas-loot.item-links": "[[0,18,\"item_xmas_sack_of_holding\"],[20,49,\"item_xmas_sweater\"],[51,77,\"item_xmas_invisibility_cloak\"],[79,92,\"item_xmas_crossbow\"],[94,141,\"item_xmas_snowball\"],[143,168,\"item_xmas_hot_chocolate\"],[170,195,\"item_xmas_gingerbread\"],[197,230,\"item_xmas_eggnog\"],[232,262,\"item_xmas_socks\"],[264,293,\"item_xmas_carp\"],[294,339,\"item_xmas_butter_knife\"],[341,369,\"item_xmas_snow_globe\"],[371,403,\"item_xmas_santa_axe\"],[405,433,\"item_xmas_rudolph_nose\"],[435,462,\"item_xmas_gizmo\"],[463,501,\"item_xmas_snowman_crown\"],[503,532,\"item_xmas_elder_wand\"]]"
 }

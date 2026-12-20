@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "Espadachín caído",
   "guide.enemy_zombie_sword.sources": "Aparece al registrar un contenedor",
   "guide.enemy-effect": "Probabilidad: {chance}% · Duración en turnos: {duration}",
-  "guide.enemy-effect-power": " · Intensidad: {power}"
+  "guide.enemy-effect-power": " · Intensidad: {power}",
+  "guide.enemy_evil_gift": "Sorpresa desagradable"
 }

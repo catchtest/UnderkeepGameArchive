@@ -147,5 +147,19 @@
   "maps.points.swamp.x34.dialogue-2": "\"Kamarádíšek poslední dobou není dobře. Chudák kamarádíšek. Možná kvůli rudým kořenům dole. Zlé kořeny.\"",
   "maps.points.swamp.x34.dialogue-3": "\"Když uvidíte kamarádíška... dáte rybu, ano? Nejlepší rybu. Nezapomenout.\"",
   "maps.points.swamp.x34.dialogue-4": "Grgla mizí v mlze a stále si něco mumlá. Není pochyb, že míří zpátky do bezpečí své skrýše.",
-  "maps.points.swamp.x34.title": "Výstupní body z Misty Maze"
+  "maps.points.swamp.x34.title": "Výstupní body z Misty Maze",
+  "maps.points.swamp.xmas-carp-trade": "Výměna vánočního kapra",
+  "maps.points.swamp.xmas-carp-hint": "Ukažte Grglovi předmět Pomstychtivý kapr a darujte mu jej. Dostanete Jeden prsten.",
+  "maps.points.swamp.xmas-carp-hint.item-links": "[[23,40,\"item_xmas_carp\"],[69,81,\"item_xmas_one_ring\"]]",
+  "guide.grgla_xmas_carp_choice": "Ukaž Grglovi vánočního kapra.",
+  "guide.grgla_xmas_carp_01": "Grgla zavětří. Oči se mu rozšíří.",
+  "guide.grgla_xmas_carp_02": "\"Hmmmpf... rybiška? Grgla cítí rybišku!\"",
+  "guide.grgla_xmas_carp_03": "\"Máš rybišku pro chudáka Grglu? Ano? Ano?\"",
+  "guide.grgla_xmas_carp_choice_give": "Je tvůj, Grglo. Veselé Vánoce!",
+  "guide.grgla_xmas_carp_choice_keep": "Nechej si rybu.",
+  "guide.grgla_xmas_carp_give_01": "Grgla popadne kapra a pevně ho přitiskne k sobě.",
+  "guide.grgla_xmas_carp_give_02": "\"Děkuji, milášku! Krásná rybiška! Dneska Grgla nebude spát sám!\"",
+  "guide.grgla_xmas_carp_give_03": "Prohrabuje se svými poklady a vytáhne zlatý prsten.",
+  "guide.grgla_xmas_carp_give_04": "\"Tady! Malý dárešek pro tebe. Grgla ho má rád. Ale rybišku má Grgla radši.\"",
+  "guide.grgla_xmas_carp_keep_01": "\"Hmmmpf... chudák Grgla. Žádná krásná rybiška.\""
 }

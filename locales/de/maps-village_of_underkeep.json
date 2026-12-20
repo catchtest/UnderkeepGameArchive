@@ -713,5 +713,12 @@
   "maps.points.village_of_underkeep.x23.detail": "\"Besuch im Laden von Barlo\":Frostwick(Option: \"Wir werden sie finden\".)",
   "maps.points.village_of_underkeep.x23.detail.item-links": "[[28,37,\"item_barlo_mushroom_blue\"]]",
   "maps.points.village_of_underkeep.orc-report-2": "\"Wartet... ihr habt es tatsächlich geschafft?\"",
-  "maps.points.village_of_underkeep.orc-report-3": "Er stößt einen leisen Pfiff aus, halb beeindruckt, halb erschöpft. \"Verdammt, ihr seid wirklich gut. Ich hätte nicht gedacht, dass irgendwer in einem Stück aus diesem Lager zurückkehrt.\""
+  "maps.points.village_of_underkeep.orc-report-3": "Er stößt einen leisen Pfiff aus, halb beeindruckt, halb erschöpft. \"Verdammt, ihr seid wirklich gut. Ich hätte nicht gedacht, dass irgendwer in einem Stück aus diesem Lager zurückkehrt.\"",
+  "maps.points.village_of_underkeep.xmas-tree": "Weihnachtsbaum",
+  "maps.points.village_of_underkeep.xmas-tree-detail": "Schaltet beim Interagieren die Lichter und das Weihnachtslied ein oder aus.",
+  "maps.points.village_of_underkeep.xmas-gift": "Weihnachtsgeschenk",
+  "maps.points.village_of_underkeep.xmas-gift-detail": "Unter dem Weihnachtsbaum liegen drei Geschenke. Jede Schachtel lässt sich einmal öffnen.",
+  "maps.points.village_of_underkeep.xmas-mimic-detail": "Der Gegner erscheint, wenn das Geschenk am östlichen Dorfrand geöffnet wird.",
+  "maps.points.village_of_underkeep.xmas-loot": "Sack der Aufbewahrung, Oma's verzauberter Pullover, Umhang der Beinahe-Unsichtbarkeit, Yippee-Ki-Yay, Erster Schneeball eines Steingeborenen, Elfische heiße Schokolade, Orkischer Lebkuchenkrieger, Durok's Weihnachtseierpunsch, Die Socken der Enttäuschung, Weihnachtskarpfen der Rache\nFrostgram's Buttermesser, Schild des persönlichen Winters, Weihnachtsmann's kleiner Helfer, Rudolph's Ersatznase, Gizmo's Weihnachtssnack\nKrone des Schneemannkönigs, Der Elderstab der Weihnacht",
+  "maps.points.village_of_underkeep.xmas-loot.item-links": "[[0,21,\"item_xmas_sack_of_holding\"],[23,50,\"item_xmas_sweater\"],[52,85,\"item_xmas_invisibility_cloak\"],[87,100,\"item_xmas_crossbow\"],[102,140,\"item_xmas_snowball\"],[142,167,\"item_xmas_hot_chocolate\"],[169,195,\"item_xmas_gingerbread\"],[197,225,\"item_xmas_eggnog\"],[227,254,\"item_xmas_socks\"],[256,283,\"item_xmas_carp\"],[284,308,\"item_xmas_butter_knife\"],[310,341,\"item_xmas_snow_globe\"],[343,374,\"item_xmas_santa_axe\"],[376,396,\"item_xmas_rudolph_nose\"],[398,421,\"item_xmas_gizmo\"],[422,448,\"item_xmas_snowman_crown\"],[450,477,\"item_xmas_elder_wand\"]]"
 }

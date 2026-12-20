@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "Gefallener Krieger",
   "guide.enemy_zombie_sword.sources": "Erscheint beim Durchsuchen eines Behälters",
   "guide.enemy-effect": "Chance: {chance}% · Dauer in Runden: {duration}",
-  "guide.enemy-effect-power": " · Stärke: {power}"
+  "guide.enemy-effect-power": " · Stärke: {power}",
+  "guide.enemy_evil_gift": "Unangenehme Überraschung"
 }

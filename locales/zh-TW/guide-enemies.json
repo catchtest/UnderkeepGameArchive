@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "亡者劍士",
   "guide.enemy_zombie_sword.sources": "由「可搜尋容器」生成",
   "guide.enemy-effect": "{chance}% 機率 · {duration} 回合",
-  "guide.enemy-effect-power": " · 強度 {power}"
+  "guide.enemy-effect-power": " · 強度 {power}",
+  "guide.enemy_evil_gift": "討厭的驚喜"
 }

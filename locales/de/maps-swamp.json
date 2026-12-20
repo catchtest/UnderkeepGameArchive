@@ -147,5 +147,19 @@
   "maps.points.swamp.x34.dialogue-2": "\"Freund geht es nicht gut in letzter Zeit. Armer Freund. Vielleicht rote Wurzeln da unten. Schlimme Wurzeln.\"",
   "maps.points.swamp.x34.dialogue-3": "\"Wenn ihr Freund seht ... Fisch geben, ja? Bester Fisch. Nicht vergessen.\"",
   "maps.points.swamp.x34.dialogue-4": "Er zieht sich rückwärts in den Nebel zurück, während er weiter vor sich hin murmelt. Ihr habt keinen Zweifel daran, dass er sich auf den Rückweg in die Sicherheit seines Verstecks macht.",
-  "maps.points.swamp.x34.title": "Ausfahrtspunkte aus dem Nebel-Labyrinth"
+  "maps.points.swamp.x34.title": "Ausfahrtspunkte aus dem Nebel-Labyrinth",
+  "maps.points.swamp.xmas-carp-trade": "Tausch des Weihnachtskarpfens",
+  "maps.points.swamp.xmas-carp-hint": "Zeige Grgla den Gegenstand Weihnachtskarpfen der Rache und schenke ihn ihm. Dafür erhältst du Der Eine Weihnachtsring.",
+  "maps.points.swamp.xmas-carp-hint.item-links": "[[27,54,\"item_xmas_carp\"],[94,117,\"item_xmas_one_ring\"]]",
+  "guide.grgla_xmas_carp_choice": "Zeige Grgla den Weihnachtskarpfen.",
+  "guide.grgla_xmas_carp_01": "Grgla schnuppert in der Luft. Seine Augen werden groß.",
+  "guide.grgla_xmas_carp_02": "\"Hmmmpf ... Fischlein? Grgla riecht Fischlein!\"",
+  "guide.grgla_xmas_carp_03": "\"Du hast Fischlein für armen Grgla? Ja? Ja?\"",
+  "guide.grgla_xmas_carp_choice_give": "Er gehört dir, Grgla. Frohe Weihnachten!",
+  "guide.grgla_xmas_carp_choice_keep": "Behalte den Fisch.",
+  "guide.grgla_xmas_carp_give_01": "Grgla schnappt sich den Karpfen und drückt ihn fest an sich.",
+  "guide.grgla_xmas_carp_give_02": "\"Danke, mein Schatz! Liebes Fischlein! Heute Nacht Grgla nicht alleine schlafen!\"",
+  "guide.grgla_xmas_carp_give_03": "Er wühlt in seinen Schätzen und zieht einen goldenen Ring hervor.",
+  "guide.grgla_xmas_carp_give_04": "\"Hier! Kleines Geschenk für dich. Grgla mag es. Aber Grgla mag Fischlein lieber.\"",
+  "guide.grgla_xmas_carp_keep_01": "\"Hmmmpf ... armer Grgla. Kein liebes Fischlein.\""
 }

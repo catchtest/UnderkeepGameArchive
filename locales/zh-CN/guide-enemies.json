@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "倒下的剑士",
   "guide.enemy_zombie_sword.sources": "由「可搜索容器」生成",
   "guide.enemy-effect": "{chance}% 机率 · {duration} 回合",
-  "guide.enemy-effect-power": " · 强度 {power}"
+  "guide.enemy-effect-power": " · 强度 {power}",
+  "guide.enemy_evil_gift": "不速之礼"
 }

@@ -123,5 +123,6 @@
   "guide.enemy_zombie_sword": "亡者の剣士",
   "guide.enemy_zombie_sword.sources": "「調べられる容器」から出現する。",
   "guide.enemy-effect": "発生率：{chance}%・持続（ターン）：{duration}",
-  "guide.enemy-effect-power": "・強度：{power}"
+  "guide.enemy-effect-power": "・強度：{power}",
+  "guide.enemy_evil_gift": "ありがた迷惑な贈り物"
 }
