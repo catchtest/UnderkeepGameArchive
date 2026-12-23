@@ -116,6 +116,73 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
   let navigation = 0;
   let pendingUrl;
 
+  if (language) {
+    const storageKey = 'underkeep.language';
+    const options = new Map(Array.from(language.options, option => [option.lang.toLowerCase(), option]));
+    const url = new URL(location.href);
+    const isSiteRoot = base.href === underkeepSharedAssets;
+    const requested = options.get(url.searchParams.get('lang')?.toLowerCase());
+    let preferred = requested;
+
+    if (!preferred && isSiteRoot) {
+      try {
+        preferred = options.get(localStorage.getItem(storageKey)?.toLowerCase());
+      } catch {
+        // Browser language detection also works when storage is unavailable.
+      }
+      if (!preferred) {
+        const chineseByRegion = new Map([
+          ['tw', 'zh-tw'], ['hk', 'zh-tw'], ['mo', 'zh-tw'],
+          ['cn', 'zh-cn'], ['my', 'zh-cn'], ['sg', 'zh-cn']
+        ]);
+        const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+        for (const tag of languages) {
+          const code = tag.toLowerCase();
+          const [primary, subtag, afterScript] = code.split('-');
+          const region = subtag?.length === 4 ? afterScript : subtag;
+          const regionalChinese = chineseByRegion.get(region);
+          let fallback = primary;
+          if (primary === 'zh' || primary === 'yue') {
+            const traditional = subtag === 'hant' || (primary === 'yue' && subtag !== 'hans');
+            fallback = regionalChinese ?? (traditional ? 'zh-tw' : 'zh-cn');
+          }
+          preferred = options.get(code) ?? options.get(fallback) ?? options.get(regionalChinese);
+          if (preferred) break;
+        }
+        preferred ??= options.get('en');
+      }
+    }
+
+    function languageUrl(option, current) {
+      const target = new URL(option.value + (current.protocol === 'file:' ? 'index.html' : ''), base);
+      target.search = current.search;
+      target.hash = current.hash;
+      return target;
+    }
+
+    if (requested) url.searchParams.delete('lang');
+    if (preferred && (!preferred.defaultSelected || (requested && isSiteRoot))) {
+      location.replace(languageUrl(preferred, url));
+      return;
+    }
+    if (requested) history.replaceState(history.state, '', url);
+
+    language.addEventListener('change', () => {
+      const option = language.selectedOptions[0];
+      try {
+        localStorage.setItem(storageKey, option.lang);
+      } catch {
+        // The language switch can still proceed without persistent storage.
+      }
+      const target = languageUrl(option, new URL(location.href));
+      target.searchParams.delete('lang');
+      location.assign(target);
+    });
+    window.addEventListener('pageshow', () => {
+      language.querySelector('[selected]').selected = true;
+    });
+  }
+
   function sectionsOpen() {
     return sectionsToggle.getAttribute('aria-expanded') === 'true';
   }
@@ -167,33 +234,6 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
   const sectionsResize = new ResizeObserver(fitSections);
   sectionsResize.observe(mast);
   sectionsResize.observe(sectionsMeasure);
-
-  if (language) {
-    const url = new URL(location.href);
-    const requested = url.searchParams.get('lang');
-    const option = Array.from(language.options).find(item => item.lang.toLowerCase() === requested?.toLowerCase());
-    if (option) {
-      url.searchParams.delete('lang');
-      const target = new URL(option.value, base);
-      if (!option.defaultSelected) {
-        target.search = url.search;
-        target.hash = url.hash;
-        location.replace(target);
-        return;
-      }
-      history.replaceState(history.state, '', url);
-    }
-    language.addEventListener('change', () => {
-      const target = new URL(language.value, base);
-      target.search = location.search;
-      target.searchParams.delete('lang');
-      target.hash = location.hash;
-      location.assign(target);
-    });
-    window.addEventListener('pageshow', () => {
-      language.querySelector('[selected]').selected = true;
-    });
-  }
 
   navigator.serviceWorker?.register(new URL('shared-cache.js', underkeepSharedAssets), {
     updateViaCache: 'none'
