@@ -2,7 +2,8 @@ import { lstat, mkdir, readdir, readFile, rename, rm, writeFile } from 'node:fs/
 import { createHash } from 'node:crypto';
 import { dirname, extname, join, posix, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseArgs } from 'node:util';
+import { parseArgs, promisify } from 'node:util';
+import { gzip } from 'node:zlib';
 import { readHeadingCharacters } from './heading-characters.mjs';
 
 const start = performance.now();
@@ -22,10 +23,11 @@ const publicRoot = 'https://catchtest.github.io/UnderkeepGameArchive/';
 const gameVersion = '1.0.8';
 const siteAuthor = '蕭雲';
 const optimizerUrl = new URL('./pool-strings.mjs', import.meta.url);
-const [esbuild, stringOptimizer, optimizerSource, scriptLocalizer] = values.minify ? await Promise.all([
-  import('esbuild'), import(optimizerUrl), readFile(optimizerUrl), import('./localized-scripts.mjs')
+const [esbuild, stringOptimizer, scriptLocalizer, optimizerSource, astSource] = values.minify ? await Promise.all([
+  import('esbuild'), import(optimizerUrl), import('./localized-scripts.mjs'),
+  readFile(optimizerUrl), readFile(new URL('./script-ast.mjs', import.meta.url))
 ]) : [];
-const optimizerRevision = optimizerSource && digest(optimizerSource);
+const optimizerRevision = esbuild && digest(Buffer.concat([optimizerSource, astSource]));
 const compileCache = join(root, 'node_modules', '.cache', 'underkeep-compile.json');
 const cacheSource = esbuild ? await readIfPresent(compileCache, 'utf8') : undefined;
 let previousCompiles = {};
@@ -35,8 +37,8 @@ try {
   if (!(error instanceof SyntaxError)) throw error;
 }
 const nextCompiles = new Map();
+const verifiedOutputs = new Set();
 let compiled = 0;
-let reused = 0;
 
 async function readIfPresent(file, encoding) {
   try {
@@ -61,11 +63,12 @@ async function mapBatches(entries, transform) {
 async function readTree(directory, encoding) {
   const entries = (await readdir(directory, { recursive: true, withFileTypes: true }))
     .filter(entry => entry.isFile());
-  return mapBatches(entries, async entry => {
+  const files = await mapBatches(entries, async entry => {
     const path = join(entry.parentPath, entry.name);
     const content = await readFile(path, encoding);
     return [relative(directory, path), encoding === 'utf8' ? content.replaceAll('\r\n', '\n') : content];
   });
+  return new Map(files);
 }
 
 async function compile(file, text) {
@@ -82,7 +85,7 @@ async function compile(file, text) {
     const content = await readIfPresent(join(output, file));
     if (content && digest(content) === cached[1]) {
       nextCompiles.set(file, cached);
-      reused++;
+      verifiedOutputs.add(file);
       return content;
     }
   }
@@ -98,13 +101,18 @@ function revisionTable(entries) {
   return JSON.stringify(Object.fromEntries(Object.keys(table).sort().map(key => [key, table[key]])));
 }
 
-const fontDir = join(root, 'fonts');
-const headingCSS = await readFile(join(fontDir, 'headings.css'), 'utf8');
-const fontFiles = new Set(await readdir(fontDir));
+const localeDirs = (await readdir(localeRoot, { withFileTypes: true })).filter(entry => entry.isDirectory());
+const [locales, sourceByPath, images, fonts] = await Promise.all([
+  Promise.all(localeDirs.map(entry => entry.name).sort().map(readLocale)),
+  readTree(source, 'utf8'),
+  readTree(join(root, 'images')),
+  readTree(join(root, 'fonts'))
+]);
+const headingCSS = fonts.get('headings.css').toString('utf8').replaceAll('\r\n', '\n');
 const fontCharacters = new Map();
 for (const [face] of headingCSS.matchAll(/@font-face\s*\{[^}]+\}/g)) {
   const filename = face.match(/url\("([^"?]+)(?:\?[^"]*)?"\)/)?.[1];
-  if (!fontFiles.has(filename)) throw new Error('Missing heading font: ' + filename);
+  if (!fonts.has(filename)) throw new Error('Missing heading font: ' + filename);
   const ranges = face.match(/unicode-range:\s*([^;]+);/)?.[1];
   if (!ranges) throw new Error('Missing character ranges for ' + filename);
   const characters = new Set();
@@ -132,11 +140,9 @@ async function readLocale(code) {
   return { code, messages };
 }
 
-const localeDirs = (await readdir(localeRoot, { withFileTypes: true })).filter(entry => entry.isDirectory());
-const locales = await Promise.all(localeDirs.map(entry => entry.name).sort().map(readLocale));
 const cjkFonts = { 'zh-TW': 'noto-serif-tc.woff2', 'zh-CN': 'noto-serif-sc.woff2', ja: 'noto-serif-jp.woff2' };
 const messagesByCode = new Map(locales.map(({ code, messages }) => [code, messages]));
-const headings = await readHeadingCharacters([...messagesByCode.keys()], messagesByCode);
+const headings = await readHeadingCharacters([...messagesByCode.keys()], messagesByCode, sourceByPath);
 for (const { code } of locales) {
   const filename = cjkFonts[code] ?? 'noto-serif.woff2';
   const characters = fontCharacters.get(filename);
@@ -165,21 +171,65 @@ function addCachedAsset(file, content) {
 }
 
 const sharedTemplates = new Set(['css/site.css', 'css/map.css', 'css/guide.css', 'css/sheet.css', 'scripts/map-art.js']);
-const [images, sourceFiles, fonts] = await Promise.all([
-  readTree(join(root, 'images')),
-  readTree(source, 'utf8'),
-  readTree(fontDir)
-]);
+const compress = promisify(gzip);
+
+if (esbuild) {
+  // Only browsers without native gzip decompression request this module.
+  const license = await readFile(join(root, 'node_modules', 'fflate', 'LICENSE'), 'utf8');
+  const fallback = await esbuild.build({
+    stdin: { contents: 'export { gunzipSync } from "fflate";', resolveDir: root },
+    bundle: true, format: 'esm', minify: true, write: false, banner: { js: '/*! ' + license.trim() + ' */' }
+  });
+  addCachedAsset(join('scripts', 'gunzip.js'), Buffer.from(fallback.outputFiles[0].contents));
+}
+
+// Store adjacent portraits as byte ranges in one download. Keep each group
+// small for a single map detail, without decoding or re-encoding any WebP.
+function packPortraits(template) {
+  const portraits = new Map();
+  let batch = [];
+  let bytes = 0;
+  let index = 0;
+  const portraitPath = () => join('images', 'enemies', index + '.bin');
+  function emitPortraits() {
+    addCachedAsset(portraitPath(), Buffer.concat(batch));
+    index++;
+    batch = [];
+    bytes = 0;
+  }
+  function packPortrait(_, asset, name) {
+    if (portraits.has(asset)) return portraits.get(asset);
+    const file = join('enemies', name);
+    const content = images.get(file);
+    if (!content) throw new Error('Missing enemy portrait: ' + asset);
+    if (batch.length && bytes + content.length > 24 * 1024) emitPortraits();
+    const path = webPath(portraitPath());
+    const reference = JSON.stringify([path + '?v={{rev:' + path + '}}', bytes, content.length]);
+    portraits.set(asset, reference);
+    batch.push(content);
+    bytes += content.length;
+    images.delete(file);
+    return reference;
+  }
+  const portraitUrl = /"(images\/enemies\/([\w.-]+\.webp))(?:\?v=\{\{rev:\1\}\})?"/g;
+  const script = template.replace(portraitUrl, packPortrait);
+  if (batch.length) emitPortraits();
+  return script;
+}
+const enemyScript = join('scripts', 'data', 'guide', 'enemies.js');
+sourceByPath.set(enemyScript, packPortraits(sourceByPath.get(enemyScript)));
+
 for (const [file, content] of images) addCachedAsset(join('images', file), content);
 const mapImageRevisions = revisionTable([...assetRevisions].filter(([file]) => file.startsWith('images/maps/')));
 for (const [file, content] of fonts) {
   if (extname(file) === '.woff2') addCachedAsset(join('fonts', file), content);
   else if (file !== 'headings.css') files.set(join('fonts', file), content);
 }
-const revisionedHeadings = headingCSS.replaceAll('\r\n', '\n')
-  .replace(/url\("([\w.-]+\.woff2)(?:\?[^\"]*)?"\)/g, (_, file) => `url("${file}?v=${assetRevisions.get('fonts/' + file)}")`);
-const headingPath = join('fonts', 'headings.css');
-addCachedAsset(headingPath, await compile(headingPath, revisionedHeadings));
+// Both stylesheets are needed on every page. Keep font URLs relative to css/site.css.
+const siteStyle = join('css', 'site.css');
+const revisionedHeadings = headingCSS.replace(/url\("([\w.-]+\.woff2)(?:\?[^"]*)?"\)/g,
+  'url("../fonts/$1?v={{rev:fonts/$1}}")');
+sourceByPath.set(siteStyle, revisionedHeadings + '\n' + sourceByPath.get(siteStyle));
 
 const jsString = value => JSON.stringify(value).slice(1, -1);
 const singleQuoted = value => jsString(value).replace(/\\"|'/g, match => match === "'" ? "\\'" : '"');
@@ -363,14 +413,35 @@ function render(text, file, locale, menu, directory = locale.code) {
 const siteScript = join('scripts', 'site.js');
 const sitePath = webPath(siteScript);
 const scriptBindings = {
-  'scripts/data/map-names.js': ['underkeepMapNames'],
-  'scripts/data/map-puzzles.js': ['underkeepMapPuzzles'],
   'scripts/guide-details.js': ['guideDetails'],
-  'scripts/guide.js': ['mountUnderkeepGuide', 'underkeepGuideSection'],
-  'scripts/map.js': ['mountUnderkeepAtlas', 'registerUnderkeepMap', 'underkeepMapId', 'underkeepMaps',
+  'scripts/guide.js': ['mountUnderkeepGuide'],
+  'scripts/map.js': ['mountUnderkeepAtlas', 'registerUnderkeepMap', 'underkeepMapArt',
     'underkeepLockedChestLootRule', 'underkeepUrnLoot']
 };
-const sourceByPath = new Map(sourceFiles);
+// Both consumers of map names can share translation slots with their own data.
+// Scope the guide copy locally so classic preview scripts also load in either order.
+const names = join('scripts', 'data', 'map-names.js');
+const mapNames = sourceByPath.get(names);
+sourceByPath.delete(names);
+const points = join('scripts', 'data', 'guide', 'map-points.js');
+sourceByPath.set(points, '{\n' + mapNames + '\nguideDetails.addData({ mapNames: underkeepMapNames });\n}\n' + sourceByPath.get(points));
+const mapScript = join('scripts', 'map.js');
+const puzzles = join('scripts', 'data', 'map-puzzles.js');
+sourceByPath.set(mapScript, mapNames + '\n' + sourceByPath.get(mapScript) + '\n' + sourceByPath.get(puzzles));
+sourceByPath.delete(puzzles);
+const bundledViews = new Map();
+let mapArt;
+if (esbuild) {
+  // Map art is shared across languages. Append it after separating translations.
+  const artFile = join('scripts', 'map-art.js');
+  mapArt = sourceByPath.get(artFile);
+  sourceByPath.delete(artFile);
+  for (const page of ['map', 'guide']) {
+    const file = join('views', page + '.html');
+    bundledViews.set('scripts/' + page + '.js', { file, html: sourceByPath.get(file) });
+    sourceByPath.delete(file);
+  }
+}
 const framePath = join('images', 'flowchart-frame.svg.inc');
 const flowchartFrame = sourceByPath.get(framePath).trimEnd();
 sourceByPath.delete(framePath);
@@ -383,8 +454,9 @@ sourceByPath.delete(siteScript);
 
 const localizedTemplates = [];
 const sharedAssets = [];
-const splitScripts = [];
-const translationPath = path => path.replace(/\.js$/, '.json');
+const localizedPacks = [];
+const sharedScripts = [];
+const translationPath = path => path.replace(/\.js$/, '.bin');
 function separateScript(template, path) {
   return scriptLocalizer.separateTranslations(template, path, locales, (locale, key, type) => {
     const value = messageFor(locale, key, path);
@@ -411,12 +483,15 @@ for (const [relativePath, text] of sourceByPath) {
       : text;
     if (esbuild && extname(path) === '.js') {
       const { script, translations } = separateScript(template, path);
-      const shared = translations || scriptBindings[path]
-        ? scriptLocalizer.scriptFactory(script, path, scriptBindings[path]) : script;
+      const body = relativePath === mapScript ? script + '\n' + mapArt : script;
+      const shared = scriptLocalizer.scriptFactory(body, path, scriptBindings[path]);
       sharedAssets.push([relativePath, render(shared, relativePath, rootLocale, '', '')]);
-      splitScripts.push(path);
-      translations?.forEach((data, index) => {
-        addCachedAsset(join(locales[index].code, translationPath(path)), Buffer.from(JSON.stringify(data)));
+      sharedScripts.push(path);
+      const view = bundledViews.get(path);
+      if (view || translations) locales.forEach((locale, index) => {
+        const data = translations?.[index] ?? [];
+        const payload = view ? { template: render(view.html, view.file, locale, ''), translations: data } : data;
+        localizedPacks.push([join(locale.code, translationPath(path)), JSON.stringify(payload)]);
       });
     } else {
       localizedTemplates.push([relativePath, template]);
@@ -427,19 +502,28 @@ for (const [relativePath, text] of sourceByPath) {
 // Fingerprint the compiled bytes before generating the references to them.
 const localizedAssets = locales.flatMap(locale => localizedTemplates.map(([file, text]) =>
   [join(locale.code, file), render(text, file, locale, '')]));
-await mapBatches([...sharedAssets, ...localizedAssets], async ([file, text]) => {
-  addCachedAsset(file, await compile(file, text));
-});
+await Promise.all([
+  mapBatches([...sharedAssets, ...localizedAssets], async ([file, text]) => {
+    addCachedAsset(file, await compile(file, text));
+  }),
+  mapBatches(localizedPacks, async ([file, json]) => {
+    // Leave HTTP content encoding to the host. These packs contain gzip-compressed JSON.
+    addCachedAsset(file, await compress(json, { level: 9 }));
+  })
+]);
 
 const localizedPaths = localizedTemplates.map(([file]) => webPath(file));
 let siteTranslations;
 if (esbuild) {
+  // Each index only stores the pack hashes in the same order as this shared manifest.
+  sharedScripts.push('scripts/gunzip.js');
+  sharedScripts.sort();
   const bindingMarker = '/* underkeep site bindings */';
   const source = bundleTemplate
     .replace('{{site:config}}', "JSON.parse(document.getElementById('underkeep-site-config').textContent)")
     .replace('{{site:root-path}}', '../')
     .replace('{{site:script-bindings}}', bindingMarker)
-    .replace('{{site:shared-script-revisions}}', () => revisionTable(splitScripts.map(path => [path, assetRevisions.get(path)])));
+    .replace('{{site:shared-script-revisions}}', () => revisionTable(sharedScripts.map(path => [path, assetRevisions.get(path)])));
   const { script, translations } = separateScript(source, sitePath);
   siteTranslations = translations;
   const bindings = 'let ' + Object.values(scriptBindings).flat().join(',') + ';\n' +
@@ -462,15 +546,11 @@ function indexFor(locale, directory, script, config) {
 
 await Promise.all(locales.map(async (locale, index) => {
   const entries = localizedPaths.map(path => [path, assetRevisions.get(locale.code + '/' + path)]);
-  for (const path of splitScripts) {
-    const translated = translationPath(path);
-    const revision = assetRevisions.get(locale.code + '/' + translated);
-    if (revision) entries.push([translated, revision]);
-  }
   const config = {
     locale: locale.code,
     xpAmount: locale.messages.get('site.xp-amount') ?? '{n} XP',
     revisions: Object.fromEntries(entries),
+    packs: esbuild ? sharedScripts.map(path => assetRevisions.get(locale.code + '/' + translationPath(path))) : undefined,
     translations: siteTranslations?.[index]
   };
   const scriptPath = esbuild ? sitePath : locale.code + '/' + sitePath;
@@ -479,7 +559,7 @@ await Promise.all(locales.map(async (locale, index) => {
       .replace('{{site:config}}', () => JSON.stringify(config))
       .replace('{{site:root-path}}', '../../')
       .replace('{{site:script-bindings}}', '')
-      .replace('{{site:shared-script-revisions}}', '{}');
+      .replace('{{site:shared-script-revisions}}', () => JSON.stringify({ 'scripts/map-art.js': assetRevisions.get('scripts/map-art.js') }));
     addCachedAsset(join(locale.code, siteScript), await compile(scriptPath, script));
   }
   files.set(join(locale.code, 'index.html'), indexFor(locale, locale.code, scriptPath, config));
@@ -502,7 +582,7 @@ if (values.serve) {
       await writeFile(temporary, manifest);
       await rename(temporary, compileCache);
     }
-    console.log(`Compiled ${compiled} JS/CSS files, reused ${reused} matching outputs.`);
+    console.log(`Compiled ${compiled} JS/CSS files, reused ${verifiedOutputs.size} matching outputs.`);
   }
   const elapsed = ((performance.now() - start) / 1000).toFixed(1);
   console.log(`Built ${locales.map(locale => locale.code).join(', ')} in dist/ (${files.size} files, ${elapsed}s).`);
@@ -538,7 +618,7 @@ async function writeOutput() {
   await mapBatches([...directories], dir => mkdir(join(output, dir), { recursive: true }));
   await mapBatches([...files], async ([file, content]) => {
     const destination = join(output, file);
-    if (existing.has(file) && (await readFile(destination)).equals(content)) return;
+    if (existing.has(file) && (verifiedOutputs.has(file) || (await readFile(destination)).equals(content))) return;
     await writeFile(destination, content);
   });
 }

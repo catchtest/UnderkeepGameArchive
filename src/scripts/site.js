@@ -3,11 +3,43 @@
 const underkeepSiteName = document.title;
 const underkeepSiteConfig = {{site:config}};
 const underkeepSharedAssets = new URL('{{site:root-path}}', document.currentScript.src).href;
+const sharedScriptRevisions = {{site:shared-script-revisions}};
 const underkeepScriptFactories = new Map();
 {{site:script-bindings}}
 
+// Resolve routes from the page and the build manifest before downloading view scripts.
+const guideNav = [...document.querySelectorAll('#sections a[data-title]')];
+const guideSections = Object.fromEntries(guideNav.map(link => [link.hash.slice(1), link.dataset.title]));
+
+function underkeepGuideSection(key) {
+  if (key === 'skills') return 'classes';
+  if (key === 'equipment') return 'items';
+  return Object.hasOwn(guideSections, key) ? key : 'races';
+}
+
+function isUnderkeepMap(id) {
+  const path = 'scripts/data/maps/' + id + '.js';
+  return Object.hasOwn(sharedScriptRevisions, path) || Object.hasOwn(underkeepSiteConfig.revisions, path);
+}
+
+function underkeepMapId(hash) {
+  const id = hash.slice(1).split('@', 1)[0];
+  return isUnderkeepMap(id) ? id : 'Starting_forest';
+}
+
 function unpackUnderkeepTranslations(data) {
   return Array.isArray(data) ? data : data.refs.map(index => data.values[index]);
+}
+
+async function readUnderkeepPack(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error('Unable to load ' + response.url);
+  if (typeof DecompressionStream === 'function') {
+    return new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
+  }
+  const path = 'scripts/gunzip.js';
+  const { gunzipSync } = await import(underkeepSharedAssets + path + '?v=' + sharedScriptRevisions[path]);
+  return new Response(gunzipSync(new Uint8Array(await response.arrayBuffer()))).json();
 }
 
 function underkeepCoordinates([x, y]) {
@@ -81,7 +113,13 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
 (() => {
   const bundle = new URL(underkeepSiteConfig.locale + '/', underkeepSharedAssets);
   const bundleRevisions = underkeepSiteConfig.revisions;
-  const sharedScriptRevisions = {{site:shared-script-revisions}};
+  if (underkeepSiteConfig.packs) {
+    // The shared script manifest provides the paths for every locale.
+    Object.keys(sharedScriptRevisions).forEach((path, index) => {
+      const revision = underkeepSiteConfig.packs[index];
+      if (revision) bundleRevisions[path.replace(/\.js$/, '.bin')] = revision;
+    });
+  }
   const styleRevisions = {
     'map.css': '{{rev:css/map.css}}',
     'guide.css': '{{rev:css/guide.css}}',
@@ -97,12 +135,9 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
   const sections = document.getElementById('sections');
   const sectionsToggle = document.getElementById('sections-toggle');
   const mast = sections.parentElement;
-  const guideLinks = sections.querySelectorAll('a[data-title]');
   const homeContent = [...view.children];
-  const mapNames = 'data/map-names.js';
   const sheetStyle = 'sheet.css';
   const styleOrder = Object.keys(styleRevisions);
-  const guideDataKeys = { characters: 'races', catalog: 'recipes', 'map-points': 'mapPoints', items: 'items', enemies: 'enemies', quests: 'quests' };
   const scripts = new Map();
   // Keep the link for stylesheet ordering and switching its media on navigation.
   const styles = new Map();
@@ -279,12 +314,8 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
       title: '{{t:maps.ui.title|sq}} | ' + underkeepSiteName,
       styles: ['map.css'],
       load: async url => {
-        const mapReady = Promise.all([loadScript(mapNames), loadScript('map.js')]);
-        await Promise.all([
-          mapReady.then(() => loadMapRoute(url)),
-          loadScript('data/map-puzzles.js'),
-          loadScript('map-art.js', underkeepSharedAssets + 'scripts/map-art.js?v={{rev:scripts/map-art.js}}')
-        ]);
+        const art = sharedScriptRevisions['scripts/map-art.js'] && loadScript('map-art.js');
+        await Promise.all([art, loadMapRoute(url)]);
         Object.assign(window.UNDERKEEP_ATLAS, underkeepMapArt);
       },
       loadRoute: loadMapRoute,
@@ -293,10 +324,7 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
     guide: {
       title: underkeepSiteName,
       styles: ['guide.css', sheetStyle],
-      load: url => {
-        const guideReady = Promise.all([loadScript('guide-details.js'), loadScript('guide.js')]);
-        return Promise.all([loadScript(mapNames), guideReady.then(() => loadGuideSection(url))]);
-      },
+      load: url => Promise.all([loadScript('guide.js'), loadGuideSection(url)]),
       loadRoute: loadGuideSection,
       mount: signal => mountUnderkeepGuide(signal, () => navigate(new URL(location.href), 'guide'), loadGuideSearch)
     }
@@ -323,32 +351,33 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
     return appendResource(script);
   }
 
-  async function loadScriptAsset(file, url) {
+  async function loadScriptAsset(file, prerequisite) {
     const path = 'scripts/' + file;
     const sharedRevision = sharedScriptRevisions[path];
-    if (url || !sharedRevision) {
-      await appendScript(url ?? assetUrl(path));
+    if (!sharedRevision) {
+      // Preview scripts execute immediately, so their dependencies must be ready first.
+      if (prerequisite) await prerequisite;
+      await appendScript(assetUrl(path));
       return;
     }
+    // Shared data scripts only register a factory. Fetch everything together, then initialize in order.
     const sharedUrl = new URL(path + '?v=' + sharedRevision, underkeepSharedAssets);
     const shared = underkeepScriptFactories.has(path) ? undefined : appendScript(sharedUrl);
-    const dataPath = path.replace(/\.js$/, '.json');
-    if (!bundleRevisions[dataPath]) {
-      await shared;
-      underkeepScriptFactories.get(path)?.([]);
-      return;
-    }
-    const [response] = await Promise.all([fetch(assetUrl(dataPath)), shared]);
-    if (!response.ok) throw new Error('Unable to load ' + response.url);
-    const translations = unpackUnderkeepTranslations(await response.json());
+    const dataPath = path.replace(/\.js$/, '.bin');
+    const localized = bundleRevisions[dataPath] && readUnderkeepPack(assetUrl(dataPath));
+    const [data] = await Promise.all([localized, shared, prerequisite]);
     const initialize = underkeepScriptFactories.get(path);
-    if (!initialize) throw new Error('Unable to initialize ' + sharedUrl);
-    initialize(translations);
+    if (localized && !initialize) throw new Error('Unable to initialize ' + sharedUrl);
+    initialize?.(unpackUnderkeepTranslations(data?.translations ?? data ?? []));
+    if (data?.template) templates.set(file.slice(0, -3), parseTemplate(data.template));
   }
 
-  function loadScript(file, url) {
+  function loadScript(file, prerequisite) {
+    // A completed script needs no promise or loading indicator on subsequent navigation.
     if (!scripts.has(file)) {
-      scripts.set(file, loadScriptAsset(file, url).catch(error => {
+      scripts.set(file, loadScriptAsset(file, prerequisite).then(() => {
+        scripts.set(file, null);
+      }, error => {
         scripts.delete(file);
         throw error;
       }));
@@ -372,17 +401,27 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
     return styles.get(file).ready;
   }
 
-  function loadTemplate(page) {
+  function parseTemplate(html) {
+    const template = document.createElement('template');
+    template.innerHTML = html;
+    for (const image of template.content.querySelectorAll('img[src]')) {
+      image.src = new URL(image.getAttribute('src'), bundle);
+    }
+    return template.content;
+  }
+
+  async function loadTemplate(page) {
+    const file = 'views/' + page + '.html';
+    if (!bundleRevisions[file]) {
+      // The minified map and guide carry their HTML in the same pack as the UI text.
+      await loadScript(page + '.js');
+      return templates.get(page);
+    }
     if (!templates.has(page)) {
-      const url = assetUrl('views/' + page + '.html');
+      const url = assetUrl(file);
       const loading = fetch(url).then(async response => {
         if (!response.ok) throw new Error('Unable to load ' + url);
-        const template = document.createElement('template');
-        template.innerHTML = await response.text();
-        for (const image of template.content.querySelectorAll('img[src]')) {
-          image.src = new URL(image.getAttribute('src'), bundle);
-        }
-        return template.content;
+        return parseTemplate(await response.text());
       }).catch(error => {
         templates.delete(page);
         throw error;
@@ -394,12 +433,13 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
 
   function loadMapRoute(url) {
     const id = underkeepMapId(url.hash);
-    if (!underkeepMaps.has(id)) return loadScript('data/maps/' + id + '.js');
+    return loadScript('data/maps/' + id + '.js', loadScript('map.js'));
   }
 
   function loadGuideParts(...parts) {
-    const missing = parts.filter(part => part && !Object.hasOwn(guideDetails.data, guideDataKeys[part]));
-    if (missing.length) return Promise.all(missing.map(part => loadScript('data/guide/' + part + '.js')));
+    const details = loadScript('guide-details.js');
+    const loading = parts.filter(Boolean).map(part => loadScript('data/guide/' + part + '.js', details));
+    if (loading.some(Boolean)) return Promise.all(loading);
   }
 
   function loadGuideSection(url) {
@@ -431,7 +471,7 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
 
   async function loadMapDetails(signal, group) {
     await Promise.all([
-      loadScript('guide-details.js').then(() => loadGuideParts('catalog', 'map-points', 'items', 'enemies', group === 'quests' && 'quests')),
+      loadGuideParts('catalog', 'map-points', 'items', 'enemies', group === 'quests' && 'quests'),
       loadStyle(sheetStyle)
     ]);
     if (!signal.aborted) styles.get(sheetStyle).link.media = 'all';
@@ -443,7 +483,7 @@ function underkeepXpText(text, formatText = underkeepCoordinateText) {
       if (page === name) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
-    for (const link of guideLinks) {
+    for (const link of guideNav) {
       link.href = (page === 'guide' ? '' : '?view=guide') + link.hash;
       link.removeAttribute('aria-current');
     }

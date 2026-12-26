@@ -2,11 +2,6 @@
 
 const underkeepMaps = new Map();
 
-function underkeepMapId(hash) {
-  const id = hash.slice(1).split('@', 1)[0];
-  return Object.hasOwn(underkeepMapNames, id) ? id : 'Starting_forest';
-}
-
 function registerUnderkeepMap({ objects, markers, ...map }) {
   const sharedObjects = window.UNDERKEEP_ATLAS.objects;
   const points = markers.map(({ key, detail, detailOrder, itemLinks, ...placement }) => {
@@ -399,7 +394,6 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     const [x, y, width, height] = puzzle.areas[0];
     selected = { xy: [x + (width - 1) / 2, y + (height - 1) / 2], puzzle };
     setDrawer('details', focus);
-    selectGraphic();
     renderSelection();
   }
 
@@ -460,8 +454,6 @@ function mountUnderkeepAtlas(signal, loadDetails) {
         if (point.type === 'location') drawPlaceName(point, labels);
       }
     }
-    clearHover();
-    selectGraphic();
   }
 
   function clearHover() {
@@ -788,6 +780,8 @@ function mountUnderkeepAtlas(signal, loadDetails) {
   }
 
   function renderSelection() {
+    clearHover();
+    selectGraphic();
     const container = byId('selection');
     const heading = byId('details-title');
     container.replaceChildren();
@@ -882,11 +876,11 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     if (point && !active.has(point.type)) {
       active.add(point.type);
       renderFilters();
+      renderMarkers();
     }
     const [x, y] = selected.xy;
     byId('coords').textContent = underkeepCoordinates([x, y]);
     if (center) centerView(x, y);
-    renderMarkers();
     renderSelection();
   }
 
@@ -1134,7 +1128,6 @@ function mountUnderkeepAtlas(signal, loadDetails) {
     } else if (!moved) {
       setDrawer(null);
       selected = null;
-      renderMarkers();
       renderSelection();
     }
   });

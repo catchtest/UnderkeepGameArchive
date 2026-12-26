@@ -1,18 +1,10 @@
 import { parse } from 'acorn';
+import { applyEdits, visit } from './script-ast.mjs';
 
 const reference = /\{\{t:([\w.-]+)(?:\|(\w+))?\}\}/g;
 const markerPrefix = '__underkeepIntl';
 const marker = /__underkeepIntl(\d+)__/g;
 export const localeValuesBinding = 'underkeepLocaleValues';
-
-function replaceNodes(node, replace, parent) {
-  const text = replace(node, parent);
-  if (text !== undefined) return [{ start: node.start, end: node.end, text }];
-  return Object.values(node).flatMap(value => {
-    if (Array.isArray(value)) return value.flatMap(child => child?.type ? replaceNodes(child, replace, node) : []);
-    return value?.type ? replaceNodes(value, replace, node) : [];
-  });
-}
 
 function pack(messages) {
   const unique = [];
@@ -69,9 +61,9 @@ export function separateTranslations(source, path, languages, readMessage) {
     if (expressions.has(referenceKey)) return expressions.get(referenceKey);
 
     const localized = languages.map(language => readMessage(language, key, type));
-    const literals = localized.map(value => JSON.stringify(value));
-    if (literals.every(literal => literal === literals[0])) {
-      const literal = type === 'json' ? '(' + literals[0] + ')' : literals[0];
+    const comparable = type === 'json' ? localized.map(value => JSON.stringify(value)) : localized;
+    if (comparable.every(value => value === comparable[0])) {
+      const literal = type === 'json' ? '(' + comparable[0] + ')' : JSON.stringify(comparable[0]);
       expressions.set(referenceKey, literal);
       return literal;
     }
@@ -102,8 +94,7 @@ export function separateTranslations(source, path, languages, readMessage) {
     return parts.length === 1 ? parts[0] : '(' + parts.join('+') + ')';
   }
 
-  const tree = parse(template, { ecmaVersion: 'latest' });
-  const edits = replaceNodes(tree, (node, parent) => {
+  function replacement(node, parent) {
     if (node.type === 'Identifier' && node.name.startsWith(markerPrefix)) {
       return expression(node.name);
     }
@@ -117,17 +108,16 @@ export function separateTranslations(source, path, languages, readMessage) {
     if (text === undefined) return;
     if (parent?.key === node && !parent.computed) return '[' + text + ']';
     return text;
+  }
+
+  const tree = parse(template, { ecmaVersion: 'latest' });
+  const edits = [];
+  visit(tree, (node, parent) => {
+    const text = replacement(node, parent);
+    if (text !== undefined) edits.push({ start: node.start, end: node.end, text });
   });
   if (replaced !== references.length) throw new Error('Unsupported translation reference in ' + path);
-
-  const parts = [];
-  let cursor = 0;
-  for (const { start, end, text } of edits.sort((a, b) => a.start - b.start)) {
-    parts.push(template.slice(cursor, start), text);
-    cursor = end;
-  }
-  parts.push(template.slice(cursor));
-  return { script: parts.join(''), translations: slots.size ? translations.map(pack) : undefined };
+  return { script: applyEdits(template, edits), translations: slots.size ? translations.map(pack) : undefined };
 }
 
 export function scriptFactory(script, path, bindings = []) {

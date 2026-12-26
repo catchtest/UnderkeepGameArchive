@@ -1,5 +1,6 @@
 import { brotliCompressSync, constants, gzipSync } from 'node:zlib';
 import { parse, version } from 'acorn';
+import { applyEdits, visit } from './script-ast.mjs';
 
 export { version as parserVersion };
 
@@ -10,19 +11,6 @@ const isDirective = node => node.type === 'ExpressionStatement' && node.directiv
 const brotliOptions = { params: { [constants.BROTLI_PARAM_QUALITY]: 5 } };
 const minRepeats = [2, 5, 10, 20];
 const maxTransferGrowth = 1.01;
-
-function visit(node, callback, parent, grandparent) {
-  callback(node, parent, grandparent);
-  for (const value of Object.values(node)) {
-    if (Array.isArray(value)) {
-      for (const child of value) {
-        if (child?.type) visit(child, callback, node, parent);
-      }
-    } else if (value?.type) {
-      visit(value, callback, node, parent);
-    }
-  }
-}
 
 function* aliases(identifiers) {
   function* names(prefix, length) {
@@ -103,17 +91,6 @@ function functionBody(call) {
   if (call?.type !== 'CallExpression') return;
   const { callee } = call;
   if (callee.type === 'ArrowFunctionExpression' || callee.type === 'FunctionExpression') return callee.body;
-}
-
-function applyEdits(code, edits) {
-  edits.sort((a, b) => a.start - b.start || a.end - b.end);
-  const output = [];
-  let cursor = 0;
-  for (const { start, end, text } of edits) {
-    output.push(code.slice(cursor, start), text);
-    cursor = end;
-  }
-  return output.join('') + code.slice(cursor);
 }
 
 export function poolStrings(code) {

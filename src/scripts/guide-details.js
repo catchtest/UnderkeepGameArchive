@@ -182,7 +182,7 @@ const guideDetails = (() => {
   }
 
   function placeLabel(mid, id, omitTitle) {
-    const name = underkeepMapNames[mid];
+    const name = guide.mapNames[mid];
     if (Array.isArray(id)) return [name, underkeepCoordinates(id)];
     const [title, xy] = guide.mapPoints[mid][id];
     return [title === omitTitle ? name : name + ' · ' + title, underkeepCoordinates(xy)];
@@ -478,12 +478,44 @@ const guideDetails = (() => {
 
   const resistanceTypes = ['{{t:guide.enemy_void_spider.resist|sq}}', '{{t:guide.enemy_orc.resist|sq}}', '{{t:common.fire|sq}}', '{{t:common.ice|sq}}', '{{t:common.lightning|sq}}', '{{t:common.poison|sq}}', '{{t:common.blood|sq}}'];
 
-  function artImage(src, className, loading = 'eager') {
+  const portraitPacks = new Map();
+  async function fetchPortraits(url) {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error('Unable to load ' + url);
+    return { blob: await response.blob(), urls: new Map() };
+  }
+
+  function portraitPack(file) {
+    if (!portraitPacks.has(file)) {
+      const url = underkeepSharedAssets + file;
+      // Retry a failed batch once, sharing that retry across all of its thumbnails.
+      const loading = fetchPortraits(url).catch(() => fetchPortraits(url)).catch(error => {
+        portraitPacks.delete(file);
+        console.error('Failed to load portraits', file, error);
+      });
+      portraitPacks.set(file, loading);
+    }
+    return portraitPacks.get(file);
+  }
+
+  function artImage([file, start, length], className, defer) {
     const img = node('img', undefined, className);
-    img.loading = loading;
+    img.loading = defer ? 'lazy' : 'eager';
     img.decoding = 'async';
-    img.src = underkeepSharedAssets + src;
-    img.alt = '';
+    async function load() {
+      const pack = await portraitPack(file);
+      if (pack) {
+        // A portrait can appear in many rows and dialogs. Share one URL for the document's lifetime.
+        if (!pack.urls.has(start)) {
+          const image = pack.blob.slice(start, start + length, 'image/webp');
+          pack.urls.set(start, URL.createObjectURL(image));
+        }
+        img.src = pack.urls.get(start);
+      }
+      img.alt = '';
+    }
+    if (defer) defer(img, load);
+    else load();
     return img;
   }
 

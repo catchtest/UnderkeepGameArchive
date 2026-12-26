@@ -108,7 +108,10 @@ body { margin: 0; width: 100vw; overflow-x: clip; }
   color: #c9b694;
 }
 
-body:not([data-page="map"]) { display: flex; flex-direction: column; min-height: 100svh; }
+body:not([data-page="map"]) {
+  display: flex; flex-direction: column; min-height: 100svh;
+  background: #171b19 radial-gradient(ellipse at 15% 15%, #353329 0, transparent 65%) fixed no-repeat;
+}
 body[data-page="map"] .site-footer { display: none; }
 .site-footer {
   display: grid;

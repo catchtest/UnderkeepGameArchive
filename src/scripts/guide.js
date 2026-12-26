@@ -1,14 +1,5 @@
 'use strict';
 
-const guideNav = [...document.querySelectorAll('#sections a[data-title]')];
-const guideSections = Object.fromEntries(guideNav.map(link => [link.hash.slice(1), link.dataset.title]));
-
-function underkeepGuideSection(key) {
-  if (key === 'skills') return 'classes';
-  if (key === 'equipment') return 'items';
-  return Object.hasOwn(guideSections, key) ? key : 'races';
-}
-
 function mountUnderkeepGuide(signal, refresh, prepareSearch) {
   const { data: guide, spriteIcon, route, placeLabel, entryLinks, heading, facts, attributeText, attributeElement,
     itemsById, enemiesById, artImage, inventoryIcon, coinPrice, itemFactRow, itemImmunities, catalogTypes, renderDetail } = guideDetails;
@@ -85,7 +76,7 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
     quests: { placeholder: '{{t:guide.ui.mount-underkeep-guide.placeholder-3|sq}}' }
   };
   const mapId = new URLSearchParams(location.search).get('map');
-  if (Object.hasOwn(underkeepMapNames, mapId)) $('to-map').hash = mapId;
+  if (mapId && isUnderkeepMap(mapId)) $('to-map').hash = mapId;
   let section;
   const article = $('detail');
 
@@ -381,9 +372,30 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
     return slot;
   }
 
+  // Native lazy loading defers decoding, but cannot defer fetching a packed image.
+  const pendingPortraits = new WeakMap();
+  let portraitObserver;
+  function revealPortraits(entries) {
+    for (const { target, isIntersecting } of entries) {
+      const load = pendingPortraits.get(target);
+      if (!isIntersecting || !target.isConnected || !load) continue;
+      portraitObserver.unobserve(target);
+      pendingPortraits.delete(target);
+      load();
+    }
+  }
+  signal.addEventListener('abort', () => portraitObserver?.disconnect(), { once: true });
+
+  function deferPortrait(img, load) {
+    if (typeof IntersectionObserver !== 'function') return load();
+    portraitObserver ??= new IntersectionObserver(revealPortraits, { rootMargin: '600px' });
+    pendingPortraits.set(img, load);
+    portraitObserver.observe(img);
+  }
+
   function enemyThumbnail(record) {
     const frame = node('span', undefined, 'enemy-thumb');
-    frame.append(artImage(record.art, undefined, 'lazy'));
+    frame.append(artImage(record.art, undefined, deferPortrait));
     return frame;
   }
 
@@ -523,6 +535,7 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
     }
     if (sort) entries.sort((a, b) => b.amount - a.amount);
 
+    portraitObserver?.disconnect();
     const grid = node('div', undefined, 'item-grid catalog-grid');
     for (const { record, label } of entries) {
       const tile = linkTo(section, record, 'item-tile');
@@ -697,6 +710,7 @@ function mountUnderkeepGuide(signal, refresh, prepareSearch) {
       else a.removeAttribute('aria-current');
     });
     if (changed) {
+      portraitObserver?.disconnect();
       article.removeAttribute('aria-busy');
       revealCurrentLink($('sections'));
       if (section === 'traits') {
