@@ -1,2 +1,4 @@
 /dist/
 /node_modules/
+/UnderkeepGameArchiveBuilder/.build-cache/
+/UnderkeepGameArchiveBuilder/**/__pycache__/

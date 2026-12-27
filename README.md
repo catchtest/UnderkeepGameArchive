@@ -31,6 +31,20 @@ node tools/build.mjs --serve
 
 繁中、簡中與日文各使用一個標題字型。若標題、圖鑑名稱或地圖地名的用字變動，建置會提示重建字型。安裝 `tools/font-requirements.txt` 中的 Python 套件，將 Google Fonts 的 Noto Serif TC、SC、JP 原始可變字型 TTF 放在同一個目錄，再執行 `python tools/prepare_fonts.py --cjk-only <TTF目錄>`。
 
+### 使用共用建置工具
+
+也可從專案根目錄使用 [UnderkeepGameArchiveBuilder](UnderkeepGameArchiveBuilder/) 的共用入口。需要 Python 3.11 以上和 Node.js 22 以上。預設和 GitHub Pages 一樣產生壓縮版，首次使用先在根目錄執行 `npm ci`。原本的 Node.js 指令、`preview.bat` 和自動發布方式均可繼續使用。
+
+```powershell
+.\UnderkeepGameArchiveBuilder\建置網站.cmd
+.\UnderkeepGameArchiveBuilder\建置網站.cmd --test-only
+.\UnderkeepGameArchiveBuilder\開啟網站.cmd
+```
+
+共用入口會比對來源和現有輸出，未變更時直接沿用。預設寫入同一個 `dist/`。要並存一般版，可用 `--plain --output D:\Temp\UnderkeepPlain` 指定儲存庫外的空目錄。驗證該版本時也要指定相同的 `--output`。切換版本時，舊版專用檔案會一起移到 Windows 資源回收桶，這個操作需要 `pywin32`。
+
+`--test-only` 只檢查既有網站並執行單元測試。加上 `--static-only` 只核對檔案與連結。加上 `--browser` 可用 Python Playwright 及 Edge、Chrome 或 Playwright Chromium 在本機模擬正式網址路徑，檢查語系、地圖、圖鑑及共用快取。共用預覽會開啟已建置的網站，`preview.bat` 則從原始碼在記憶體產生預覽。
+
 ## 民間翻譯來源
 
 - **繁體中文**　[bbfox0703](https://steamcommunity.com/id/comidiot/recommended/2411200) 的非官方繁體中文翻譯。

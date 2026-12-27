@@ -1,0 +1,15 @@
+schema = 1
+
+[site]
+name = "dist"
+title = "Underkeep 遊戲圖鑑"
+port = 8004
+base_url = "https://catchtest.github.io/UnderkeepGameArchive/"
+index_marker = '<meta name="underkeep-version"'
+
+[locales]
+default = "en"
+available = ["cs", "de", "en", "es", "fr", "ja", "pl", "ru", "zh-TW", "zh-CN"]
+
+[plugin]
+minify = true

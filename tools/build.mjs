@@ -13,10 +13,20 @@ const source = join(root, 'src');
 const output = join(root, 'dist');
 const { values } = parseArgs({ options: {
   'default-locale': { type: 'string', default: 'en' },
+  // The Builder reads the rendered files from stdout. This directory is read-only.
+  archive: { type: 'string' },
+  reuse: { type: 'boolean' },
   minify: { type: 'boolean' },
   serve: { type: 'boolean' },
   open: { type: 'boolean' }
 } });
+const archive = values.archive !== undefined;
+if (archive && (!values.archive || values.serve || values.open)) throw new Error('Invalid archive options');
+if (values.reuse && !archive) throw new Error('Reuse requires an archive');
+const reuse = values.reuse ? JSON.parse((await import('node:fs')).readFileSync(0, 'utf8')) : null;
+const changedMessages = new Set();
+const changedLocales = new Set(reuse?.changes.map(path => path.split('/')[1]));
+const localEdit = reuse?.pages && reuse.changes.every(path => path.startsWith('locales/'));
 const defaultLocale = values['default-locale'];
 const localeRoot = join(root, 'locales');
 const publicRoot = 'https://catchtest.github.io/UnderkeepGameArchive/';
@@ -71,7 +81,7 @@ async function readTree(directory, encoding) {
   return new Map(files);
 }
 
-async function compile(file, text) {
+async function compile(file, text, pending) {
   if (!esbuild) return Buffer.from(text);
   const loader = extname(file).slice(1);
   if (loader !== 'css' && loader !== 'js') return Buffer.from(text);
@@ -82,7 +92,7 @@ async function compile(file, text) {
   const input = digest(JSON.stringify([esbuild.version, options, signature, text]));
   const cached = previousCompiles[file];
   if (Array.isArray(cached) && cached[0] === input) {
-    const content = await readIfPresent(join(output, file));
+    const content = await readIfPresent(join(values.archive ?? output, file));
     if (content && digest(content) === cached[1]) {
       nextCompiles.set(file, cached);
       verifiedOutputs.add(file);
@@ -90,9 +100,13 @@ async function compile(file, text) {
     }
   }
   const { code } = await esbuild.transform(text, options);
+  compiled++;
+  if (pending && loader === 'js') {
+    pending.push({ file, input, code });
+    return;
+  }
   const content = Buffer.from(loader === 'js' ? stringOptimizer.poolStrings(code) : code);
   nextCompiles.set(file, [input, digest(content)]);
-  compiled++;
   return content;
 }
 
@@ -126,12 +140,23 @@ for (const [face] of headingCSS.matchAll(/@font-face\s*\{[^}]+\}/g)) {
 
 async function readLocale(code) {
   if (Intl.getCanonicalLocales(code)[0] !== code) throw new Error('Use the canonical locale code for ' + code);
+  if (localEdit && !changedLocales.has(code)) {
+    return { code, messages: new Map(Object.entries(reuse.pages[code])) };
+  }
   const path = join(localeRoot, code);
   const messages = new Map();
   const filenames = (await readdir(path)).filter(name => name.endsWith('.json')).sort();
   const catalogs = await mapBatches(filenames, async file => [file, await readFile(join(path, file), 'utf8')]);
+  // These exact catalogues already passed the duplicate and type checks.
+  if (reuse && !changedLocales.has(code)) {
+    const tables = catalogs.map(([, text]) => JSON.parse(text));
+    const get = key => tables.find(table => Object.hasOwn(table, key))?.[key];
+    return { code, messages: { get, has: key => get(key) !== undefined } };
+  }
   for (const [file, catalog] of catalogs) {
+    const changed = reuse?.changes.includes('locales/' + code + '/' + file);
     for (const [key, message] of Object.entries(JSON.parse(catalog))) {
+      if (changed) changedMessages.add(key);
       if (messages.has(key)) throw new Error(`Duplicate ${code} key ${key} in ${file}`);
       if (typeof message !== 'string') throw new Error(`Expected ${code} text for ${key} in ${file}`);
       messages.set(key, message);
@@ -141,9 +166,16 @@ async function readLocale(code) {
 }
 
 const cjkFonts = { 'zh-TW': 'noto-serif-tc.woff2', 'zh-CN': 'noto-serif-sc.woff2', ja: 'noto-serif-jp.woff2' };
-const messagesByCode = new Map(locales.map(({ code, messages }) => [code, messages]));
-const headings = await readHeadingCharacters([...messagesByCode.keys()], messagesByCode, sourceByPath);
-for (const { code } of locales) {
+const languageOrder = code => code === 'zh-TW' ? 1 : code === 'zh-CN' ? 2 : 0;
+locales.sort((a, b) => languageOrder(a.code) - languageOrder(b.code));
+const edited = locales.filter(locale => changedLocales.has(locale.code));
+const active = localEdit ? edited : locales;
+// CSS and the site bootstrap cannot affect heading characters. A changed index
+// template can affect every language, even when catalogue files did not change.
+const checkFonts = reuse && !reuse.changes.includes('src/index.html') ? edited : active;
+const messagesByCode = new Map(checkFonts.map(({ code, messages }) => [code, messages]));
+const headings = checkFonts.length && await readHeadingCharacters([...messagesByCode.keys()], messagesByCode, sourceByPath);
+for (const { code } of checkFonts) {
   const filename = cjkFonts[code] ?? 'noto-serif.woff2';
   const characters = fontCharacters.get(filename);
   if (!characters) throw new Error('Missing heading font rule for ' + filename);
@@ -156,14 +188,19 @@ for (const { code } of locales) {
 }
 const rootLocale = locales.find(locale => locale.code === defaultLocale);
 if (!rootLocale) throw new Error('Unknown default locale: ' + defaultLocale);
-const languageOrder = code => code === 'zh-TW' ? 1 : code === 'zh-CN' ? 2 : 0;
-locales.sort((a, b) => languageOrder(a.code) - languageOrder(b.code));
 const alternateLinks = [...locales.map(({ code }) =>
   `<link rel="alternate" hreflang="${code}" href="${publicRoot}${code}/">`),
   `<link rel="alternate" hreflang="x-default" href="${publicRoot}">`].join('\n');
 
 const files = new Map();
 const assetRevisions = new Map();
+// Independent plain builds can carry forward entire unaffected languages.
+if (localEdit) {
+  const kept = new Set(locales.filter(locale => !changedLocales.has(locale.code)).map(locale => locale.code));
+  for (const [path, revision] of Object.entries(reuse.revisions)) {
+    if (kept.has(path.split('/')[0])) assetRevisions.set(path, revision);
+  }
+}
 const webPath = path => path.split(sep).join('/');
 function addCachedAsset(file, content) {
   files.set(file, content);
@@ -466,13 +503,54 @@ function separateScript(template, path) {
   });
 }
 
+// The Builder has checked the previous output and limited the changed sources.
+// A changed chart also invalidates the revision URLs embedded in its view.
+// Bundled HTML shares its script's translation pack, so check both templates.
+function unchanged(template) {
+  if (!template || template.includes('{{site:footer-credit}}')) return false;
+  for (const [, name] of template.matchAll(/\{\{rev:([\w./-]+)\}\}/g)) {
+    if (!assetRevisions.has(name) || assetRevisions.get(name) !== reuse.revisions[name]) return false;
+  }
+  if (!edited.length) return true;
+  for (const [, key] of template.matchAll(/\{\{t:([\w.-]+)/g)) {
+    if (changedMessages.has(key) || edited.some(locale => !locale.messages.has(key))) return false;
+  }
+  return true;
+}
+
+function keepAsset(name) {
+  const revision = reuse.revisions[name];
+  if (!revision) throw new Error('Missing cached asset ' + name);
+  assetRevisions.set(name, revision);
+  const file = join(...name.split('/'));
+  if (previousCompiles[file]) nextCompiles.set(file, previousCompiles[file]);
+}
+
+const localizedPaths = [];
 for (const [relativePath, text] of sourceByPath) {
   const path = webPath(relativePath);
+  const bundled = esbuild && extname(path) === '.js' && !sharedTemplates.has(path);
+  const view = bundledViews.get(path);
+  const localized = !sharedTemplates.has(path) && extname(path) !== '.svg' && !bundled;
+  if (localized) localizedPaths.push(path);
+  if (bundled) sharedScripts.push(path);
+  if (reuse && !localEdit && !reuse.changes.includes('src/' + path) && unchanged(text)
+      && (!view || unchanged(view.html)) && (relativePath !== mapScript || !mapArt || unchanged(mapArt))
+      && (!text.includes('{{site:flowchart-frame}}') || unchanged(flowchartFrame))) {
+    if (!localized && extname(path) !== '.svg') keepAsset(path);
+    if (!sharedTemplates.has(path)) {
+      for (const { code } of locales) {
+        const name = code + '/' + (bundled ? translationPath(path) : path);
+        if (!bundled || reuse.revisions[name]) keepAsset(name);
+      }
+    }
+    continue;
+  }
   if (sharedTemplates.has(path)) {
     if (text.includes('{{t:')) throw new Error('Shared asset contains a translation: ' + relativePath);
     sharedAssets.push([relativePath, render(text, relativePath, rootLocale, '', '')]);
   } else if (extname(relativePath) === '.svg') {
-    for (const locale of locales) {
+    for (const locale of active) {
       const file = join(locale.code, relativePath);
       addCachedAsset(file, Buffer.from(render(text.replace('{{site:flowchart-frame}}', () => flowchartFrame), relativePath, locale, '')));
     }
@@ -481,13 +559,11 @@ for (const [relativePath, text] of sourceByPath) {
       ? text.replace(/"english":"(?:[^"\\]|\\.)*",/g, '')
         .replace(/"(images\/[\w./-]+\.webp)"/g, (_, asset) => `"${asset}?v={{rev:${asset}}}"`)
       : text;
-    if (esbuild && extname(path) === '.js') {
+    if (bundled) {
       const { script, translations } = separateScript(template, path);
       const body = relativePath === mapScript ? script + '\n' + mapArt : script;
       const shared = scriptLocalizer.scriptFactory(body, path, scriptBindings[path]);
       sharedAssets.push([relativePath, render(shared, relativePath, rootLocale, '', '')]);
-      sharedScripts.push(path);
-      const view = bundledViews.get(path);
       if (view || translations) locales.forEach((locale, index) => {
         const data = translations?.[index] ?? [];
         const payload = view ? { template: render(view.html, view.file, locale, ''), translations: data } : data;
@@ -500,19 +576,31 @@ for (const [relativePath, text] of sourceByPath) {
 }
 
 // Fingerprint the compiled bytes before generating the references to them.
-const localizedAssets = locales.flatMap(locale => localizedTemplates.map(([file, text]) =>
+const localizedAssets = active.flatMap(locale => localizedTemplates.map(([file, text]) =>
   [join(locale.code, file), render(text, file, locale, '')]));
+const pending = archive && esbuild ? [] : null;
 await Promise.all([
   mapBatches([...sharedAssets, ...localizedAssets], async ([file, text]) => {
-    addCachedAsset(file, await compile(file, text));
+    const content = await compile(file, text, pending);
+    if (content) addCachedAsset(file, content);
   }),
   mapBatches(localizedPacks, async ([file, json]) => {
     // Leave HTTP content encoding to the host. These packs contain gzip-compressed JSON.
     addCachedAsset(file, await compress(json, { level: 9 }));
   })
 ]);
+if (pending?.length) {
+  const scripts = pending.map(item => item.code);
+  // Starting worker threads for a small incremental build costs more than it saves.
+  const results = scripts.length < 8 ? scripts.map(stringOptimizer.poolStrings)
+    : await (await import('./parallel-strings.mjs')).optimize(scripts);
+  pending.forEach(({ file, input }, index) => {
+    const content = Buffer.from(results[index]);
+    nextCompiles.set(file, [input, digest(content)]);
+    addCachedAsset(file, content);
+  });
+}
 
-const localizedPaths = localizedTemplates.map(([file]) => webPath(file));
 let siteTranslations;
 if (esbuild) {
   // Each index only stores the pack hashes in the same order as this shared manifest.
@@ -532,6 +620,9 @@ if (esbuild) {
   addCachedAsset(siteScript, await compile(siteScript, shared));
 }
 
+// Plain pages can share a language menu even when the other locale's scripts
+// are untouched. Remember just the strings the HTML renderer actually reads.
+const pages = archive && !esbuild ? Object.create(null) : null;
 function indexFor(locale, directory, script, config) {
   const revision = assetRevisions.get(script);
   const src = posix.relative(directory, script) + '?v=' + revision;
@@ -540,7 +631,16 @@ function indexFor(locale, directory, script, config) {
       JSON.stringify(config).replaceAll('<', '\\u003c') + '</script>\n'
     : '';
   const bootstrap = settings + '<script defer src="' + src + '"></script>';
-  const page = render(indexTemplate, 'index.html', locale, languageMenu(locale, directory), directory);
+  const menu = languageMenu(locale, directory);
+  if (pages) {
+    const { code, messages } = locale;
+    const used = pages[code] ??= Object.create(null);
+    const get = key => (used[key] = messages.get(key));
+    get('site.language-name');
+    get('site.language-switcher');
+    locale = { code, messages: { get, has: key => get(key) !== undefined } };
+  }
+  const page = render(indexTemplate, 'index.html', locale, menu, directory);
   return Buffer.from(page.replace('{{site:bootstrap}}', () => bootstrap));
 }
 
@@ -554,7 +654,7 @@ await Promise.all(locales.map(async (locale, index) => {
     translations: siteTranslations?.[index]
   };
   const scriptPath = esbuild ? sitePath : locale.code + '/' + sitePath;
-  if (!esbuild) {
+  if (!esbuild && (!localEdit || changedLocales.has(locale.code))) {
     const script = render(bundleTemplate, siteScript, locale, '')
       .replace('{{site:config}}', () => JSON.stringify(config))
       .replace('{{site:root-path}}', '../../')
@@ -573,7 +673,7 @@ if (values.serve) {
   const { servePreview } = await import('./preview.mjs');
   servePreview(new Map([...files].map(([file, content]) => [webPath(file), content])), values.open);
 } else {
-  await writeOutput();
+  if (!archive) await writeOutput();
   if (esbuild) {
     const manifest = revisionTable(nextCompiles);
     if (manifest !== cacheSource) {
@@ -582,10 +682,18 @@ if (values.serve) {
       await writeFile(temporary, manifest);
       await rename(temporary, compileCache);
     }
-    console.log(`Compiled ${compiled} JS/CSS files, reused ${verifiedOutputs.size} matching outputs.`);
+    if (!archive) console.log(`Compiled ${compiled} JS/CSS files, reused ${verifiedOutputs.size} matching outputs.`);
   }
-  const elapsed = ((performance.now() - start) / 1000).toFixed(1);
-  console.log(`Built ${locales.map(locale => locale.code).join(', ')} in dist/ (${files.size} files, ${elapsed}s).`);
+  if (archive) {
+    // A manifest with [relative path, byte length] pairs, followed by the buffers
+    // in that order. Python validates the complete result before publication.
+    const entries = Array.from(files, ([name, bytes]) => [webPath(name), bytes.length]);
+    process.stdout.write(JSON.stringify({ entries, pages }) + '\n');
+    process.stdout.write(Buffer.concat([...files.values()]));
+  } else {
+    const elapsed = ((performance.now() - start) / 1000).toFixed(1);
+    console.log(`Built ${locales.map(locale => locale.code).join(', ')} in dist/ (${files.size} files, ${elapsed}s).`);
+  }
 }
 
 async function writeOutput() {
