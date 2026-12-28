@@ -42,11 +42,12 @@ def destination(ctx):
 def sources(ctx, tracker, node, options):
     repo = ctx.root.parent
     files = {}
-    for name in ('src', 'locales', 'images', 'fonts', 'tools', ctx.root.name + '/builder/game'):
+    tools = ctx.root.name + '/builder/tools'
+    for name in ('src', 'locales', 'images', 'fonts', tools, ctx.root.name + '/builder/game'):
         folder = repo / name
         skip = {'__pycache__'} if name.endswith('/game') else ()
         for rel, path in scan_tree(folder, strict=True, skip=skip)[1].items():
-            if name != 'tools' or rel.endswith('.mjs'):
+            if name != tools or rel.endswith('.mjs'):
                 files[f'{name}/{rel}'] = path
     for name in ('archive.toml', 'builder/archive.py', 'builder/core/VERSION'):
         files[name] = ctx.root / name
@@ -211,7 +212,7 @@ def build_plan(ctx):
 
     def render():
         nonlocal pages
-        args = [node, 'tools/build.mjs', '--archive', output, '--default-locale', locale]
+        args = [node, str(ctx.root / 'builder/tools/build.mjs'), '--archive', output, '--default-locale', locale]
         if minify:
             args.append('--minify')
         request = None

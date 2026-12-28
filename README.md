@@ -18,7 +18,7 @@
 在 Windows 雙擊 [preview.bat](https://github.com/catchtest/UnderkeepGameArchive/blob/main/preview.bat)，預覽就緒後會自動開啟瀏覽器。也可以在專案目錄執行下列指令，再開啟 [127.0.0.1:8004](http://127.0.0.1:8004/)。預覽需要 Node.js 22 以上版本。
 
 ```sh
-node tools/build.mjs --serve
+node UnderkeepGameArchiveBuilder/builder/tools/build.mjs --serve
 ```
 
 按 `Ctrl+C` 結束預覽。從根網址進入時，網站會優先使用先前在頁尾選擇的語系，其次依瀏覽器的語言順序選用支援的版本，找不到時顯示英文。也可以直接前往 `/zh-TW/`、`/ja/` 或 `/zh-CN/` 開啟指定語系。
@@ -27,9 +27,9 @@ node tools/build.mjs --serve
 
 ## 建置與語系
 
-發佈用的靜態檔案輸出至 `dist/`。執行 `node tools/build.mjs` 可產生一般版本。若要產生與 GitHub Pages 相同的壓縮版本，先執行 `npm ci`，再執行 `node tools/build.mjs --minify`。
+發佈用的靜態檔案輸出至 `dist/`。執行 `node UnderkeepGameArchiveBuilder/builder/tools/build.mjs` 可產生一般版本。若要產生與 GitHub Pages 相同的壓縮版本，先執行 `npm ci`，再執行 `node UnderkeepGameArchiveBuilder/builder/tools/build.mjs --minify`。
 
-繁中、簡中與日文各使用一個標題字型。若標題、圖鑑名稱或地圖地名的用字變動，建置會提示重建字型。安裝 `tools/font-requirements.txt` 中的 Python 套件，將 Google Fonts 的 Noto Serif TC、SC、JP 原始可變字型 TTF 放在同一個目錄，再執行 `python tools/prepare_fonts.py --cjk-only <TTF目錄>`。
+繁中、簡中與日文各使用一個標題字型。若標題、圖鑑名稱或地圖地名的用字變動，建置會提示重建字型。安裝 `UnderkeepGameArchiveBuilder/builder/tools/font-requirements.txt` 中的 Python 套件，將 Google Fonts 的 Noto Serif TC、SC、JP 原始可變字型 TTF 放在同一個目錄，再執行 `python UnderkeepGameArchiveBuilder/builder/tools/prepare_fonts.py --cjk-only <TTF目錄>`。
 
 ### 使用共用建置工具
 

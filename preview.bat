@@ -8,7 +8,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-node "%~dp0tools\build.mjs" --serve --open
+node "%~dp0UnderkeepGameArchiveBuilder\builder\tools\build.mjs" --serve --open
 if errorlevel 1 (
     pause
     exit /b 1

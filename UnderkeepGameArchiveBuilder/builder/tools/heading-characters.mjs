@@ -3,7 +3,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createContext, runInContext } from 'node:vm';
 
-const root = fileURLToPath(new URL('../', import.meta.url));
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const source = join(root, 'src');
 const cjkLocales = ['zh-TW', 'zh-CN', 'ja'];
 const token = /\{\{t:([\w.-]+)(?:\|\w+)?\}\}/g;

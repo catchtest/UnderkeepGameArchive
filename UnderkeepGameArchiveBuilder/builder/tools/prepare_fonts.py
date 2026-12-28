@@ -13,7 +13,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 
 
 def western_characters():
@@ -61,7 +61,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     directory = args.directory
     rendered = json.loads(subprocess.check_output(
-        ['node', 'tools/heading-characters.mjs'], cwd=ROOT, encoding='utf-8'))
+        ['node', str(Path(__file__).with_name('heading-characters.mjs'))], cwd=ROOT, encoding='utf-8'))
     with TemporaryDirectory() as temp:
         output = Path(temp)
         if args.cjk_only:

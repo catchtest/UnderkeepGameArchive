@@ -8,7 +8,7 @@ import { readHeadingCharacters } from './heading-characters.mjs';
 
 const start = performance.now();
 const BATCH_SIZE = 32;
-const root = fileURLToPath(new URL('../', import.meta.url));
+const root = fileURLToPath(new URL('../../../', import.meta.url));
 const source = join(root, 'src');
 const output = join(root, 'dist');
 const { values } = parseArgs({ options: {
@@ -183,7 +183,7 @@ for (const { code } of checkFonts) {
   const missing = [...required].filter(char => !characters.has(char));
   const unused = cjkFonts[code] ? [...characters].filter(char => !required.has(char)) : [];
   if (missing.length || unused.length) {
-    throw new Error(`Regenerate ${filename} for ${code} with tools/prepare_fonts.py (missing: ${missing.join('')}, unused: ${unused.join('')})`);
+    throw new Error(`Regenerate ${filename} for ${code} with UnderkeepGameArchiveBuilder/builder/tools/prepare_fonts.py (missing: ${missing.join('')}, unused: ${unused.join('')})`);
   }
 }
 const rootLocale = locales.find(locale => locale.code === defaultLocale);

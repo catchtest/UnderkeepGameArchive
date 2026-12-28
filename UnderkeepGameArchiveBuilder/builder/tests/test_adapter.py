@@ -44,14 +44,14 @@ class AdapterTests(unittest.TestCase):
                 game.unpack(json.dumps(dict(entries=rows)).encode() + b'\nx')
 
     def test_template_reuse_requires_matching_layout_and_options(self):
-        files = {'locales/en/site.json': 'a', 'src/index.html': 'b', 'tools/build.mjs': 'c'}
+        files = {'locales/en/site.json': 'a', 'src/index.html': 'b', 'UnderkeepGameArchiveBuilder/builder/tools/build.mjs': 'c'}
         inputs = dict(options={'minify': True}, files=files)
         previous = dict(inputs=inputs)
         for name in ('locales/en/site.json', 'src/index.html'):
             changed = dict(inputs, files={**files, name: 'modified'})
             self.assertEqual(game.reusable_changes(previous, changed), [name])
         for changed in (dict(inputs, options={'minify': False}),
-                        dict(inputs, files={**files, 'tools/build.mjs': 'modified'}),
+                        dict(inputs, files={**files, 'UnderkeepGameArchiveBuilder/builder/tools/build.mjs': 'modified'}),
                         dict(inputs, files={**files, 'locales/en/new.json': 'added'}),
                         dict(inputs, files={})):
             self.assertIsNone(game.reusable_changes(previous, changed))
