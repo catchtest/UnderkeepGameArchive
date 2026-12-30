@@ -2,6 +2,8 @@
 import atexit
 from collections import Counter, defaultdict
 from contextlib import contextmanager
+from datetime import datetime
+from hashlib import sha256
 import json
 import os
 from pathlib import Path
@@ -14,6 +16,7 @@ from urllib.parse import unquote
 
 _CHANNEL = 'ARCHIVE_METRICS_DIR'
 _EXPLAIN = 'ARCHIVE_EXPLAIN'
+_HISTORY_LIMIT = 30
 _enabled = _CHANNEL in os.environ
 _lock = Lock()
 _seconds = Counter()
@@ -125,14 +128,19 @@ _MEDIA = {'.webp', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.webm', '.mp4', '.m
 _NAME = re.compile(r'[\w.@+-]+')
 
 
-def _duplicates(root, sizes):
-    from .cache import hash_inventory
-    by_size = Counter(sizes.values())
-    checksums = hash_inventory({name: root / name for name, size in sizes.items()
-                                if size and by_size[size] > 1})
+def _output_hash(checksums):
+    """Hash sorted relative paths and their fixed-width binary SHA-256 digests."""
+    result = sha256()
+    for name in sorted(checksums):
+        result.update(name.encode('utf8') + b'\0' + bytes.fromhex(checksums[name]))
+    return result.hexdigest()
+
+
+def _duplicates(sizes, checksums):
     groups = defaultdict(list)
     for name, checksum in checksums.items():
-        groups[checksum].append(name)
+        if sizes[name]:
+            groups[checksum].append(name)
     copies = [dict(files=sorted(names), extra_bytes=sizes[names[0]] * (len(names) - 1))
               for names in groups.values() if len(names) > 1]
     return sorted(copies, key=lambda item: (-item['extra_bytes'], item['files']))
@@ -163,15 +171,49 @@ def _asset_usage(root, sizes):
 
 def audit(root, before):
     """Find identical files and assets without a literal filename reference. Never prune."""
+    from .cache import hash_inventory
     sizes = _inventory(root)
-    copies = _duplicates(root, sizes)
+    checksums = hash_inventory({name: root / name for name in sizes})
+    copies = _duplicates(sizes, checksums)
     extensions, stem_only, missing = _asset_usage(root, sizes)
     total = sum(sizes.values())
-    return dict(files=len(sizes), bytes=total, delta_bytes=total - sum(before.values()),
+    return dict(output_hash=_output_hash(checksums),
+                files=len(sizes), bytes=total, delta_bytes=total - sum(before.values()),
                 added=sorted(sizes.keys() - before.keys()), removed=sorted(before.keys() - sizes.keys()),
                 bytes_by_extension=extensions,
                 duplicate_bytes=sum(c['extra_bytes'] for c in copies), duplicates=copies,
                 stem_only=stem_only, no_literal_reference=missing)
+
+
+def _save_report(cache, mode, finished, data):
+    """The launcher holds the Builder lock while writing both report copies."""
+    from .cache import write_if_changed
+    folder = cache / 'reports'
+    if folder.resolve() != folder:
+        raise ValueError(f'Unsafe report directory: {folder}')
+    folder.mkdir(exist_ok=True)
+    stamp = f'{mode}-{finished:%Y%m%d-%H%M%S}'
+    pattern = re.compile(rf'({mode}-[0-9]{{8}}-[0-9]{{6}})(?:-([0-9]{{6}}))?\.json')
+    previous = []
+    sequence = 0
+    for entry in folder.iterdir():
+        match = pattern.fullmatch(entry.name)
+        if not match:
+            continue
+        # Keep increasing even after the first run in this second has expired.
+        if match[1] == stamp:
+            sequence = max(sequence, int(match[2] or 0) + 1)
+        if not entry.is_symlink() and entry.is_file():
+            previous.append(entry)
+    suffix = f'-{sequence:06d}' if sequence else ''
+    history = folder / f'{stamp}{suffix}.json'
+    path = cache / f'{mode}-report.json'
+    content = json.dumps(data, ensure_ascii=False, indent=2).encode('utf8')
+    write_if_changed(history, content)
+    write_if_changed(path, content)
+    for old in sorted(previous, key=lambda p: p.stem, reverse=True)[_HISTORY_LIMIT - 1:]:
+        old.unlink()
+    return path
 
 
 @contextmanager
@@ -181,7 +223,6 @@ def report(ctx):
     if not ctx.args.report:
         yield
         return
-    from .cache import write_record
     before = _inventory(ctx.output)
     previous = os.environ.get(_CHANNEL)
     _seconds.clear()
@@ -190,7 +231,11 @@ def report(ctx):
         os.environ[_CHANNEL] = tmp
         _enabled = True
         try:
+            started = datetime.now().astimezone()
+            start = perf_counter()
             yield
+            duration = perf_counter() - start
+            finished = datetime.now().astimezone()
         finally:
             if previous is None:
                 del os.environ[_CHANNEL]
@@ -200,7 +245,9 @@ def report(ctx):
         metrics = _collect(Path(tmp))
     result = audit(ctx.output, before)
     mode = 'test' if ctx.args.test_only else 'build'
-    path = ctx.cache / f'{mode}-report.json'
-    write_record(path, dict(output=str(ctx.output), mode=mode, **metrics, **result), indent=2)
+    data = dict(started_at=started.isoformat(), finished_at=finished.isoformat(),
+                duration_seconds=round(duration, 6), output=str(ctx.output), mode=mode,
+                **metrics, **result)
+    path = _save_report(ctx.cache, mode, finished, data)
     print(f'輸出 {result["bytes"] / 2**20:.2f} MiB（{result["delta_bytes"]:+} bytes），'
           f'重複 {result["duplicate_bytes"]} bytes。報告 {path}', flush=True)

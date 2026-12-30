@@ -6,6 +6,7 @@ import sys
 import subprocess
 
 from .metrics import phase
+from .publish import google_verification
 from .workflow import execute_plans, read_only
 from .cache import tree_signature
 
@@ -147,12 +148,15 @@ def run_engine(ctx, plugin):
             if getattr(plugin, 'static_checks_only', False):
                 print('本站僅提供靜態驗證。', flush=True)
             with phase('verify'):
+                google_verification(ctx.output)
                 return verify(ctx)
         if hasattr(plugin, 'prepare'):
             with phase('prepare'):
                 plugin.prepare(ctx, *prepare_args)
         with phase('build'):
             result = build(ctx)
+            if not any(getattr(ctx.args, mode, False) for mode in getattr(plugin, 'special_modes', ())):
+                google_verification(ctx.output, create=True)
         if hasattr(plugin, 'after_build'):
             with phase('after_build'):
                 plugin.after_build(ctx)

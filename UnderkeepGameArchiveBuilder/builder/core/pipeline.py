@@ -3,7 +3,7 @@ from contextlib import ExitStack
 from hashlib import sha256
 from html.parser import HTMLParser
 from .cache import build_sources, cached_file_hashes, digest, hash_inventory, read_record, scan_tree, write_record
-from .publish import publish_changes
+from .publish import GOOGLE_VERIFICATION, google_verification, publish_changes
 from .workflow import BuildPlan, current_build, execute_plans, read_only
 import os
 from pathlib import Path
@@ -69,7 +69,10 @@ def _publication(root, stage, old, new):
     for name in sorted(old.keys() | new.keys()):
         path = safe_file(root, name)
         if path.exists() and name not in old:
-            raise ValueError(f'Refusing to overwrite unmanaged file: {path}')
+            if name != GOOGLE_VERIFICATION:
+                raise ValueError(f'Refusing to overwrite unmanaged file: {path}')
+            # An older Builder may have installed the token outside its receipt.
+            google_verification(root)
         if name not in new or not path.exists() or digest(path) != new[name]:
             changes[name] = stage / name if name in new else None
     return publish_changes(root, changes, consume=True)
@@ -132,6 +135,7 @@ def build_plan(ctx, plugin):
 
     def check():
         nonlocal files
+        google_verification(stage, create=True)
         files = hashes(stage)
         verify(ctx, stage, files, plugin)
 

@@ -9,6 +9,9 @@ import time
 
 from .cache import scan_tree
 
+GOOGLE_VERIFICATION = 'google2bb38367b58a7b42.html'
+_GOOGLE_CONTENT = f'google-site-verification: {GOOGLE_VERIFICATION}'.encode('ascii')
+
 
 class RollbackError(RuntimeError):
     """Do not discard recovery files after an incomplete rollback."""
@@ -23,6 +26,18 @@ def member(root, name):
     if path.resolve() != path:
         raise ValueError(f'Linked publication path: {path}')
     return path
+
+
+def google_verification(root, *, create=False):
+    """Check the site root, optionally supplying a missing file for a build."""
+    path = member(root, GOOGLE_VERIFICATION)
+    if create and not path.exists():
+        with publish_changes(root, {GOOGLE_VERIFICATION: _GOOGLE_CONTENT}):
+            return
+    if not path.is_file():
+        raise ValueError(f'網站根目錄缺少 Google 驗證檔：{path}')
+    if path.read_bytes().rstrip(b'\r\n') != _GOOGLE_CONTENT:
+        raise ValueError(f'Google 驗證檔內容錯誤：{path}')
 
 
 def _file_info(path):
