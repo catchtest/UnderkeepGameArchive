@@ -8,6 +8,7 @@ import tempfile
 import time
 
 from .cache import scan_tree
+from .execution import map_jobs
 
 GOOGLE_VERIFICATION = 'google2bb38367b58a7b42.html'
 _GOOGLE_CONTENT = f'google-site-verification: {GOOGLE_VERIFICATION}'.encode('ascii')
@@ -103,6 +104,36 @@ def workspace(output):
     finally:
         if not keep and work.resolve() == work and work.parent == output.parent:
             shutil.rmtree(work, ignore_errors=True)
+
+
+@contextmanager
+def initial_site(output, files):
+    """Install an in-memory site as one directory and undo it on receipt failure."""
+    output = output.absolute()
+    if output.exists() or output.is_symlink():
+        raise FileExistsError(output)
+    with workspace(output) as work:
+        stage = work / 'site'
+        stage.mkdir()
+        targets = [(member(stage, name), data) for name, data in files.items()]
+        for folder in {path.parent for path, _ in targets}:
+            folder.mkdir(parents=True, exist_ok=True)
+
+        def write(item):
+            path, data = item
+            with path.open('xb') as stream:
+                stream.write(data)
+
+        list(map_jobs(write, targets, limit=8))
+        _retry(lambda: stage.rename(output))
+        try:
+            yield len(targets)
+        except BaseException:
+            try:
+                _retry(lambda: output.rename(stage))
+            except OSError as error:
+                raise RollbackError(f'Could not roll back new site at {output}') from error
+            raise
 
 
 def _plan_changes(output, changes):

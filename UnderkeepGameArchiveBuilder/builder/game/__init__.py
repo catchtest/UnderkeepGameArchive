@@ -8,9 +8,10 @@ import shutil
 import subprocess
 import sys
 
+from core import ARCHIVE_ENTRY, SITE_CONFIG
 from core.cache import FileHashes, read_record, scan_tree, write_record
-from core.execution import map_jobs
-from core.publish import RollbackError, publish_changes, workspace
+from core.execution.esbuild import SCRIPT as ESBUILD_SCRIPT
+from core.publish import RollbackError, initial_site, publish_changes, workspace
 from core.recycle import recycle
 from core.workflow import BuildPlan, current_build, read_only
 from .verification import verify, worker_revisions
@@ -49,10 +50,11 @@ def sources(ctx, tracker, node, options):
         for rel, path in scan_tree(folder, strict=True, skip=skip)[1].items():
             if name != tools or rel.endswith('.mjs'):
                 files[f'{name}/{rel}'] = path
-    for name in ('archive.toml', 'builder/archive.py', 'builder/core/VERSION'):
+    for name in (SITE_CONFIG, ARCHIVE_ENTRY, 'builder/core/VERSION'):
         files[name] = ctx.root / name
     files.update((p.name, p) for p in repo.glob('google*.html'))
     if options['minify']:
+        files[ESBUILD_SCRIPT.relative_to(ctx.root).as_posix()] = ESBUILD_SCRIPT
         files['package-lock.json'] = repo / 'package-lock.json'
         files['package.json'] = repo / 'package.json'
         for package in ('acorn', 'esbuild', 'fflate'):
@@ -124,33 +126,13 @@ def verify_site(ctx):
                 if files.get(name) != checksum:
                     raise ValueError(f'網站與建置紀錄不符：{name}')
         if not ctx.args.static_only:
-            tests = ctx.root / 'builder/tests'
-            python = [sys.executable, '-B', '-X', 'utf8']
-            subprocess.run([*python, '-m', 'unittest', 'discover', '-s', tests], cwd=ctx.root, check=True)
+            from core.execution.units import run_units
+            run_units(ctx.root)
             if ctx.args.browser:
-                subprocess.run([*python, tests / 'check_browser.py', '--site', output], cwd=ctx.root, check=True)
+                browser = ctx.root / 'builder/tests/check_browser.py'
+                subprocess.run([sys.executable, '-B', '-X', 'utf8', browser, '--site', output],
+                               cwd=ctx.root, check=True)
     print(f'已核對 {len(files)} 個檔案、語系網址、資源版本及共用快取。', flush=True)
-
-
-@contextmanager
-def initial_site(output, files):
-    """A new site has no previous files to back up. Install the whole tree at once."""
-    with workspace(output) as work:
-        stage = work / 'site'
-        for folder in {Path(name).parent for name in files}:
-            (stage / folder).mkdir(parents=True, exist_ok=True)
-
-        def write(name):
-            with (stage / name).open('xb') as stream:
-                stream.write(files[name])
-
-        list(map_jobs(write, files, limit=8))
-        stage.rename(output)
-        try:
-            yield
-        except BaseException:
-            output.rename(stage)
-            raise
 
 
 @contextmanager

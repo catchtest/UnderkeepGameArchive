@@ -4,6 +4,7 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
 
+from .assets import text_bytes
 from .publish import member
 
 SITEMAP_NAMESPACE = 'http://www.sitemaps.org/schemas/sitemap/0.9'
@@ -57,7 +58,10 @@ def write_pages(root, documents, *, newline=None):
             raise ValueError(f'Duplicate output route: {name}')
         seen.add(path)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding='utf8', newline=newline)
+        if newline is None:
+            path.write_bytes(text_bytes(text))
+        else:
+            path.write_text(text, encoding='utf8', newline=newline)
 
 
 def snapshot_pages(page, root, routes, capture):

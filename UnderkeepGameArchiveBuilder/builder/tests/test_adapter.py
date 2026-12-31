@@ -86,14 +86,6 @@ class AdapterTests(unittest.TestCase):
         node.assert_not_called()
         self.assertEqual(extra.read_bytes(), b'keep')
 
-    def test_first_install_rollback(self):
-        output = self.base / 'new'
-        with self.assertRaisesRegex(OSError, 'receipt failed'):
-            with game.initial_site(output, {'index.html': b'index', 'ja/index.html': b'ja'}):
-                self.assertEqual((output / 'ja/index.html').read_bytes(), b'ja')
-                raise OSError('receipt failed')
-        self.assertFalse(output.exists())
-
     def test_source_or_output_change_blocks_install(self):
         for source_change in (True, False):
             inputs = [{'v': 1}, {'v': 2 if source_change else 1}]

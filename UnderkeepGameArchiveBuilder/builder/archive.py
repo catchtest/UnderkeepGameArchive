@@ -2,8 +2,12 @@
 from pathlib import Path
 import sys
 
-if sys.version_info < (3, 11):
-    raise SystemExit("Python 3.11+ required")
+from core import require_python
+
+require_python()
+if __name__ == '__main__' and sys.argv[1:] == ['--check-python']:
+    print(f'Python {sys.version.split()[0]} ({sys.executable})')
+    raise SystemExit(0)
 
 from core.cli import entry
 import game

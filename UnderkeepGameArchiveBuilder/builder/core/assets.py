@@ -1,15 +1,34 @@
 """Shared static asset processing. The site chooses its codecs and hash policy."""
 from hashlib import sha256
+import json
 import os
+from pathlib import Path
 import re
+import shutil
 
 from .cache import digest
-from .render import script, stylesheet
+
+TEXT_SUFFIXES = {'.html', '.htm', '.css', '.js', '.mjs', '.json', '.webmanifest', '.xml',
+                 '.svg', '.txt', '.md', '.py', '.toml', '.yml', '.yaml'}
+
+
+def compact_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':'), allow_nan=False)
 
 
 def text_bytes(source: str) -> bytes:
     """Encode generated UTF-8 text once, before hashing and writing the same bytes."""
-    return source.replace('\r\n', '\n').replace('\n', os.linesep).encode('utf8')
+    return source.replace('\r\n', '\n').replace('\r', '\n').replace('\n', os.linesep).encode('utf8')
+
+
+def copy_asset(source, target):
+    """Copy templates or reader assets before rendering and versioning them."""
+    path = Path(source)
+    if path.suffix.lower() not in TEXT_SUFFIXES:
+        return shutil.copy2(source, target)
+    Path(target).write_bytes(text_bytes(path.read_text(encoding='utf8')))
+    shutil.copystat(source, target)
+    return target
 
 
 def version(content, *, length=12, normalize_lines=False):
@@ -53,6 +72,8 @@ def version_attributes(markup, versions, aliases=None):
 
 
 def asset_tags(prefix, styles, scripts, versions):
+    from .render import script, stylesheet
+
     def url(name):
         return version_url(prefix + name, versions[name])
     return [stylesheet(url(name)) for name in styles] + [script(url(name), defer=True) for name in scripts]
@@ -86,7 +107,7 @@ def version_modules(files, script_root, *, hasher=version):
             dep = script_root + match[2][2:]
             return match[1] + version_url(match[2], hasher(module(dep))) + match[3]
 
-        resolved[name] = imports.sub(replace, files[name].decode('utf8')).encode('utf8')
+        resolved[name] = text_bytes(imports.sub(replace, files[name].decode('utf8')))
         visiting.remove(name)
         return resolved[name]
 

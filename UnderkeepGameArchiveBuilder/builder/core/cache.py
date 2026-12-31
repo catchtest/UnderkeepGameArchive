@@ -9,6 +9,7 @@ import stat
 from tempfile import NamedTemporaryFile
 from time import time_ns
 
+from . import ARCHIVE_ENTRY, SITE_CONFIG
 from .execution import map_jobs
 from .file_stamp import change_time, file_stamp
 from .metrics import cache_result
@@ -26,6 +27,11 @@ def valid_digest(value):
 def digest(path):
     with path.open('rb') as stream:
         return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+
+def entry_hashes(root):
+    """Track the common Builder configuration and launcher in site receipts."""
+    return dict(config=digest(root / SITE_CONFIG), launcher=digest(root / ARCHIVE_ENTRY))
 
 
 def hash_inventory(files, hash_file=digest):

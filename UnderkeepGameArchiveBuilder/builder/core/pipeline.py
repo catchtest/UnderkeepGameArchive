@@ -2,14 +2,13 @@
 from contextlib import ExitStack
 from hashlib import sha256
 from html.parser import HTMLParser
-from .cache import build_sources, cached_file_hashes, digest, hash_inventory, read_record, scan_tree, write_record
+from .assets import copy_asset
+from .cache import build_sources, cached_file_hashes, digest, entry_hashes, hash_inventory, read_record, scan_tree, write_record
 from .publish import GOOGLE_VERIFICATION, google_verification, publish_changes
 from .workflow import BuildPlan, current_build, execute_plans, read_only
 import os
 from pathlib import Path
 import shutil
-import subprocess
-import sys
 import tempfile
 from urllib.parse import unquote, urlsplit
 
@@ -103,8 +102,9 @@ def verify_site(ctx, plugin):
     with read_only(snapshot, expected=old, stale='Missing receipt or changed output'):
         verify(ctx, ctx.output, old, plugin)
         if not ctx.args.static_only:
-            subprocess.run([sys.executable, '-B', '-X', 'utf8', '-m', 'unittest', 'discover',
-                            '-s', 'builder/tests'], cwd=ctx.root, check=True)
+            from .execution.units import run_units
+            paths = plugin.unit_paths(ctx) if hasattr(plugin, 'unit_paths') else ()
+            run_units(ctx.root, unit_paths=paths)
 
 
 def build_plan(ctx, plugin):
@@ -115,8 +115,7 @@ def build_plan(ctx, plugin):
     inputs = {name: hashes(ctx.root / name) for name in
               ('archive-data', 'builder/game', 'builder/reader')}
     inputs['builder/core'] = {p.name: digest(p) for p in build_sources(ctx.root / 'builder/core', uses_local_server=True)}
-    inputs['config'] = digest(ctx.root / 'archive.toml')
-    inputs['launcher'] = digest(ctx.root / 'builder/archive.py')
+    inputs.update(entry_hashes(ctx.root))
     if hasattr(plugin, 'inputs'):
         inputs['custom'] = plugin.inputs(ctx)
 
@@ -143,7 +142,7 @@ def build_plan(ctx, plugin):
         stage = model = files = None
         yield BuildPlan(
             reuse=reuse, load=load,
-            assets=lambda: shutil.copytree(ctx.root / 'builder/reader', stage / 'assets'),
+            assets=lambda: shutil.copytree(ctx.root / 'builder/reader', stage / 'assets', copy_function=copy_asset),
             render=lambda: plugin.render(ctx, model, stage),
             check=check,
             transaction=lambda: _publication(target, stage, old, files),

@@ -14,6 +14,7 @@ import time
 import tomllib
 from urllib.parse import urlsplit
 
+from . import SITE_CONFIG
 from .adapters import run_engine
 from .metrics import explanation, report
 from .workflow import check_mode
@@ -78,7 +79,7 @@ class Context:
 
 
 def read_config(root):
-    cfg = tomllib.loads((root / 'archive.toml').read_text('utf-8-sig'))
+    cfg = tomllib.loads((root / SITE_CONFIG).read_text('utf-8-sig'))
     if cfg.get('schema') != 1:
         raise ValueError('archive.toml 需要 schema = 1')
     site = cfg['site']
@@ -97,24 +98,18 @@ def read_config(root):
 def main(root, plugin, argv=None):
     cfg = read_config(root)
     site = cfg['site']
-    default = root.parent / site['name']
-    parser = argparse.ArgumentParser(description=site['title'], allow_abbrev=False)
     if argv is None:
         argv = sys.argv[1:]
     if argv[:1] == ['preview']:
-        from .preview import serve
-        parser.add_argument('folder', type=Path, nargs='?')
-        parser.add_argument('--site', type=Path)
-        parser.add_argument('--port', type=int, default=site['port'])
-        parser.add_argument('--no-browser', action='store_true')
-        args = parser.parse_args(argv[1:])
-        if args.site and args.folder or not 0 <= args.port <= 65535:
-            parser.error('請只指定一個網站目錄，連接埠範圍為 0–65535')
-        return serve((root / (args.site or args.folder or default)).resolve(), args, plugin)
+        from .preview import preview_cli
+        return preview_cli(root, site, plugin, argv[1:], base=root)
 
+    default = root.parent / site['name']
+    parser = argparse.ArgumentParser(description=site['title'], allow_abbrev=False)
     parser.add_argument('--output', type=Path)
     parser.add_argument('--check-core', action='store_true')
     parser.add_argument('--test-only', action='store_true', help='只驗證既有網站')
+    parser.add_argument('--unit-only', action='store_true', help='只跑受影響的單元測試，加 --full 可重跑全部')
     parser.add_argument('--static-only', action='store_true', help='搭配 --test-only，只做靜態驗證')
     parser.add_argument('--report', action='store_true', help='在 .build-cache/archive 產生耗時、快取及輸出分析')
     parser.add_argument('--explain', action='store_true', help='顯示觸發重建的來源與輸出變更')
@@ -122,6 +117,16 @@ def main(root, plugin, argv=None):
     cleanup.add_argument('--clean-cache', action='store_true', help='建置成功後將已失效的快取移至資源回收桶')
     cleanup.add_argument('--list-stale-cache', action='store_true', help='只預覽失效快取，不建置或移動檔案')
     plugin.configure(parser, cfg)
+    if '--unit-only' in argv:
+        if set(argv) - {'--unit-only', '--full'}:
+            parser.error('--unit-only 只能搭配 --full')
+        from .execution.units import run_units
+        ctx = Context(root, cfg, default, argparse.Namespace(full='--full' in argv))
+        with lock(ctx.cache / 'builder.lock'):
+            if hasattr(plugin, 'run_unit_tests'):
+                return plugin.run_unit_tests(ctx)
+            paths = plugin.unit_paths(ctx) if hasattr(plugin, 'unit_paths') else ()
+            return run_units(root, unit_paths=paths, full=ctx.args.full)
     args = parser.parse_args(argv)
     if args.list_stale_cache and len(argv) != 1:
         parser.error('--list-stale-cache 必須單獨執行')

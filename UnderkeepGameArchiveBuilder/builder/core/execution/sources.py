@@ -13,7 +13,7 @@ if os.name == 'nt':
     from .directory_stamps import directory_stamps
 
 
-def scan_inputs(root, *, exclude=()):
+def scan_inputs(root, *, exclude=(), skip=()):
     """Collect regular files and the metadata already available from directory entries."""
     if not root.is_dir():
         return {}
@@ -25,7 +25,7 @@ def scan_inputs(root, *, exclude=()):
         with os.scandir(folder) as entries:
             for entry in entries:
                 name = prefix + entry.name
-                if name in excluded:
+                if name in excluded or entry.name in skip:
                     continue
                 if entry.is_dir(follow_symlinks=False):
                     pending.append((Path(entry.path), name + '/'))

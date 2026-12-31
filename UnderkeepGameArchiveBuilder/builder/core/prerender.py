@@ -2,6 +2,7 @@
 from pathlib import Path
 import os
 from urllib.parse import quote
+from .assets import text_bytes
 from .preview import local_server
 
 
@@ -26,6 +27,6 @@ def snapshots(stage, routes, ready, *, visit=None):
                 page.wait_for_selector(ready)
                 documents[path] = page.content()
             for path, html in documents.items():
-                path.write_text(html, encoding='utf8', newline='\n')
+                path.write_bytes(text_bytes(html))
         finally:
             browser.close()

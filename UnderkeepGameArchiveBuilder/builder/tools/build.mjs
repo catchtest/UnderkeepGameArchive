@@ -4,6 +4,7 @@ import { dirname, extname, join, posix, relative, resolve, sep } from 'node:path
 import { fileURLToPath } from 'node:url';
 import { parseArgs, promisify } from 'node:util';
 import { gzip } from 'node:zlib';
+import compiler from '../core/execution/esbuild.cjs';
 import { readHeadingCharacters } from './heading-characters.mjs';
 
 const start = performance.now();
@@ -38,6 +39,7 @@ const [esbuild, stringOptimizer, scriptLocalizer, optimizerSource, astSource] = 
   readFile(optimizerUrl), readFile(new URL('./script-ast.mjs', import.meta.url))
 ]) : [];
 const optimizerRevision = esbuild && digest(Buffer.concat([optimizerSource, astSource]));
+const compilerRevision = esbuild && compiler.compilerRecipe();
 const compileCache = join(root, 'node_modules', '.cache', 'underkeep-compile.json');
 const cacheSource = esbuild ? await readIfPresent(compileCache, 'utf8') : undefined;
 let previousCompiles = {};
@@ -85,11 +87,12 @@ async function compile(file, text, pending) {
   if (!esbuild) return Buffer.from(text);
   const loader = extname(file).slice(1);
   if (loader !== 'css' && loader !== 'js') return Buffer.from(text);
-  const options = {
-    loader, sourcefile: file, minify: true, charset: 'utf8', legalComments: 'inline'
+  const request = {
+    kind: loader, filename: file, trim: false,
+    options: { legalComments: 'inline', minifyIdentifiers: true }
   };
   const signature = loader === 'js' ? [stringOptimizer.parserVersion, optimizerRevision] : null;
-  const input = digest(JSON.stringify([esbuild.version, options, signature, text]));
+  const input = digest(JSON.stringify([esbuild.version, compilerRevision, request, signature, text]));
   const cached = previousCompiles[file];
   if (Array.isArray(cached) && cached[0] === input) {
     const content = await readIfPresent(join(values.archive ?? output, file));
@@ -99,7 +102,7 @@ async function compile(file, text, pending) {
       return content;
     }
   }
-  const { code } = await esbuild.transform(text, options);
+  const code = await compiler.compile(esbuild, { ...request, code: text });
   compiled++;
   if (pending && loader === 'js') {
     pending.push({ file, input, code });
@@ -213,11 +216,11 @@ const compress = promisify(gzip);
 if (esbuild) {
   // Only browsers without native gzip decompression request this module.
   const license = await readFile(join(root, 'node_modules', 'fflate', 'LICENSE'), 'utf8');
-  const fallback = await esbuild.build({
-    stdin: { contents: 'export { gunzipSync } from "fflate";', resolveDir: root },
-    bundle: true, format: 'esm', minify: true, write: false, banner: { js: '/*! ' + license.trim() + ' */' }
+  const fallback = await compiler.compile(esbuild, {
+    kind: 'js', code: 'export { gunzipSync } from "fflate";', resolveDir: root, format: 'esm', trim: false,
+    options: { charset: 'ascii', legalComments: 'eof', banner: { js: '/*! ' + license.trim() + ' */' } }
   });
-  addCachedAsset(join('scripts', 'gunzip.js'), Buffer.from(fallback.outputFiles[0].contents));
+  addCachedAsset(join('scripts', 'gunzip.js'), Buffer.from(fallback));
 }
 
 // Store adjacent portraits as byte ranges in one download. Keep each group
