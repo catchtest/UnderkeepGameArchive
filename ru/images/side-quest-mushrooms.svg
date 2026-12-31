@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1013" height="1190" viewBox="0 0 1013 1190" role="img" aria-labelledby="title" lang="ru">
+  <title id="title">Барло, пять грибов и Лягушачий король, Последняя Корона Трясины</title>
+  <style>
+    :root { background: #131d24; }
+    text { font: 16px "Segoe UI", "Microsoft JhengHei UI", sans-serif; fill: #dce4e7; text-anchor: middle; }
+    .paths { fill: none; stroke: #91a7a0; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+    .branch { stroke-dasharray: 4 4; }
+    .nodes rect { fill: #1e2b33; stroke: #50646b; }
+    .hub rect { fill: #283a40; stroke: #839d99; }
+    .hub text:first-of-type, .decision text { font-weight: 600; }
+    .nodes .decision rect { fill: #19272e; stroke: #96b2ae; stroke-dasharray: 3 3; }
+    .nodes .goal rect { fill: #39342b; stroke: #e5bb70; stroke-width: 1.5; }
+    .goal text:first-of-type { fill: #f0ce91; font-weight: 600; }
+    .labels rect { fill: #15222a; stroke: #486169; }
+    .labels text, .nodes .detail { font-size: 14px; fill: #c2d0d2; }
+  
+  .flow-copy {
+    display: flex; flex-direction: column; justify-content: center;
+    height: 100%; box-sizing: border-box; padding: 0 8px;
+    color: #dce4e7; font: 16px/18px "Segoe UI", "Microsoft JhengHei UI", sans-serif;
+    text-align: center; overflow-wrap: anywhere;
+  }
+  .flow-copy .detail { color: #c2d0d2; font-size: 14px; }
+  .hub .flow-copy > :first-child, .decision .flow-copy > * { font-weight: 600; }
+  .goal .flow-copy > :first-child { color: #f0ce91; font-weight: 600; }
+  .labels .flow-copy { padding: 0; color: #c2d0d2; font-size: 14px; line-height: 16px; }
+  .flow-label {
+    box-sizing: border-box; min-height: 24px; padding: 3px 7px;
+    border: 1px solid #486169; border-radius: 12px; background: #15222a;
+  }
+</style>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#36434a" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#91a7a0" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots)" />
+  <g transform="translate(-3.001 -2)">
+    <g class="paths">
+      <path id="L_doll_five" d="M744.367 104.5 V192.5" />
+      <path id="L_five_barlo" d="M618.305 233.5 H246.121 V373.02" />
+      <path id="L_five_kin" d="M744.367 274.5 V373.02" />
+      <path id="L_kin_bond" d="M744.367 455.02 V487.02" />
+      <path id="L_bond_field" d="M744.367 569.02 V601.02" />
+      <path id="L_field_rebels" d="M744.367 683.02 V782.71" />
+      <path id="L_field_pass" d="M639.316 642.02 H309.153 V782.71" />
+      <path id="L_pass_kneel" d="M168.083 812.71 H138.068 V966.91" />
+      <path id="L_pass_fight" d="M339.167 842.71 V859.34 H417.206 V966.91" />
+      <path id="L_rebels_rise" d="M744.367 842.71 V951.91" />
+      <path id="L_rise_win" d="M744.367 1041.91 V1088.91" />
+    </g>
+    <g class="labels">
+      <g>
+        <foreignObject x="624.308" y="108.5" width="240.119" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Снова спросите Барло о работе</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="157.578" y="273.27" width="177.087" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Отдайте все пять Барло</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="582.287" y="289.02" width="324.16" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>До сдачи грибов найдите Леди Пуффеллу на окраине деревни</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="666.329" y="698.71" width="156.077" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Узнайте план и согласитесь помочь</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="199.599" y="682.96" width="219.108" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Прервите связь и идите дальше</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="70.535" y="846.71" width="135.067" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Предложите кровь Лягушачьему королю</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="339.167" y="867.91" width="156.077" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Сопротивляйтесь Лягушачьему королю</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="676.834" y="851.96" width="135.067" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Предложите кровь Лягушачьему королю</div></div></div></foreignObject></g>
+    </g>
+    <g class="nodes">
+      <g id="doll" class="hub">
+        <rect x="513.253" y="22.5" width="462.228" height="82.000" rx="6" /><foreignObject x="513.253" y="22.5" width="462.228" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Погоня за тряпичной куклой</div>
+        <div class="detail">Верните Куклу Барло из Крысиного гнезда на востоке Леса Клыкорня</div></div></foreignObject></g>
+      <g id="five" class="hub">
+        <rect x="618.305" y="192.5" width="252.124" height="82.000" rx="6" /><foreignObject x="618.305" y="192.5" width="252.124" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Пятеро сбежавших</div>
+        <div class="detail">Соберите пять живых грибов в деревне</div></div></foreignObject></g>
+      <g id="barlo" class="goal">
+        <rect x="39.019" y="373.02" width="414.204" height="82.000" rx="6" /><foreignObject x="39.019" y="373.02" width="414.204" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Завершите «Пятеро сбежавших»</div>
+        <div class="detail">40 золотых, три рецепта и Подземельный тост</div></div></foreignObject></g>
+      <g id="kin" class="hub">
+        <rect x="502.748" y="373.02" width="483.239" height="82.000" rx="6" /><foreignObject x="502.748" y="373.02" width="483.239" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Пятеро потерянных</div>
+        <div class="detail">Пообещайте Леди Пуффелле найти её детей и верните всех пятерых</div></div></foreignObject></g>
+      <g id="bond">
+        <rect x="627.31" y="487.02" width="234.116" height="82.000" rx="6" /><foreignObject x="627.31" y="487.02" width="234.116" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Весь отряд получает «Связь с Грибами»</div>
+        <div class="detail">Задание «Пятеро сбежавших» провалено</div></div></foreignObject></g>
+      <g id="field" class="decision">
+        <rect x="639.316" y="601.02" width="210.104" height="82.000" rx="10" /><foreignObject x="639.316" y="601.02" width="210.104" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Грибная поляна: Кузня Душ - Восточный сад</div>
+        <div>Свяжитесь с грибницей</div></div></foreignObject></g>
+      <g id="rebels">
+        <rect x="651.321" y="782.71" width="186.092" height="60.000" rx="6" /><foreignObject x="651.321" y="782.71" width="186.092" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Поддержите восстание</div></div></foreignObject></g>
+      <g id="pass">
+        <rect x="168.083" y="782.71" width="282.139" height="60.000" rx="6" /><foreignObject x="168.083" y="782.71" width="282.139" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Грибной народ уступает дорогу. Задание провалено</div></div></foreignObject></g>
+      <g id="kneel" class="goal">
+        <rect x="33.016" y="966.91" width="210.104" height="90.000" rx="6" /><foreignObject x="33.016" y="966.91" width="210.104" height="90"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Поклянитесь Лягушачьему королю в вечной верности</div>
+        <div class="detail">Конец игры</div></div></foreignObject></g>
+      <g id="fight" class="goal">
+        <rect x="264.13" y="966.91" width="306.151" height="60.000" rx="6" /><foreignObject x="264.13" y="966.91" width="306.151" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Лягушачий король приказывает грибному народу атаковать отряд</div></div></foreignObject></g>
+      <g id="rise">
+        <rect x="615.304" y="951.91" width="258.127" height="90.000" rx="6" /><foreignObject x="615.304" y="951.91" width="258.127" height="90"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Пожертвовавший кровь получает «Метка Лягушки»</div>
+        <div class="detail">Грибница восстаёт. Сразитесь с Лягушачьим королём</div></div></foreignObject></g>
+      <g id="win" class="goal">
+        <rect x="594.293" y="1088.91" width="300.148" height="82.000" rx="6" /><foreignObject x="594.293" y="1088.91" width="300.148" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Победите Лягушачьего короля и оставьте Споровиков в живых</div>
+        <div class="detail">Завершите «Корни восстания»</div></div></foreignObject></g>
+    </g>
+  </g>
+</svg>

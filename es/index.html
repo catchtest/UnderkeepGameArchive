@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="underkeep-version" content="1.0.8">
+<meta name="application-name" content="Archivo de Underkeep">
+<meta name="description" content="Explora los mapas interactivos, las guías de misiones y finales, los personajes, el equipo y los enemigos de Underkeep.">
+<meta property="og:site_name" content="Archivo de Underkeep">
+<meta property="og:title" content="Archivo de Underkeep">
+<meta property="og:description" content="Explora los mapas interactivos, las guías de misiones y finales, los personajes, el equipo y los enemigos de Underkeep.">
+<link rel="alternate" hreflang="cs" href="https://catchtest.github.io/UnderkeepGameArchive/cs/">
+<link rel="alternate" hreflang="de" href="https://catchtest.github.io/UnderkeepGameArchive/de/">
+<link rel="alternate" hreflang="en" href="https://catchtest.github.io/UnderkeepGameArchive/en/">
+<link rel="alternate" hreflang="es" href="https://catchtest.github.io/UnderkeepGameArchive/es/">
+<link rel="alternate" hreflang="fr" href="https://catchtest.github.io/UnderkeepGameArchive/fr/">
+<link rel="alternate" hreflang="ja" href="https://catchtest.github.io/UnderkeepGameArchive/ja/">
+<link rel="alternate" hreflang="pl" href="https://catchtest.github.io/UnderkeepGameArchive/pl/">
+<link rel="alternate" hreflang="ru" href="https://catchtest.github.io/UnderkeepGameArchive/ru/">
+<link rel="alternate" hreflang="zh-TW" href="https://catchtest.github.io/UnderkeepGameArchive/zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="https://catchtest.github.io/UnderkeepGameArchive/zh-CN/">
+<link rel="alternate" hreflang="x-default" href="https://catchtest.github.io/UnderkeepGameArchive/">
+<title>Archivo de Underkeep</title>
+<link rel="icon" type="image/x-icon" href="../images/favicon.ico?v=882af576be1674bc">
+<script>if (location.search || location.hash) document.documentElement.classList.add('enhanced');</script>
+<link rel="stylesheet" href="../css/site.css?v=6cc04f17061d2c6e">
+<script id="underkeep-site-config" type="application/json">{"locale":"es","xpAmount":"{n} XP","revisions":{"views/walkthrough.html":"67345eb932bf0766"},"packs":["e6739a866c971040","7814abef382d7bca","234be4e3d8fbc47d","904360f03cbdce9a","b9e9aace1a9a9f31","45e9a42ce2b6cad0","ac7bfd1104f9a285","32e48cb5274cde68","9a981a4dd2e9282e","8539547925792064","b73ae8bc2a99e655","af815424ace198ea","41b0c31345139e68","c4e6e4df02f07396","6352b9961ce6be65","a6118901681e4c53","430c6ad852e8b9d4","4e20547a6a31a047","bdd7248836faddd6","a26c0297a4d84667","324f07abab8bdb15","9c2903a5bc0e6374","dc6193f9cc2ba932","cd6093bc570c62d7","81a38efc55f6edfd","04638c5b7b13cb6a","ea224de1403771cc","d767a12d95e3654f","4d25bfb3e15a88c7","f1ddc2fb167d968e","6ef7286a71094269","74a7ac647b542373","05ec54f0a5de58cb","ef90f1ef64a729f5","7e72778a0b185df5","5b359000b439072a","b48a268b7932efba","cecb47bd6c522f0e","4c56131a87d4ee2f","9968d079444aa11c","4182c25edabd090e","f52424ab9f86b133","72d8585e240d493d","f8fdeb05626fb0ba","2af255d1e7ad1460","7800bb4f8dbeade5","292cbae0b3bf38fc",null,"b70af564f0ddf458"],"translations":["experiencia","Guía del juego","Mapa interactivo","Cargando…","Error al cargar.","Reintentar"]}</script>
+<script defer src="../scripts/site.js?v=66303a5876afdc1b"></script>
+</head>
+<body data-page="home">
+<header class="masthead"><div class="mast-inner">
+  <a class="brand" href="index.html" aria-current="page"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Archivo de Underkeep – Inicio"></a>
+  <button type="button" id="sections-toggle" aria-controls="sections" aria-expanded="false" aria-label="Navegación del archivo" hidden>
+    <span class="sections-icon" aria-hidden="true"></span>
+  </button>
+  <nav id="sections" class="sections-links" aria-label="Navegación del archivo">
+    <a id="to-map" href="?view=map">Mapa</a>
+    <a href="?view=guide#races" data-title="Bonificaciones raciales">Razas</a><a href="?view=guide#classes" data-title="Clases y habilidades">Clases</a>
+    <a href="?view=guide#traits" data-title="Rasgos y estados">Rasgos</a>
+    <a href="?view=guide#items" data-title="Catálogo de objetos">Objetos</a><a href="?view=guide#shops" data-title="Inventarios de tiendas">Tiendas</a><a href="?view=guide#recipes" data-title="Recetas">Fabricación</a>
+    <a href="?view=guide#enemies" data-title="Bestiario">Enemigos</a><a href="?view=guide#quests" data-title="Lista de misiones">Misiones</a>
+    <a id="to-walkthrough" href="?view=walkthrough">Guía</a>
+  </nav>
+</div></header>
+<p id="view-status" role="status" hidden></p>
+<div id="view">
+<main class="home" tabindex="-1">
+  <section class="home-hero" aria-labelledby="game-title">
+    <h1 id="game-title"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Archivo de Underkeep" width="334" height="74"></h1>
+    <p>Guía a un grupo de aventureros por un mundo de fantasía creado a mano. Explora mazmorras, mejora tu equipo y libra combates tácticos por turnos.</p>
+    <div class="store-links">
+      <a class="steam-link" href="https://store.steampowered.com/app/2411200/Underkeep/" target="_blank" rel="noopener noreferrer">Tienda de Steam <span aria-hidden="true">↗</span></a>
+      <a href="https://www.gog.com/en/game/underkeep" target="_blank" rel="noopener noreferrer">Tienda de GOG <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="game-info" aria-labelledby="game-info-title">
+    <h2 id="game-info-title">Información del juego</h2>
+    <dl>
+      <div><dt>Fecha de lanzamiento</dt><dd><time datetime="2026-11-05">5 de noviembre de 2026</time></dd></div>
+      <div><dt>Desarrollo y distribución</dt><dd><a href="https://www.rakeingrass.com/game_underkeep.php" target="_blank" rel="noopener noreferrer">Rake in Grass <span aria-hidden="true">↗</span></a></dd></div>
+      <div><dt>Plataforma</dt><dd>Windows</dd></div>
+      <div><dt>Tipo</dt><dd>Rol y exploración de mazmorras para un jugador</dd></div>
+    </dl>
+  </section>
+  <nav class="archive-links" aria-label="Explora el archivo">
+    <a href="?view=map"><strong>Mapa interactivo</strong><span>Encuentra entradas a mazmorras, eventos y botines.</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+    <a href="?view=guide#items"><strong>Enciclopedia del juego</strong><span>Consulta las razas, clases, equipo, recetas y misiones.</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+  </nav>
+  <noscript><p>Activa JavaScript para usar los mapas y la enciclopedia del juego.</p></noscript>
+</main>
+</div>
+<footer class="site-footer">
+  <div class="footer-credits">
+    <div class="footer-divider" aria-hidden="true"><span></span></div>
+    <p>Este archivo no oficial es obra de aficionados. Todos los derechos pertenecen a sus titulares.</p>
+    <p>Versión del juego 1.0.8 · Sitio web de 蕭雲</p>
+  </div>
+  <select id="site-language" aria-label="Idioma del sitio"><option lang="cs" value="../cs/">Čeština</option><option lang="de" value="../de/">Deutsch</option><option lang="en" value="../en/">English</option><option lang="es" value="./" selected>Español</option><option lang="fr" value="../fr/">Français</option><option lang="ja" value="../ja/">日本語 (非公式)</option><option lang="pl" value="../pl/">Polski</option><option lang="ru" value="../ru/">Русский</option><option lang="zh-TW" value="../zh-TW/">繁體中文 (非官方)</option><option lang="zh-CN" value="../zh-CN/">简体中文 (非官方)</option></select>
+
+</footer>
+<template id="detail-dialog-template">
+<dialog class="detail-dialog" closedby="any">
+  <header>
+    <div class="entry-heading"></div>
+    <form method="dialog"><button class="close-button" aria-label="Cerrar detalles" autofocus>✕</button></form>
+  </header>
+  <div class="dialog-body"></div>
+</dialog>
+</template>
+</body>
+</html>

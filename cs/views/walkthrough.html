@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>Průvodce hrou</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">Upozornění na vyzrazení děje</h2>
+    <p>Průvodce prozrazuje řešení hádanek, větvení příběhu a všechny čtyři konce.</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">Zobrazit</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">Hlavní dějová linie</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> Skutečná velikost</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="Průběh hlavního příběhu">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=85826e156d4a2de4" alt="Průběh hlavního příběhu">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">Cesty ke koncům hry</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> Skutečná velikost</label>
+      </div>
+      <p>Od vstupu do věže vystoupejte do oblasti „Underkeep - Vrchol věže“ za Pánem Věže. To, který ze čtyř konců uvidíte, závisí na osudu tří strážců a rozhodnutích vaší družiny. Pokud všichni tři strážci žijí, zeptejte se, co se děje a co máte udělat. Pak přijměte plán Pána Věže.</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=ea61a88cfb6a6322" alt="Cesty ke koncům hry">
+      </div>
+      <p>Uložte hru před setkáním s Pánem Věže. Pokud jste zabili strážce, pro spojenectví načtěte uloženou pozici před jeho zabitím. Věž se zřítí, pokud porazíte Pána Věže bez zbraně „Sekera z Výhně hlubin“. Před sestupem si hru znovu uložte. Z podzemní síně pod věží se už nahoru nevrátíte.</p>
+      <p>Postavte člena družiny se silou alespoň 8 a zbraní „Sekera z Výhně hlubin“ tak, aby byl otevřený portál přímo za Torrenem Malikem. Schopností „Vlna prázdnoty“ zatlačte živého Torrena na spouštěcí pole (-1, -12).</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">Volitelné vedlejší úkoly</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> Skutečná velikost</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">Tři úkoly od starosty Aldrena</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=a5cbef1aeff40f54" alt="Tři úkoly od starosty Aldrena">
+        </div>
+        <h3 id="mushrooms-title">Barlo, pět hub a Žabí král, Poslední vládce močálu</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=49bf61ab492a3900" alt="Barlo, pět hub a Žabí král, Poslední vládce močálu">
+        </div>
+        <p>K obětování krve použijte při rozhovoru s Žabím králem volbu pro čaroděje, krvomága nebo slimáka. Přijměte myšlenkové spojení a přistupte k fontáně.</p>
+        <h3 id="jacob-title">Jacob, Khelebar a Zdroj</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=43a7ae29c98b1117" alt="Jacob, Khelebar a Zdroj">
+        </div>
+        <p>Pokud necháte Zdroj naživu, úkol selže. Později se můžete vrátit a Zdroj zabít. Tím úkol dokončíte a smrt strážce se započítá pro závěr hry. Odměnu 600 zkušeností získáte pouze při první volbě.</p>
+        <h3 id="wards-title">Khelebar: Vepsáno do kamene</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=43fe5276ee199424" alt="Khelebar: Vepsáno do kamene">
+        </div>
+        <h3 id="dwarves-title">Trpasličí výprava, prastarý drak a Kovárna duší</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=dfe4e5f84204bb57" alt="Trpasličí výprava, prastarý drak a Kovárna duší">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>Walkthrough</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">Spoiler warning</h2>
+    <p>This guide reveals puzzle solutions, story branches and all four endings.</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">Show</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">Main storyline</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> Actual size</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="Main story flowchart">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=e3fad433b40a6721" alt="Main story flowchart">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">Ending routes</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> Actual size</label>
+      </div>
+      <p>Climb from the Tower Entrance to Tower Level 5 to meet the Archmage of the Underkeep. The fate of the three guardians and your choices determine which of the four endings you reach. If all three guardians are alive, ask what is happening and what you need to do, then agree to help the Archmage.</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=b1173285680a6479" alt="Ending routes">
+      </div>
+      <p>Keep a save from before meeting the Archmage. If you killed a guardian, reload a save from before that kill to take the alliance route. The tower collapses if you defeat the Archmage without Soulcleaver in the party’s possession. Make another save before descending. Once you reach the hall beneath the tower, you cannot return upstairs.</p>
+      <p>Equip “Soulcleaver, Axe of the Deep Forge” on a party member with at least 8 Strength. Line up with Torren Malik so the open portal is directly behind him, then use Void Pulse to push him alive onto the trigger tile at (-1, -12).</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">Optional side quests</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> Actual size</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">Mayor Aldren’s three requests</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=dd57d8197f2ea1ca" alt="Mayor Aldren’s three requests">
+        </div>
+        <h3 id="mushrooms-title">Barlo, the five mushrooms and the Frog King, Last Crown of the Mire</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=9acb06ddede34ca5" alt="Barlo, the five mushrooms and the Frog King, Last Crown of the Mire">
+        </div>
+        <p>To offer blood, use the Wizard, Blood Mage or Slugman dialogue option with the Frog King. Accept the mental link and approach the fountain.</p>
+        <h3 id="jacob-title">Jacob, Khelebar and the Source</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=8f3326ab7c2a9811" alt="Jacob, Khelebar and the Source">
+        </div>
+        <p>Sparing the Source initially fails the quest. You can return and kill it to complete the quest. Its death then counts as a guardian kill for the ending. The 600 XP are awarded only on your first decision.</p>
+        <h3 id="wards-title">Khelebar: Wards of the West</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=13b003370d742a53" alt="Khelebar: Wards of the West">
+        </div>
+        <h3 id="dwarves-title">The dwarven expedition, the Ancient Dragon and the Soulforge</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=88c948889f5a46fa" alt="The dwarven expedition, the Ancient Dragon and the Soulforge">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

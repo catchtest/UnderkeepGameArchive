@@ -1,0 +1,9 @@
+# Git must preserve the exact bytes used for asset URLs and service worker revisions.
+* -text
+/fonts/*-OFL.txt whitespace=cr-at-eol
+/google*.html whitespace=cr-at-eol
+/.gitattributes text export-ignore
+/.gitignore text export-ignore
+/.github export-ignore
+/.github/** text
+/README.md text export-ignore

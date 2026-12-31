@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1101" height="837" viewBox="0 0 1101 837" role="img" aria-labelledby="title" lang="de">
+  <title id="title">Die Zwergenexpedition, der uralte Drache und die Seelenschmiede</title>
+  <style>
+    :root { background: #131d24; }
+    text { font: 16px "Segoe UI", "Microsoft JhengHei UI", sans-serif; fill: #dce4e7; text-anchor: middle; }
+    .paths { fill: none; stroke: #91a7a0; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+    .branch { stroke-dasharray: 4 4; }
+    .nodes rect { fill: #1e2b33; stroke: #50646b; }
+    .hub rect { fill: #283a40; stroke: #839d99; }
+    .hub text:first-of-type, .decision text { font-weight: 600; }
+    .nodes .decision rect { fill: #19272e; stroke: #96b2ae; stroke-dasharray: 3 3; }
+    .nodes .goal rect { fill: #39342b; stroke: #e5bb70; stroke-width: 1.5; }
+    .goal text:first-of-type { fill: #f0ce91; font-weight: 600; }
+    .labels rect { fill: #15222a; stroke: #486169; }
+    .labels text, .nodes .detail { font-size: 14px; fill: #c2d0d2; }
+  
+  .flow-copy {
+    display: flex; flex-direction: column; justify-content: center;
+    height: 100%; box-sizing: border-box; padding: 0 8px;
+    color: #dce4e7; font: 16px/18px "Segoe UI", "Microsoft JhengHei UI", sans-serif;
+    text-align: center; overflow-wrap: anywhere;
+  }
+  .flow-copy .detail { color: #c2d0d2; font-size: 14px; }
+  .hub .flow-copy > :first-child, .decision .flow-copy > * { font-weight: 600; }
+  .goal .flow-copy > :first-child { color: #f0ce91; font-weight: 600; }
+  .labels .flow-copy { padding: 0; color: #c2d0d2; font-size: 14px; line-height: 16px; }
+  .flow-label {
+    box-sizing: border-box; min-height: 24px; padding: 3px 7px;
+    border: 1px solid #486169; border-radius: 12px; background: #15222a;
+  }
+</style>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#36434a" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#91a7a0" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots)" />
+  <g transform="translate(-31.5 -6)">
+    <g class="paths">
+      <path id="L_dwarf_oath" d="M303 86 V180.183" />
+      <path id="L_oath_persuade" d="M303 262.183 V301.139" />
+      <path id="L_persuade_peace" d="M303 383.139 V419.485" />
+      <path id="L_dwarf_slay" d="M432 56 H853.5 V301.139" />
+      <path id="L_peace_forge" d="M303 501.485 V554.327" />
+      <path id="L_slay_forge" d="M853.5 383.139 V584.327 H432" />
+      <path id="L_forge_keys" d="M303 614.327 V646.391" />
+      <path id="L_keys_axe" d="M303 706.391 V739.943" />
+    </g>
+    <g class="labels">
+      <g>
+        <foreignObject x="235.5" y="90" width="135" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Den Drachen verschonen</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="796.5" y="149.619" width="114" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Den Drachen jagen</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="733.5" y="451.606" width="240" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Eintritt auch nach dem Bericht an Durok</div></div></div></foreignObject></g>
+    </g>
+    <g class="nodes">
+      <g id="dwarf" class="hub">
+        <rect x="174" y="26" width="258" height="60.000" rx="6" /><foreignObject x="174" y="26" width="258" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Zwergenlager: Dämmertal-Wälder</div></div></foreignObject></g>
+      <g id="oath" class="hub">
+        <rect x="145.5" y="180.183" width="315" height="82.000" rx="6" /><foreignObject x="145.5" y="180.183" width="315" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Das Herz des Berges</div>
+        <div class="detail">Durok vor dem Aufbruch versprechen, den Drachen zu verschonen</div></div></foreignObject></g>
+      <g id="persuade">
+        <rect x="61.5" y="301.139" width="483" height="82.000" rx="6" /><foreignObject x="61.5" y="301.139" width="483" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>An Korrs Jagd teilnehmen: Die letzte Schmiede brennt</div>
+        <div class="detail">Bei allen drei Fässern versuchen, Korr umzustimmen. Säulen zerstören und den Drachen vertreiben</div></div></foreignObject></g>
+      <g id="peace">
+        <rect x="150" y="419.485" width="306" height="82.000" rx="6" /><foreignObject x="150" y="419.485" width="306" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Durok Bericht erstatten und „Das Herz des Berges“ abschließen</div>
+        <div class="detail">Belohnung: Durok's Versprechen</div></div></foreignObject></g>
+      <g id="slay">
+        <rect x="604.5" y="301.139" width="498" height="82.000" rx="6" /><foreignObject x="604.5" y="301.139" width="498" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>„Die letzte Schmiede brennt“ antreten, Sprengladungen zünden, Drachen töten</div>
+        <div class="detail">„Das Herz des Berges“ scheitert, falls aktiv</div></div></foreignObject></g>
+      <g id="forge" class="hub">
+        <rect x="174" y="554.327" width="258" height="60.000" rx="6" /><foreignObject x="174" y="554.327" width="258" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Betreten: Seelenschmiede - Äußere Hallen</div></div></foreignObject></g>
+      <g id="keys">
+        <rect x="234" y="646.391" width="138" height="60.000" rx="6" /><foreignObject x="234" y="646.391" width="138" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Die Prüfung der acht Schlüssel</div></div></foreignObject></g>
+      <g id="axe" class="goal">
+        <rect x="138" y="739.943" width="330" height="82.000" rx="6" /><foreignObject x="138" y="739.943" width="330" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Den Amboss der Schöpfung erreichen und Durok Bericht erstatten</div>
+        <div class="detail">Seelenspalter, Axt der Tiefenschmiede</div></div></foreignObject></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="underkeep-version" content="1.0.8">
+<meta name="application-name" content="Encyclopédie d’Underkeep">
+<meta name="description" content="Découvrez les cartes interactives, les guides des quêtes et des fins, ainsi que les personnages, l’équipement et les ennemis d’Underkeep.">
+<meta property="og:site_name" content="Encyclopédie d’Underkeep">
+<meta property="og:title" content="Encyclopédie d’Underkeep">
+<meta property="og:description" content="Découvrez les cartes interactives, les guides des quêtes et des fins, ainsi que les personnages, l’équipement et les ennemis d’Underkeep.">
+<link rel="alternate" hreflang="cs" href="https://catchtest.github.io/UnderkeepGameArchive/cs/">
+<link rel="alternate" hreflang="de" href="https://catchtest.github.io/UnderkeepGameArchive/de/">
+<link rel="alternate" hreflang="en" href="https://catchtest.github.io/UnderkeepGameArchive/en/">
+<link rel="alternate" hreflang="es" href="https://catchtest.github.io/UnderkeepGameArchive/es/">
+<link rel="alternate" hreflang="fr" href="https://catchtest.github.io/UnderkeepGameArchive/fr/">
+<link rel="alternate" hreflang="ja" href="https://catchtest.github.io/UnderkeepGameArchive/ja/">
+<link rel="alternate" hreflang="pl" href="https://catchtest.github.io/UnderkeepGameArchive/pl/">
+<link rel="alternate" hreflang="ru" href="https://catchtest.github.io/UnderkeepGameArchive/ru/">
+<link rel="alternate" hreflang="zh-TW" href="https://catchtest.github.io/UnderkeepGameArchive/zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="https://catchtest.github.io/UnderkeepGameArchive/zh-CN/">
+<link rel="alternate" hreflang="x-default" href="https://catchtest.github.io/UnderkeepGameArchive/">
+<title>Encyclopédie d’Underkeep</title>
+<link rel="icon" type="image/x-icon" href="../images/favicon.ico?v=882af576be1674bc">
+<script>if (location.search || location.hash) document.documentElement.classList.add('enhanced');</script>
+<link rel="stylesheet" href="../css/site.css?v=6cc04f17061d2c6e">
+<script id="underkeep-site-config" type="application/json">{"locale":"fr","xpAmount":"{n} XP","revisions":{"views/walkthrough.html":"13065fc1859606b5"},"packs":["962086e1b370d487","f953d2de54530a0f","a02d62d863a6a82c","dc26bcebf8c608f7","b3aa807ac01746ce","669ddae20c6111c6","b3192cfd194de42d","ea6eb33579128158","f5df9d904e75f639","41fdd8426f31d3c6","07a7d4149f2057c6","02b8f2ce3d222fa9","b55b9cc8762cc1a0","433650186b03060a","a45a60f8efd4733a","6c401c480b3f1d60","c7eb7b3fa41fd997","bd37c79e14cf2b02","fc44246bb3a389d7","a1e236cdc8663f90","77add8e114e95fbe","46b86a123b8f16ff","996a174b18ed925a","9983a205a5c3f701","c4e0303811b27661","a3790d96a2cda41c","4c3343bb57a40e1d","78cab6e896ac73ec","238338c741b285f4","8a387c1c2ea00692","fdf8b66db1f739c5","49ef2d3ce25423a7","c78d8130a36775fa","7168937457ab546a","3229a6acc417e222","ff0094f3fca24589","a6e4136b35d56bb7","73a8ba22523cd0de","5e29ed75c632e104","fa6c290d1c672dc1","628d95fcabc8680e","52446cc41119b61e","06ccca589aaeecd6","f58c1f6aa44ffcbf","cdd1cef24039fc25","0c097f122c142504","ce950ad9c9b20d87",null,"610299ab6dcc84c0"],"translations":["expérience","Guide de progression","Carte interactive","Chargement…","Échec du chargement.","Réessayer"]}</script>
+<script defer src="../scripts/site.js?v=66303a5876afdc1b"></script>
+</head>
+<body data-page="home">
+<header class="masthead"><div class="mast-inner">
+  <a class="brand" href="index.html" aria-current="page"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Encyclopédie d’Underkeep – Accueil"></a>
+  <button type="button" id="sections-toggle" aria-controls="sections" aria-expanded="false" aria-label="Navigation dans l’encyclopédie" hidden>
+    <span class="sections-icon" aria-hidden="true"></span>
+  </button>
+  <nav id="sections" class="sections-links" aria-label="Navigation dans l’encyclopédie">
+    <a id="to-map" href="?view=map">Carte</a>
+    <a href="?view=guide#races" data-title="Bonus des peuples">Peuples</a><a href="?view=guide#classes" data-title="Classes et compétences">Classes</a>
+    <a href="?view=guide#traits" data-title="Traits et effets de statut">Traits</a>
+    <a href="?view=guide#items" data-title="Catalogue des objets">Objets</a><a href="?view=guide#shops" data-title="Articles en boutique">Boutiques</a><a href="?view=guide#recipes" data-title="Recettes">Artisanat</a>
+    <a href="?view=guide#enemies" data-title="Bestiaire">Ennemis</a><a href="?view=guide#quests" data-title="Liste des quêtes">Quêtes</a>
+    <a id="to-walkthrough" href="?view=walkthrough">Soluce</a>
+  </nav>
+</div></header>
+<p id="view-status" role="status" hidden></p>
+<div id="view">
+<main class="home" tabindex="-1">
+  <section class="home-hero" aria-labelledby="game-title">
+    <h1 id="game-title"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Encyclopédie d’Underkeep" width="334" height="74"></h1>
+    <p>Menez un groupe d’aventuriers à travers un monde fantastique façonné à la main. Explorez des donjons, améliorez votre équipement et livrez des combats tactiques au tour par tour.</p>
+    <div class="store-links">
+      <a class="steam-link" href="https://store.steampowered.com/app/2411200/Underkeep/" target="_blank" rel="noopener noreferrer">Boutique Steam <span aria-hidden="true">↗</span></a>
+      <a href="https://www.gog.com/en/game/underkeep" target="_blank" rel="noopener noreferrer">Boutique GOG <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="game-info" aria-labelledby="game-info-title">
+    <h2 id="game-info-title">Fiche du jeu</h2>
+    <dl>
+      <div><dt>Date de sortie</dt><dd><time datetime="2026-11-05">5 novembre 2026</time></dd></div>
+      <div><dt>Développement et édition</dt><dd><a href="https://www.rakeingrass.com/game_underkeep.php" target="_blank" rel="noopener noreferrer">Rake in Grass <span aria-hidden="true">↗</span></a></dd></div>
+      <div><dt>Plateforme</dt><dd>Windows</dd></div>
+      <div><dt>Type</dt><dd>Exploration de donjons en solo</dd></div>
+    </dl>
+  </section>
+  <nav class="archive-links" aria-label="Explorer l’archive">
+    <a href="?view=map"><strong>Carte interactive</strong><span>Repérez les entrées des donjons, les événements et le butin.</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+    <a href="?view=guide#items"><strong>Encyclopédie du jeu</strong><span>Consultez les peuples, classes, équipements, recettes et quêtes.</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+  </nav>
+  <noscript><p>Activez JavaScript pour consulter les cartes et l’encyclopédie du jeu.</p></noscript>
+</main>
+</div>
+<footer class="site-footer">
+  <div class="footer-credits">
+    <div class="footer-divider" aria-hidden="true"><span></span></div>
+    <p>Cette encyclopédie non officielle a été créée par des fans. Tous les droits appartiennent à leurs détenteurs respectifs.</p>
+    <p>Version du jeu 1.0.8 · Site créé par 蕭雲</p>
+  </div>
+  <select id="site-language" aria-label="Langue du site"><option lang="cs" value="../cs/">Čeština</option><option lang="de" value="../de/">Deutsch</option><option lang="en" value="../en/">English</option><option lang="es" value="../es/">Español</option><option lang="fr" value="./" selected>Français</option><option lang="ja" value="../ja/">日本語 (非公式)</option><option lang="pl" value="../pl/">Polski</option><option lang="ru" value="../ru/">Русский</option><option lang="zh-TW" value="../zh-TW/">繁體中文 (非官方)</option><option lang="zh-CN" value="../zh-CN/">简体中文 (非官方)</option></select>
+
+</footer>
+<template id="detail-dialog-template">
+<dialog class="detail-dialog" closedby="any">
+  <header>
+    <div class="entry-heading"></div>
+    <form method="dialog"><button class="close-button" aria-label="Fermer les détails" autofocus>✕</button></form>
+  </header>
+  <div class="dialog-body"></div>
+</dialog>
+</template>
+</body>
+</html>

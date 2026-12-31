@@ -1,9 +1,0 @@
-{
-  "name": "underkeep-game-archive",
-  "private": true,
-  "devDependencies": {
-    "acorn": "8.19.0",
-    "esbuild": "0.28.2",
-    "fflate": "0.8.3"
-  }
-}

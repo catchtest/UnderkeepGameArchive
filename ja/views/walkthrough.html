@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>攻略</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">ネタバレ注意</h2>
+    <p>謎解きの答え、ストーリーの分岐、四つのエンディングの内容が含まれます。</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">表示</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">メインストーリーの概要</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> 原寸大</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="メインストーリーのフローチャート">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=d8dbfe0ed9a0aaef" alt="メインストーリーのフローチャート">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">エンディングの分岐</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> 原寸大</label>
+      </div>
+      <p>塔の入口から第5層まで上り、大魔導師に会います。三体の守護者の生死と、そこでの選択によって四つの結末に分岐します。 守護者3体が全員生きていれば、事情と何をすべきかを聞き、大魔導師に協力すると答えます。</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=931e03b83ea5848e" alt="エンディングの分岐">
+      </div>
+      <p>大魔導師に会う前のセーブを残しておくと、別の結末を試せます。守護者を倒した場合は、協力ルートに進むには、その戦闘より前のセーブを読み込んでください。「魂断ち——深き炉の斧」を持たずに大魔導師を倒すと、塔が崩壊します。 階段を下りる前にも別にセーブしてください。塔の地下広間に着くと、上には戻れません。</p>
+      <p>筋力8以上のメンバーに「魂断ち——深き炉の斧」を装備させます。開いたポータルがトレン・マリクの真後ろに来るように位置取りし、「虚無の波動」で生きたまま発動マス（-1, -12）へ押し込みます。</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">サイドクエスト</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> 原寸大</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">アルドレン村長の三つの依頼</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=252e7dbf4cf11b72" alt="アルドレン村長の三つの依頼">
+        </div>
+        <h3 id="mushrooms-title">バーロ、五人のキノコと「カエルの王、泥沼最後の王冠」</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=1bd9aefd1ac26732" alt="バーロ、五人のキノコと「カエルの王、泥沼最後の王冠」">
+        </div>
+        <p>血を捧げるには、カエルの王との会話でウィザード、ブラッドメイジ、スラグマンのいずれかの専用選択肢を選びます。テレパシーを受け入れてから泉に近づきます。</p>
+        <h3 id="jacob-title">ジェイコブ・ケレバー・源核</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=b93cbefa06af3bee" alt="ジェイコブ・ケレバー・源核">
+        </div>
+        <p>源核を生かすと、いったんクエストは失敗になる。後で戻って源核を倒すと達成に変わり、エンディングの判定では守護者を倒した扱いになる。経験値600を得られるのは最初の選択時だけ。</p>
+        <h3 id="wards-title">ケレバー「西の結界」</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=5a7348454b73320c" alt="ケレバー「西の結界」">
+        </div>
+        <h3 id="dwarves-title">ドワーフ遠征隊・古竜・ソウルフォージ</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=45a48359da925937" alt="ドワーフ遠征隊・古竜・ソウルフォージ">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

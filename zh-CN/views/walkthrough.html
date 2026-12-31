@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>流程攻略</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">剧透提示</h2>
+    <p>本页包含解谜答案、剧情分支和四种主线结局。</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">显示</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">主线总览</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> 原尺寸</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="主线流程图">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=d6c06d86deca9996" alt="主线流程图">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">结局路线</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> 原尺寸</label>
+      </div>
+      <p>从高塔入口登上高塔五层，面见 Underkeep 大法师。三名守护者的生死和队伍的选择将决定四种结局中的哪一种。 若三名守护者都还活着，先问发生了什么、接下来该怎么做，再同意协助大法师。</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=6945ef3cdb459353" alt="结局路线图">
+      </div>
+      <p>建议在见大法师前留存档。若曾杀死守护者，想走合作路线要读取击杀前的存档。击败大法师时，若队伍没有携带灵魂切割者，高塔就会崩塌。 下楼前另存一份存档。进入塔底大厅后，就无法回到楼上。</p>
+      <p>让力量至少 8 的队员装备「灵魂切割者，深炉之斧」，调整站位，使打开的传送门就在托伦·马利克正后方，再用「虚空脉冲」把活着的托伦推上感应格（-1, -12）。</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">可选支线任务</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> 原尺寸</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">村长奥尔登的三个委托</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=6a2b0400824dfbcd" alt="村长奥尔登的三项委托流程图">
+        </div>
+        <h3 id="mushrooms-title">巴洛、五朵蘑菇与「蛙王，泥沼最后的王冠」</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=e5b373f31828759a" alt="巴洛、五朵蘑菇与「蛙王，泥沼最后的王冠」流程图">
+        </div>
+        <p>向蛙王献血时，先选择法师、血法师或蛞蝓人的专属对话，接受心灵感应，再靠近喷泉。</p>
+        <h3 id="jacob-title">雅各布、凯勒巴与源头</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=3d148a03f7834541" alt="雅各布、凯勒巴与源头流程图">
+        </div>
+        <p>饶过源头会先让任务失败。之后可以回去杀死源头，任务会改为完成，结局也会按已击杀守护者判定。600 经验值只在第一次做选择时发放。</p>
+        <h3 id="wards-title">凯勒巴的西方结界</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=b7f5d6bdb8ec44c2" alt="凯勒巴的「西方结界」流程图">
+        </div>
+        <h3 id="dwarves-title">矮人远征、古龙与灵魂锻造炉</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=c88a4abd0e85edce" alt="矮人远征队、古龙与灵魂锻造炉流程图">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

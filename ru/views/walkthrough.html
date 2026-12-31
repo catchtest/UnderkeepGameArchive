@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>Прохождение игры</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">Осторожно, спойлеры</h2>
+    <p>В руководстве раскрываются решения головоломок, сюжетные развилки и все четыре концовки.</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">Показать</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">Основной сюжет</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> Исходный размер</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="Схема основного сюжета">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=5d15be1c871a5af8" alt="Схема основного сюжета">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">Пути к концовкам</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> Исходный размер</label>
+      </div>
+      <p>От входа в башню поднимитесь в область «Башня - уровень 5», чтобы встретить Архимага Underkeep. Судьба трёх стражей и решения отряда определят, какую из четырёх концовок вы увидите. Если все три стража живы, спросите, что происходит и что вам делать. Затем согласитесь помочь архимагу.</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=e67ed7925497a7f2" alt="Пути к концовкам">
+      </div>
+      <p>Сохранитесь перед встречей с архимагом. Если вы убили стража, для союза загрузите сохранение до его гибели. Башня обрушится, если вы победите архимага, когда ни у кого в отряде нет оружия «Душесек, Топор Глубокой Кузницы». Сделайте отдельное сохранение перед спуском. Из зала под башней уже нельзя подняться обратно.</p>
+      <p>Экипируйте бойца с силой не ниже 8 оружием «Душесек, Топор Глубокой Кузницы». Встаньте так, чтобы открытый портал был прямо за Торреном Маликом, и примените «Импульс Бездны», чтобы столкнуть его живым на клетку активации (-1, -12).</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">Необязательные побочные задания</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> Исходный размер</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">Три поручения старосты Олдрена</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=9aa50812b558301b" alt="Три поручения старосты Олдрена">
+        </div>
+        <h3 id="mushrooms-title">Барло, пять грибов и Лягушачий король, Последняя Корона Трясины</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=3c1e08f4c2ebc65b" alt="Барло, пять грибов и Лягушачий король, Последняя Корона Трясины">
+        </div>
+        <p>Чтобы отдать кровь, выберите в разговоре с Лягушачьим королём реплику Волшебника, Мага крови или Слизнелюда. Согласитесь на мысленный контакт и подойдите к фонтану.</p>
+        <h3 id="jacob-title">Джейкоб, Келебар и Источник</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=2189e8bf22bea070" alt="Джейкоб, Келебар и Источник">
+        </div>
+        <p>Если пощадить Источник, задание будет отмечено как проваленное. Позже можно вернуться и убить Источник, чтобы завершить задание. При определении концовки это засчитывается как убийство хранителя. Награда в 600 очков опыта выдаётся только при первом выборе.</p>
+        <h3 id="wards-title">Келебар: Стражи Запада</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=2c6b236146a949a3" alt="Келебар: Стражи Запада">
+        </div>
+        <h3 id="dwarves-title">Экспедиция гномов, древний дракон и Кузня Душ</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=e7c8faf95823b776" alt="Экспедиция гномов, древний дракон и Кузня Душ">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

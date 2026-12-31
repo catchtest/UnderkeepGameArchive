@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>Komplettlösung</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">Spoilerwarnung</h2>
+    <p>Diese Lösung verrät Rätsellösungen, Handlungsverzweigungen und alle vier Enden.</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">Anzeigen</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">Haupthandlung</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> Originalgröße</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="Ablauf der Hauptgeschichte">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=3c2e1baaf9198272" alt="Ablauf der Hauptgeschichte">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">Wege zu den Enden des Spiels</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> Originalgröße</label>
+      </div>
+      <p>Steige vom Turmeingang in „Turm - Ebene 5“ hinauf, um den Erzmagier von Underkeep zu treffen. Das Schicksal der drei Wächter und deine Entscheidungen bestimmen, welches der vier Enden du erreichst. Wenn alle drei Wächter leben, frag nach der Lage und dem nächsten Schritt. Sag dann dem Erzmagier deine Hilfe zu.</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=189dd2c47d558b30" alt="Wege zu den Enden des Spiels">
+      </div>
+      <p>Speichere vor der Begegnung mit dem Erzmagier. Falls du einen Wächter getötet hast, lade für das Bündnis einen Spielstand vor seinem Tod. Der Turm stürzt ein, wenn du den Erzmagier besiegst, ohne „Seelenspalter, Axt der Tiefenschmiede“ bei dir zu tragen. Speichere vor dem Abstieg erneut. Aus der Halle unter dem Turm kommst du nicht mehr nach oben zurück.</p>
+      <p>Rüste ein Gruppenmitglied mit mindestens 8 Stärke mit „Seelenspalter, Axt der Tiefenschmiede“ aus. Stelle dich so auf, dass das offene Portal direkt hinter Torren Malik liegt. Stoße ihn mit „Leerenimpuls“ lebend auf das Auslösefeld (-1, -12).</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">Optionale Nebenquests</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> Originalgröße</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">Die drei Aufträge von Bürgermeister Aldren</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=086b648bdc6b7764" alt="Die drei Aufträge von Bürgermeister Aldren">
+        </div>
+        <h3 id="mushrooms-title">Barlo, die fünf Pilze und der Froschkönig, letzte Moorkrone</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=3e6fd7e34b2f8eb5" alt="Barlo, die fünf Pilze und der Froschkönig, letzte Moorkrone">
+        </div>
+        <p>Für das Blutopfer beim Froschkönig die Dialogoption für Zauberer, Blutmagier oder Schneckenmenschen wählen. Den Gedankenkontakt zulassen und zum Brunnen gehen.</p>
+        <h3 id="jacob-title">Jacob, Khelebar und die Quelle</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=07d18bfa6336344f" alt="Jacob, Khelebar und die Quelle">
+        </div>
+        <p>Wenn Sie die Quelle verschonen, scheitert die Quest zunächst. Sie können später zurückkehren und die Quelle töten. Damit schließen Sie die Quest ab, und der Wächter zählt für das Spielende als getötet. Die 600 Erfahrungspunkte erhalten Sie nur bei der ersten Entscheidung.</p>
+        <h3 id="wards-title">Khelebar: Schützlinge des Westens</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=499a0c75800b4d70" alt="Khelebar: Schützlinge des Westens">
+        </div>
+        <h3 id="dwarves-title">Die Zwergenexpedition, der uralte Drache und die Seelenschmiede</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=fa52daa022e268c8" alt="Die Zwergenexpedition, der uralte Drache und die Seelenschmiede">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

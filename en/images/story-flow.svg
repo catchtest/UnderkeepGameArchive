@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1264" height="1479" viewBox="0 0 1264 1479" role="img" aria-labelledby="title desc" lang="en">
+  <title id="title">Overview of Underkeep’s main storyline</title>
+  <desc id="desc">Retrieve the Wolf Skull from the Cells of the Forgotten beneath Underkeep Cemetery and return it to the statue in Caerlin Woods to enter Duskhollow Woods. The dwarves can point you to the Sanctum of the Last Flame. Pay Brenna 30 Golden Coins for training to clear hard cave-ins. It includes the Reinforced Pickaxe you need to investigate the fallen obelisk. If you met Torren Malik in the village and examined the fallen obelisk, you can buy the Fourth Runic Segment from him outside the tower. Fit all four runic segments into the tower gate to open it. After finding the Anvil of Creation, report to Durok to receive “Soulcleaver, Axe of the Deep Forge”.</desc>
+  <style>
+    :root { background: #131d24; }
+    text { font: 16px "Segoe UI", "Microsoft JhengHei UI", sans-serif; fill: #dce4e7; text-anchor: middle; }
+    .paths { fill: none; stroke: #91a7a0; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+    .branch { stroke-dasharray: 4 4; }
+    .nodes rect { fill: #1e2b33; stroke: #50646b; }
+    .hub rect { fill: #283a40; stroke: #839d99; }
+    .hub text:first-of-type, .decision text { font-weight: 600; }
+    .nodes .decision rect { fill: #19272e; stroke: #96b2ae; stroke-dasharray: 3 3; }
+    .nodes .goal rect { fill: #39342b; stroke: #e5bb70; stroke-width: 1.5; }
+    .goal text:first-of-type { fill: #f0ce91; font-weight: 600; }
+    .labels rect { fill: #15222a; stroke: #486169; }
+    .labels text, .nodes .detail { font-size: 14px; fill: #c2d0d2; }
+  
+  .flow-copy {
+    display: flex; flex-direction: column; justify-content: center;
+    height: 100%; box-sizing: border-box; padding: 0 8px;
+    color: #dce4e7; font: 16px/18px "Segoe UI", "Microsoft JhengHei UI", sans-serif;
+    text-align: center; overflow-wrap: anywhere;
+  }
+  .flow-copy .detail { color: #c2d0d2; font-size: 14px; }
+  .hub .flow-copy > :first-child, .decision .flow-copy > * { font-weight: 600; }
+  .goal .flow-copy > :first-child { color: #f0ce91; font-weight: 600; }
+  .labels .flow-copy { padding: 0; color: #c2d0d2; font-size: 14px; line-height: 16px; }
+  .flow-label {
+    box-sizing: border-box; min-height: 24px; padding: 3px 7px;
+    border: 1px solid #486169; border-radius: 12px; background: #15222a;
+  }
+</style>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#36434a" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#91a7a0" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots)" />
+  <g class="paths">
+    <path id="L_forest_tunnel_0" d="M190.226 61.5 H394.218" />
+    <path id="L_tunnel_village_0" d="M531.881 61.5 H775.921" />
+    <path id="L_village_tomb_0" d="M873.537 105 V128.774 H231.525 V155.645" />
+    <path id="L_village_woods_0" d="M951.129 105 V126.614 H1026.218 V170.645" />
+    <path id="L_tomb_source_0" d="M145.172 245.645 V742.764" />
+    <path id="L_source_one_0" d="M145.172 829.764 V1165.288" />
+    <path id="L_woods_statue_0" d="M976.158 230.645 V293.705 H700.832 V333.645" />
+    <path id="L_woods_marsh_0" d="M1076.277 230.645 V266.207 H1106.313 V742.764" />
+    <path id="L_marsh_two_0" d="M1106.313 829.764 V1165.288" />
+    <path id="L_tomb_statue_0" d="M245.291 245.645 V289.645 H523.121 V333.645" />
+    <path id="L_statue_camp_0" d="M606.97 393.645 V431.541" />
+    <path id="L_camp_obelisk_0" d="M546.899 513.541 V537.722 H404.23 V685.644" />
+    <path id="L_obelisk_seller_0" d="M404.23 772.644 V980.644" />
+    <path id="L_seller_four_0" d="M404.23 1062.644 V1165.288" />
+    <path id="L_camp_dragon_0" d="M665.79 513.541 V542.728 H703.335 V562.634" />
+    <path id="L_dragon_three_0" d="M675.802 644.634 V1165.288" />
+    <path id="L_dragon_report_0" d="M806.582 592.324 H876.04 V767.679" class="branch" />
+    <path id="L_report_forge_0" d="M876.04 827.679 V895.004" />
+    <path id="L_forge_axe_0" d="M876.04 955.004 V1040.942" />
+    <path id="L_one_seal_0" d="M145.172 1247.288 V1321.765 H486.828" />
+    <path id="L_two_seal_0" d="M1106.313 1247.288 V1321.765 H724.61" />
+    <path id="L_three_seal_0" d="M675.802 1247.288 V1291.765" />
+    <path id="L_four_seal_0" d="M404.23 1247.288 V1271.547 H554.408 V1291.765" />
+    <path id="L_seal_tower_0" d="M605.719 1351.765 V1390.578" />
+  </g>
+  <g class="labels">
+    <g>
+      <foreignObject x="235.839" y="21.5" width="100" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>The ground collapses</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="579.938" y="21.5" width="135.16" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Return to the west side of the forest</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="50.059" y="438.95950000000005" width="190.226" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Use three golden priest keys</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="1024.966" y="457.9325" width="162.693" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Hidden path by the waystone</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="291.596" y="249.64499999999998" width="185.22" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Take the Wolf Skull from the cell chest</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="269.069" y="548.7185000000001" width="270.321" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Reinforced Pickaxe from Brenna (30-coin training)</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="300.356" y="831.064" width="207.747" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Previously met Torren in the village</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="826.0395" y="628.884" width="100" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Side quest</div></div></div></foreignObject></g>
+  </g>
+  <g class="nodes">
+    <g id="forest" class="hub">
+      <rect x="40.048" y="31.5" width="150.178" height="60.000" rx="6" /><foreignObject x="40.048" y="31.5" width="150.178" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Fangroot Forest</div></div></foreignObject></g>
+    <g id="tunnel">
+      <rect x="394.218" y="31.5" width="137.663" height="60.000" rx="6" /><foreignObject x="394.218" y="31.5" width="137.663" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Hollowgrave Tunnels</div></div></foreignObject></g>
+    <g id="village" class="hub">
+      <rect x="775.921" y="18" width="270.321" height="87.000" rx="6" /><foreignObject x="775.921" y="18" width="270.321" height="87"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Village of Underkeep</div>
+      <div class="detail">Meet Torren and accept the Unknown tincture</div></div></foreignObject></g>
+    <g id="tomb" class="hub">
+      <rect x="67.58" y="155.645" width="327.889" height="90.000" rx="6" /><foreignObject x="67.58" y="155.645" width="327.889" height="90"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Underkeep Cemetery, south of the village</div>
+      <div class="detail">Track Jacob to the Cells of the Forgotten</div></div></foreignObject></g>
+    <g id="woods" class="hub">
+      <rect x="916.087" y="170.645" width="220.261" height="60.000" rx="6" /><foreignObject x="916.087" y="170.645" width="220.261" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Caerlin Woods, north of the village</div></div></foreignObject></g>
+    <g id="statue">
+      <rect x="471.81" y="333.645" width="270.321" height="60.000" rx="6" /><foreignObject x="471.81" y="333.645" width="270.321" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Return the Wolf Skull to the Wolf Queen’s statue</div></div></foreignObject></g>
+    <g id="camp" class="hub">
+      <rect x="485.576" y="431.541" width="242.788" height="82.000" rx="6" /><foreignObject x="485.576" y="431.541" width="242.788" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Duskhollow Woods</div>
+      <div class="detail">Find the dwarven expedition</div></div></foreignObject></g>
+    <g id="source">
+      <rect x="50.059" y="742.764" width="190.226" height="87.000" rx="6" /><foreignObject x="50.059" y="742.764" width="190.226" height="87"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Chambers of Endless Sleep</div>
+      <div class="detail">Kill or spare the Source</div></div></foreignObject></g>
+    <g id="marsh">
+      <rect x="979.913" y="742.764" width="252.8" height="87.000" rx="6" /><foreignObject x="979.913" y="742.764" width="252.8" height="87"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Grimfen → The Mireheart</div>
+      <div class="detail">Kill or spare The Thing</div></div></foreignObject></g>
+    <g id="obelisk">
+      <rect x="266.566" y="685.644" width="275.327" height="87.000" rx="6" /><foreignObject x="266.566" y="685.644" width="275.327" height="87"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Depths of the Broken Seal</div>
+      <div class="detail">Clear the rubble and examine the fallen obelisk</div></div></foreignObject></g>
+    <g id="seller">
+      <rect x="291.596" y="980.644" width="225.267" height="82.000" rx="6" /><foreignObject x="291.596" y="980.644" width="225.267" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Roots of Underkeep</div>
+      <div class="detail">Meet Torren again at the tower</div></div></foreignObject></g>
+    <g id="dragon">
+      <rect x="600.087" y="562.634" width="206.495" height="82.000" rx="6" /><foreignObject x="600.087" y="562.634" width="206.495" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Sanctum of the Last Flame</div>
+      <div class="detail">Kill or drive off the Ancient Dragon</div></div></foreignObject></g>
+    <g id="report">
+      <rect x="792.19" y="767.679" width="167.699" height="60.000" rx="6" /><foreignObject x="792.19" y="767.679" width="167.699" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Report to Durok</div></div></foreignObject></g>
+    <g id="forge">
+      <rect x="792.19" y="895.004" width="167.699" height="60.000" rx="6" /><foreignObject x="792.19" y="895.004" width="167.699" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Soulforge - Outer Halls</div></div></foreignObject></g>
+    <g id="axe">
+      <rect x="779.675" y="1040.942" width="192.729" height="82.000" rx="6" /><foreignObject x="779.675" y="1040.942" width="192.729" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Report to Durok</div>
+      <div class="detail">Receive Soulcleaver, Axe of the Deep Forge</div></div></foreignObject></g>
+    <g id="one">
+      <rect x="55.065" y="1165.288" width="180.214" height="82.000" rx="6" /><foreignObject x="55.065" y="1165.288" width="180.214" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>First Runic Segment</div>
+      <div class="detail">Chest near the Source</div></div></foreignObject></g>
+    <g id="two">
+      <rect x="1011.2" y="1165.288" width="190.226" height="82.000" rx="6" /><foreignObject x="1011.2" y="1165.288" width="190.226" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Second Runic Segment</div>
+      <div class="detail">Stone pedestal in The Mireheart</div></div></foreignObject></g>
+    <g id="three">
+      <rect x="574.432" y="1165.288" width="202.741" height="82.000" rx="6" /><foreignObject x="574.432" y="1165.288" width="202.741" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Third Runic Segment</div>
+      <div class="detail">Beside the sarcophagus in Sanctum of the Last Flame</div></div></foreignObject></g>
+    <g id="four">
+      <rect x="314.123" y="1165.288" width="180.214" height="82.000" rx="6" /><foreignObject x="314.123" y="1165.288" width="180.214" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Fourth Runic Segment</div>
+      <div class="detail">Buy it from Torren</div></div></foreignObject></g>
+    <g id="seal" class="hub">
+      <rect x="486.828" y="1291.765" width="237.782" height="60.000" rx="6" /><foreignObject x="486.828" y="1291.765" width="237.782" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Fit all four runic segments into the tower gate</div></div></foreignObject></g>
+    <g id="tower" class="goal">
+      <rect x="525.624" y="1390.578" width="160.19" height="60.000" rx="6" /><foreignObject x="525.624" y="1390.578" width="160.19" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Tower Entrance</div></div></foreignObject></g>
+  </g>
+</svg>

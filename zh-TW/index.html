@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="underkeep-version" content="1.0.8">
+<meta name="application-name" content="Underkeep遊戲圖鑑">
+<meta name="description" content="Underkeep遊戲圖鑑收錄繁體中文任務與結局攻略、互動地圖，以及角色、裝備與敵人資料。">
+<meta property="og:site_name" content="Underkeep遊戲圖鑑">
+<meta property="og:title" content="Underkeep遊戲圖鑑">
+<meta property="og:description" content="Underkeep遊戲圖鑑收錄繁體中文任務與結局攻略、互動地圖，以及角色、裝備與敵人資料。">
+<link rel="alternate" hreflang="cs" href="https://catchtest.github.io/UnderkeepGameArchive/cs/">
+<link rel="alternate" hreflang="de" href="https://catchtest.github.io/UnderkeepGameArchive/de/">
+<link rel="alternate" hreflang="en" href="https://catchtest.github.io/UnderkeepGameArchive/en/">
+<link rel="alternate" hreflang="es" href="https://catchtest.github.io/UnderkeepGameArchive/es/">
+<link rel="alternate" hreflang="fr" href="https://catchtest.github.io/UnderkeepGameArchive/fr/">
+<link rel="alternate" hreflang="ja" href="https://catchtest.github.io/UnderkeepGameArchive/ja/">
+<link rel="alternate" hreflang="pl" href="https://catchtest.github.io/UnderkeepGameArchive/pl/">
+<link rel="alternate" hreflang="ru" href="https://catchtest.github.io/UnderkeepGameArchive/ru/">
+<link rel="alternate" hreflang="zh-TW" href="https://catchtest.github.io/UnderkeepGameArchive/zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="https://catchtest.github.io/UnderkeepGameArchive/zh-CN/">
+<link rel="alternate" hreflang="x-default" href="https://catchtest.github.io/UnderkeepGameArchive/">
+<title>Underkeep遊戲圖鑑</title>
+<link rel="icon" type="image/x-icon" href="../images/favicon.ico?v=882af576be1674bc">
+<script>if (location.search || location.hash) document.documentElement.classList.add('enhanced');</script>
+<link rel="stylesheet" href="../css/site.css?v=6cc04f17061d2c6e">
+<script id="underkeep-site-config" type="application/json">{"locale":"zh-TW","xpAmount":"{n} XP","revisions":{"views/walkthrough.html":"c8e8e651eaa59b83"},"packs":["b151cfbb7442735c","23e04e0fb1460400","c6a0853e7ee8f8e9","c76dbefcb9c62694","b3c44bb116933581","eda05f8812b8026a","60d9ef4b7e45599d","8cebebaa271297d6","a29578289e866f6b","9c838e3e2fe6a679","bbef9c63eb6b764f","14462345c8b6da7c","719ce2a03a4ad0e3","409f84d6e8d83b02","e9e0241afa024d6b","d7a0c5ded819ec82","e4ed9ce977bfb785","f7a2e6a3e40e9d4b","ce63767f8cbe4191","c801f2e3da7e5c8d","593f606a611dd781","0fad54d2a146108a","5367741c4153c5b7","d400bed3ac54f988","85953c9ec7ebce6c","4c78beb9eaf8c4c0","9a395e2b0eb220c5","e4f65ad782b9ec90","38031cbee6edeae6","d4ebff42377d083f","7f4e1379f5f4f97d","9b8a46dfe206d880","6c5ea2797f3bd257","34653c1ebd65bcdf","10d0be58917d8314","1a1a2f1e6426c06e","7b992c37129bb9da","f815091b26554425","5c08bb54494d1eab","486a80a5954c162f","7af2a2af119bdf93","1a9d44b4d47e4d71","7baaab594371737d","42772ea9b930cb6d","7ad8f419049f6085","58b6bd56676b5e47","36c3329bfaa2657c",null,"4abce1f82a512aaf"],"translations":["經驗值?","流程攻略","互動地圖","載入中…","載入失敗。","重試"]}</script>
+<script defer src="../scripts/site.js?v=66303a5876afdc1b"></script>
+</head>
+<body data-page="home">
+<header class="masthead"><div class="mast-inner">
+  <a class="brand" href="index.html" aria-current="page"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Underkeep遊戲圖鑑首頁"></a>
+  <button type="button" id="sections-toggle" aria-controls="sections" aria-expanded="false" aria-label="圖鑑分類" hidden>
+    <span class="sections-icon" aria-hidden="true"></span>
+  </button>
+  <nav id="sections" class="sections-links" aria-label="圖鑑分類">
+    <a id="to-map" href="?view=map">地圖</a>
+    <a href="?view=guide#races" data-title="種族加成">種族</a><a href="?view=guide#classes" data-title="職業與技能">職業</a>
+    <a href="?view=guide#traits" data-title="特性與狀態">特性</a>
+    <a href="?view=guide#items" data-title="物品圖鑑">物品</a><a href="?view=guide#shops" data-title="商店販賣">商店</a><a href="?view=guide#recipes" data-title="合成表">合成</a>
+    <a href="?view=guide#enemies" data-title="敵人圖鑑">敵人</a><a href="?view=guide#quests" data-title="任務一覽">任務</a>
+    <a id="to-walkthrough" href="?view=walkthrough">攻略</a>
+  </nav>
+</div></header>
+<p id="view-status" role="status" hidden></p>
+<div id="view">
+<main class="home" tabindex="-1">
+  <section class="home-hero" aria-labelledby="game-title">
+    <h1 id="game-title"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Underkeep遊戲圖鑑" width="334" height="74"></h1>
+    <p>在這款採用戰術回合制戰鬥的地城探索角色扮演遊戲中，踏入危機四伏的奇幻世界。組成冒險隊伍、升級裝備，探索這個完全手工打造的世界。</p>
+    <div class="store-links">
+      <a class="steam-link" href="https://store.steampowered.com/app/2411200/Underkeep/" target="_blank" rel="noopener noreferrer">Steam 商店 <span aria-hidden="true">↗</span></a>
+      <a href="https://www.gog.com/en/game/underkeep" target="_blank" rel="noopener noreferrer">GOG 商店 <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="game-info" aria-labelledby="game-info-title">
+    <h2 id="game-info-title">遊戲資訊</h2>
+    <dl>
+      <div><dt>發售日期</dt><dd><time datetime="2026-11-05">2026 年 11 月 5 日</time></dd></div>
+      <div><dt>開發與發行</dt><dd><a href="https://www.rakeingrass.com/game_underkeep.php" target="_blank" rel="noopener noreferrer">Rake in Grass <span aria-hidden="true">↗</span></a></dd></div>
+      <div><dt>平台</dt><dd>Windows</dd></div>
+      <div><dt>類型</dt><dd>單人地城探索 RPG</dd></div>
+    </dl>
+  </section>
+  <nav class="archive-links" aria-label="攻略資料">
+    <a href="?view=map"><strong>互動地圖</strong><span>查找地城入口、事件與戰利品。</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+    <a href="?view=guide#items"><strong>遊戲圖鑑</strong><span>查閱種族、職業、裝備、合成與任務資料。</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+  </nav>
+  <noscript><p>地圖與遊戲圖鑑需要啟用 JavaScript。</p></noscript>
+</main>
+</div>
+<footer class="site-footer">
+  <div class="footer-credits">
+    <div class="footer-divider" aria-hidden="true"><span></span></div>
+    <p>本站為非官方粉絲資料站，版權歸各權利人所有。遊戲內的繁體中文譯文來自<a href="https://steamcommunity.com/id/comidiot/recommended/2411200" target="_blank" rel="noopener noreferrer">bbfox0703</a>。</p>
+    <p>遊戲版本：1.0.8　網站製作：蕭雲</p>
+  </div>
+  <select id="site-language" aria-label="網站語系"><option lang="cs" value="../cs/">Čeština</option><option lang="de" value="../de/">Deutsch</option><option lang="en" value="../en/">English</option><option lang="es" value="../es/">Español</option><option lang="fr" value="../fr/">Français</option><option lang="ja" value="../ja/">日本語 (非公式)</option><option lang="pl" value="../pl/">Polski</option><option lang="ru" value="../ru/">Русский</option><option lang="zh-TW" value="./" selected>繁體中文 (非官方)</option><option lang="zh-CN" value="../zh-CN/">简体中文 (非官方)</option></select>
+
+</footer>
+<template id="detail-dialog-template">
+<dialog class="detail-dialog" closedby="any">
+  <header>
+    <div class="entry-heading"></div>
+    <form method="dialog"><button class="close-button" aria-label="關閉詳情" autofocus>✕</button></form>
+  </header>
+  <div class="dialog-body"></div>
+</dialog>
+</template>
+</body>
+</html>

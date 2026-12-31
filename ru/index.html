@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="underkeep-version" content="1.0.8">
+<meta name="application-name" content="Энциклопедия Underkeep">
+<meta name="description" content="Интерактивные карты Underkeep, прохождение заданий, условия концовок и сведения о персонажах, снаряжении и противниках.">
+<meta property="og:site_name" content="Энциклопедия Underkeep">
+<meta property="og:title" content="Энциклопедия Underkeep">
+<meta property="og:description" content="Интерактивные карты Underkeep, прохождение заданий, условия концовок и сведения о персонажах, снаряжении и противниках.">
+<link rel="alternate" hreflang="cs" href="https://catchtest.github.io/UnderkeepGameArchive/cs/">
+<link rel="alternate" hreflang="de" href="https://catchtest.github.io/UnderkeepGameArchive/de/">
+<link rel="alternate" hreflang="en" href="https://catchtest.github.io/UnderkeepGameArchive/en/">
+<link rel="alternate" hreflang="es" href="https://catchtest.github.io/UnderkeepGameArchive/es/">
+<link rel="alternate" hreflang="fr" href="https://catchtest.github.io/UnderkeepGameArchive/fr/">
+<link rel="alternate" hreflang="ja" href="https://catchtest.github.io/UnderkeepGameArchive/ja/">
+<link rel="alternate" hreflang="pl" href="https://catchtest.github.io/UnderkeepGameArchive/pl/">
+<link rel="alternate" hreflang="ru" href="https://catchtest.github.io/UnderkeepGameArchive/ru/">
+<link rel="alternate" hreflang="zh-TW" href="https://catchtest.github.io/UnderkeepGameArchive/zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="https://catchtest.github.io/UnderkeepGameArchive/zh-CN/">
+<link rel="alternate" hreflang="x-default" href="https://catchtest.github.io/UnderkeepGameArchive/">
+<title>Энциклопедия Underkeep</title>
+<link rel="icon" type="image/x-icon" href="../images/favicon.ico?v=882af576be1674bc">
+<script>if (location.search || location.hash) document.documentElement.classList.add('enhanced');</script>
+<link rel="stylesheet" href="../css/site.css?v=6cc04f17061d2c6e">
+<script id="underkeep-site-config" type="application/json">{"locale":"ru","xpAmount":"{n} XP","revisions":{"views/walkthrough.html":"719a1d89573f2682"},"packs":["f26ac6970a322ce6","ffc480bb81c9bf32","fe744933a71c0031","33beb2d7f429eb94","0729b19dcd63ded2","27b704b7e23f535a","33e3e1abbc5adf02","c240ddfde2ac0322","8c24cd80991fc36c","4cf3d7084236a215","2c88809f5e782312","349ef8557e53cbc4","b26cd1dcd6fdf0ef","61342f4a4b6588a9","16e3856c3ceed2ca","a6abd18e473716b6","7eac5f19a8030a25","c1b037d663a759e5","10d55edad942d987","a7903e30c2667d25","d73abc14151a90e1","d5bd4ecff4f96c9f","189589556c45087a","4f13d086f8e56416","ef54ac26164834a5","b285ec7bdd194cdb","332307bb51aae9b0","567776e5b2145b8a","2a15f60640b5243f","be5e02053c53084b","bf7baa3d4aff82cd","727e848ee482ce33","c57b3d29f99ebd9e","fb6445e7778bb70f","323a637374a1f1ce","a97d3f9938402fc4","9f5f2ce8d9f09859","56304a74a39c6b6e","3e2f21710a0e54c6","40d0348b35ed905f","3ce795fbf826d228","364589e5d1d6235d","8876dd797676bbc4","517da4b70affc08b","abb1705fb5661e65","cbf0e17c914ade37","6275b4db90a12df1",null,"f21469fa4813408a"],"translations":["опыт[а]?","Прохождение игры","Интерактивная карта","Загрузка…","Не удалось загрузить.","Повторить"]}</script>
+<script defer src="../scripts/site.js?v=66303a5876afdc1b"></script>
+</head>
+<body data-page="home">
+<header class="masthead"><div class="mast-inner">
+  <a class="brand" href="index.html" aria-current="page"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Энциклопедия Underkeep — главная"></a>
+  <button type="button" id="sections-toggle" aria-controls="sections" aria-expanded="false" aria-label="Навигация по архиву" hidden>
+    <span class="sections-icon" aria-hidden="true"></span>
+  </button>
+  <nav id="sections" class="sections-links" aria-label="Навигация по архиву">
+    <a id="to-map" href="?view=map">Карта</a>
+    <a href="?view=guide#races" data-title="Расовые бонусы">Расы</a><a href="?view=guide#classes" data-title="Классы и навыки">Классы</a>
+    <a href="?view=guide#traits" data-title="Черты и состояния">Черты</a>
+    <a href="?view=guide#items" data-title="Каталог предметов">Предметы</a><a href="?view=guide#shops" data-title="Ассортимент магазинов">Магазины</a><a href="?view=guide#recipes" data-title="Рецепты">Ремесло</a>
+    <a href="?view=guide#enemies" data-title="Бестиарий">Враги</a><a href="?view=guide#quests" data-title="Список заданий">Задания</a>
+    <a id="to-walkthrough" href="?view=walkthrough">Прохождение</a>
+  </nav>
+</div></header>
+<p id="view-status" role="status" hidden></p>
+<div id="view">
+<main class="home" tabindex="-1">
+  <section class="home-hero" aria-labelledby="game-title">
+    <h1 id="game-title"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Энциклопедия Underkeep" width="334" height="74"></h1>
+    <p>Возглавьте отряд искателей приключений в созданном вручную фэнтезийном мире. Исследуйте подземелья, улучшайте снаряжение и участвуйте в тактических пошаговых боях.</p>
+    <div class="store-links">
+      <a class="steam-link" href="https://store.steampowered.com/app/2411200/Underkeep/" target="_blank" rel="noopener noreferrer">Магазин Steam <span aria-hidden="true">↗</span></a>
+      <a href="https://www.gog.com/en/game/underkeep" target="_blank" rel="noopener noreferrer">Магазин GOG <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="game-info" aria-labelledby="game-info-title">
+    <h2 id="game-info-title">Об игре</h2>
+    <dl>
+      <div><dt>Дата выхода</dt><dd><time datetime="2026-11-05">5 ноября 2026 года</time></dd></div>
+      <div><dt>Разработчик и издатель</dt><dd><a href="https://www.rakeingrass.com/game_underkeep.php" target="_blank" rel="noopener noreferrer">Rake in Grass <span aria-hidden="true">↗</span></a></dd></div>
+      <div><dt>Платформа</dt><dd>Windows</dd></div>
+      <div><dt>Тип</dt><dd>Ролевая игра об исследовании подземелий для одного игрока</dd></div>
+    </dl>
+  </section>
+  <nav class="archive-links" aria-label="Просмотреть архив">
+    <a href="?view=map"><strong>Интерактивная карта</strong><span>Найдите входы в подземелья, события и добычу.</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+    <a href="?view=guide#items"><strong>Энциклопедия игры</strong><span>Сведения о расах, классах, снаряжении, рецептах и заданиях.</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+  </nav>
+  <noscript><p>Включите JavaScript, чтобы пользоваться картами и энциклопедией игры.</p></noscript>
+</main>
+</div>
+<footer class="site-footer">
+  <div class="footer-credits">
+    <div class="footer-divider" aria-hidden="true"><span></span></div>
+    <p>Это неофициальная фанатская энциклопедия. Все права принадлежат их владельцам.</p>
+    <p>Версия игры 1.0.8 · Автор сайта: 蕭雲</p>
+  </div>
+  <select id="site-language" aria-label="Язык сайта"><option lang="cs" value="../cs/">Čeština</option><option lang="de" value="../de/">Deutsch</option><option lang="en" value="../en/">English</option><option lang="es" value="../es/">Español</option><option lang="fr" value="../fr/">Français</option><option lang="ja" value="../ja/">日本語 (非公式)</option><option lang="pl" value="../pl/">Polski</option><option lang="ru" value="./" selected>Русский</option><option lang="zh-TW" value="../zh-TW/">繁體中文 (非官方)</option><option lang="zh-CN" value="../zh-CN/">简体中文 (非官方)</option></select>
+
+</footer>
+<template id="detail-dialog-template">
+<dialog class="detail-dialog" closedby="any">
+  <header>
+    <div class="entry-heading"></div>
+    <form method="dialog"><button class="close-button" aria-label="Закрыть подробности" autofocus>✕</button></form>
+  </header>
+  <div class="dialog-body"></div>
+</dialog>
+</template>
+</body>
+</html>

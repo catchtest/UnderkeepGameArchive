@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>流程攻略</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">劇透提示</h2>
+    <p>本頁包含解謎答案、劇情分歧與四種主線結局。</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">顯示</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">主線總覽</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> 原尺寸</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="主線流程圖">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=5b77370031465497" alt="主線流程圖">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">結局路線</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> 原尺寸</label>
+      </div>
+      <p>從高塔入口登上高塔第五層，面見深堡大法師。三名守護者的生死與隊伍的選擇會決定四種結局中的哪一種。 若三名守護者都還活著，先問發生了什麼、接下來該怎麼做，再答應協助大法師。</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=459e1b495fa28ca2" alt="結局路線圖">
+      </div>
+      <p>建議在見大法師前留存檔。若曾殺死守護者，想走合作路線要讀取擊殺前的存檔。擊敗大法師時，若隊伍沒有攜帶裂魂斧，高塔就會崩塌。 下樓前再另存一份存檔。進入塔底大廳後，就無法回到樓上。</p>
+      <p>由力量至少 8 的隊員裝備「裂魂斧——深爐之斧」，調整站位，讓打開的傳送門在托倫・馬利克正後方，再用「虛空脈衝」把活著的托倫推上感應格（-1, -12）。</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">可選支線任務</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> 原尺寸</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">村長艾德倫的三個委託</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=011a6b42708d5e0e" alt="村長艾德倫的三項委託流程圖">
+        </div>
+        <h3 id="mushrooms-title">巴洛、五朵蘑菇與「泥沼末冠・蛙王」</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=cca88b6360b1f567" alt="巴洛、五朵蘑菇與「泥沼末冠・蛙王」流程圖">
+        </div>
+        <p>向蛙王獻血時，先選法師、血法師或蛞蝓人的專屬對話，接受心靈感應，再靠近噴泉。</p>
+        <h3 id="jacob-title">雅各、凱勒巴與源核</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=507b9e374bd4bb94" alt="雅各、凱勒巴與源核流程圖">
+        </div>
+        <p>饒過源核會先讓任務失敗。之後可以回去殺死源核，任務會改為完成，結局也會按已擊殺守護者判定。600 經驗值只在第一次做選擇時發放。</p>
+        <h3 id="wards-title">凱勒巴的「西方的結界」</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=efbc5c0efec859fe" alt="凱勒巴的「西方的結界」流程圖">
+        </div>
+        <h3 id="dwarves-title">矮人遠征、古龍與靈魂熔爐</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=b4db87e703a99757" alt="矮人遠征隊、古龍與靈魂熔爐流程圖">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

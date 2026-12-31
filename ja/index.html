@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="underkeep-version" content="1.0.8">
+<meta name="application-name" content="Underkeepゲーム図鑑">
+<meta name="description" content="Underkeepのインタラクティブマップ、クエストとエンディングの攻略、キャラクター・装備・敵のデータを掲載しています。">
+<meta property="og:site_name" content="Underkeepゲーム図鑑">
+<meta property="og:title" content="Underkeepゲーム図鑑">
+<meta property="og:description" content="Underkeepのインタラクティブマップ、クエストとエンディングの攻略、キャラクター・装備・敵のデータを掲載しています。">
+<link rel="alternate" hreflang="cs" href="https://catchtest.github.io/UnderkeepGameArchive/cs/">
+<link rel="alternate" hreflang="de" href="https://catchtest.github.io/UnderkeepGameArchive/de/">
+<link rel="alternate" hreflang="en" href="https://catchtest.github.io/UnderkeepGameArchive/en/">
+<link rel="alternate" hreflang="es" href="https://catchtest.github.io/UnderkeepGameArchive/es/">
+<link rel="alternate" hreflang="fr" href="https://catchtest.github.io/UnderkeepGameArchive/fr/">
+<link rel="alternate" hreflang="ja" href="https://catchtest.github.io/UnderkeepGameArchive/ja/">
+<link rel="alternate" hreflang="pl" href="https://catchtest.github.io/UnderkeepGameArchive/pl/">
+<link rel="alternate" hreflang="ru" href="https://catchtest.github.io/UnderkeepGameArchive/ru/">
+<link rel="alternate" hreflang="zh-TW" href="https://catchtest.github.io/UnderkeepGameArchive/zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="https://catchtest.github.io/UnderkeepGameArchive/zh-CN/">
+<link rel="alternate" hreflang="x-default" href="https://catchtest.github.io/UnderkeepGameArchive/">
+<title>Underkeepゲーム図鑑</title>
+<link rel="icon" type="image/x-icon" href="../images/favicon.ico?v=882af576be1674bc">
+<script>if (location.search || location.hash) document.documentElement.classList.add('enhanced');</script>
+<link rel="stylesheet" href="../css/site.css?v=6cc04f17061d2c6e">
+<script id="underkeep-site-config" type="application/json">{"locale":"ja","xpAmount":"経験値{n}","revisions":{"views/walkthrough.html":"f8d57bff80d81778"},"packs":["07102c45491a95df","f32ffd04f8bf76be","fa203051f015dd47","8d8224845cbe5a52","3adb9ecf1a2069c2","b6cef61a8afedce9","d5c2a322f03072fd","1f9fa0fad17ea5e9","359d100418781971","f8189184ad41c619","ab1e5af46ad5d9e8","ce47990b2a7cc7f4","764709e2bf27632b","baefd07604c6e147","2a3428b36a678a90","d6cf14b8f8a7010f","14514f0a8cb9dc28","c136697a287cfcde","60a406635b66715e","164e4432585504a6","868aa9a600fd402b","10b63684050d1b6a","8031e61e5dd26461","a332bdeffb90f900","4f6faed589ba81d3","b7349fd76ed54d7a","8b983cb481825117","412bbeac1c01e9dc","d394d7913fe79f7a","58da81f1e7514fd0","197174fe4f337225","c28a2ee4d3288c6a","34d678cee7322099","55c1966dc6c3fbef","6332d1b610ee7ef0","ac4386065cc266f3","e884deebd4fa4eeb","39a6c9b042c33997","4cdabf0e28fb714b","d41482ca1ff3238a","1a4039135a6fb53a","92f544927da665b4","f388f832b610ff78","691a52142a69d5a3","e91d3382a2e87eb7","49391ec2c9b08c1a","a62066e5d29900b0",null,"d14871b17ce08b6b"],"translations":["経験値","攻略","インタラクティブマップ","読み込み中…","読み込みに失敗しました。","再試行"]}</script>
+<script defer src="../scripts/site.js?v=66303a5876afdc1b"></script>
+</head>
+<body data-page="home">
+<header class="masthead"><div class="mast-inner">
+  <a class="brand" href="index.html" aria-current="page"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Underkeepゲーム図鑑のトップページ"></a>
+  <button type="button" id="sections-toggle" aria-controls="sections" aria-expanded="false" aria-label="図鑑のカテゴリ" hidden>
+    <span class="sections-icon" aria-hidden="true"></span>
+  </button>
+  <nav id="sections" class="sections-links" aria-label="図鑑のカテゴリ">
+    <a id="to-map" href="?view=map">マップ</a>
+    <a href="?view=guide#races" data-title="種族ボーナス">種族</a><a href="?view=guide#classes" data-title="職業とスキル">職業</a>
+    <a href="?view=guide#traits" data-title="特性と状態異常">特性</a>
+    <a href="?view=guide#items" data-title="アイテム図鑑">アイテム</a><a href="?view=guide#shops" data-title="店の商品">店</a><a href="?view=guide#recipes" data-title="レシピ一覧">調合</a>
+    <a href="?view=guide#enemies" data-title="敵図鑑">敵</a><a href="?view=guide#quests" data-title="クエスト一覧">クエスト</a>
+    <a id="to-walkthrough" href="?view=walkthrough">攻略</a>
+  </nav>
+</div></header>
+<p id="view-status" role="status" hidden></p>
+<div id="view">
+<main class="home" tabindex="-1">
+  <section class="home-hero" aria-labelledby="game-title">
+    <h1 id="game-title"><img src="../images/logo.webp?v=aaec4871277eff6d" alt="Underkeepゲーム図鑑" width="334" height="74"></h1>
+    <p>冒険者のパーティーを組み、手作りのファンタジー世界を探索するダンジョンRPG。装備を強化し、戦術的なターン制バトルでダンジョンの奥へ進もう。</p>
+    <div class="store-links">
+      <a class="steam-link" href="https://store.steampowered.com/app/2411200/Underkeep/" target="_blank" rel="noopener noreferrer">Steamストア <span aria-hidden="true">↗</span></a>
+      <a href="https://www.gog.com/en/game/underkeep" target="_blank" rel="noopener noreferrer">GOGストア <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="game-info" aria-labelledby="game-info-title">
+    <h2 id="game-info-title">ゲーム情報</h2>
+    <dl>
+      <div><dt>発売日</dt><dd><time datetime="2026-11-05">2026年11月5日</time></dd></div>
+      <div><dt>開発・販売元</dt><dd><a href="https://www.rakeingrass.com/game_underkeep.php" target="_blank" rel="noopener noreferrer">Rake in Grass <span aria-hidden="true">↗</span></a></dd></div>
+      <div><dt>プラットフォーム</dt><dd>Windows</dd></div>
+      <div><dt>種類</dt><dd>シングルプレイヤーのダンジョン探索RPG</dd></div>
+    </dl>
+  </section>
+  <nav class="archive-links" aria-label="攻略・データ">
+    <a href="?view=map"><strong>インタラクティブマップ</strong><span>ダンジョンの出入口、イベント、戦利品を探す。</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+    <a href="?view=guide#items"><strong>ゲーム図鑑</strong><span>種族、職業、装備、調合、クエストの情報を調べる。</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+  </nav>
+  <noscript><p>マップとゲーム図鑑を利用するにはJavaScriptを有効にしてください。</p></noscript>
+</main>
+</div>
+<footer class="site-footer">
+  <div class="footer-credits">
+    <div class="footer-divider" aria-hidden="true"><span></span></div>
+    <p>当サイトはファンが制作した非公式の資料サイトです。著作権は各権利者に帰属します。ゲーム内の日本語表記は<a href="https://steamcommunity.com/id/comidiot/recommended/2411200" target="_blank" rel="noopener noreferrer">bbfox0703</a>の非公式日本語訳を参考にしています。</p>
+    <p>ゲームバージョン：1.0.8　サイト制作：蕭雲</p>
+  </div>
+  <select id="site-language" aria-label="サイトの言語"><option lang="cs" value="../cs/">Čeština</option><option lang="de" value="../de/">Deutsch</option><option lang="en" value="../en/">English</option><option lang="es" value="../es/">Español</option><option lang="fr" value="../fr/">Français</option><option lang="ja" value="./" selected>日本語 (非公式)</option><option lang="pl" value="../pl/">Polski</option><option lang="ru" value="../ru/">Русский</option><option lang="zh-TW" value="../zh-TW/">繁體中文 (非官方)</option><option lang="zh-CN" value="../zh-CN/">简体中文 (非官方)</option></select>
+
+</footer>
+<template id="detail-dialog-template">
+<dialog class="detail-dialog" closedby="any">
+  <header>
+    <div class="entry-heading"></div>
+    <form method="dialog"><button class="close-button" aria-label="詳細を閉じる" autofocus>✕</button></form>
+  </header>
+  <div class="dialog-body"></div>
+</dialog>
+</template>
+</body>
+</html>

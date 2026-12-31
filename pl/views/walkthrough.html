@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>Poradnik do gry</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">Uwaga na spoilery</h2>
+    <p>Poradnik zdradza rozwiązania zagadek, rozgałęzienia fabuły i wszystkie cztery zakończenia.</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">Pokaż</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">Główny wątek</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> Rzeczywisty rozmiar</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="Schemat głównej fabuły">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=56271910865aa5ff" alt="Schemat głównej fabuły">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">Ścieżki do zakończeń</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> Rzeczywisty rozmiar</label>
+      </div>
+      <p>Od wejścia do wieży udaj się do lokacji „Wieża Piętro 5”, by spotkać Arcymaga z Underkeep. Los trzech strażników i decyzje drużyny przesądzą o tym, które z czterech zakończeń zobaczysz. Jeśli wszyscy trzej strażnicy żyją, zapytaj, co się dzieje i co trzeba zrobić. Następnie zgódź się pomóc Arcymagowi.</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=a599d8782abf6015" alt="Ścieżki do zakończeń">
+      </div>
+      <p>Zapisz grę przed spotkaniem z arcymagiem. Jeśli chcesz zawrzeć sojusz, a któryś ze strażników zginął, wczytaj zapis sprzed jego śmierci. Wieża zawali się, jeśli pokonasz arcymaga, gdy nikt w drużynie nie ma broni „Rozjemca, Topór z Kuźni Dusz”. Przed zejściem zrób osobny zapis. Po dotarciu do sali pod wieżą nie można już wrócić na górę.</p>
+      <p>Wyposaż członka drużyny o sile co najmniej 8 w „Rozjemca, Topór z Kuźni Dusz”. Ustaw się tak, by otwarty portal znalazł się tuż za Torrenem Malikiem. Użyj „Pchnięcie Pustki”, aby wepchnąć go żywego na pole aktywacyjne (-1, -12).</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">Opcjonalne zadania poboczne</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> Rzeczywisty rozmiar</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">Trzy zlecenia burmistrza Aldrena</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=233eec481d8a75de" alt="Trzy zlecenia burmistrza Aldrena">
+        </div>
+        <h3 id="mushrooms-title">Barlo, pięć grzybów i Żabi Król, Ostatnia Korona Mokradeł</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=82bb43ddf6318b37" alt="Barlo, pięć grzybów i Żabi Król, Ostatnia Korona Mokradeł">
+        </div>
+        <p>Aby ofiarować krew, wybierz w rozmowie z Żabim Królem opcję Czarodzieja, Krwawego Maga lub Ślimaka. Zaakceptuj kontakt telepatyczny i podejdź do fontanny.</p>
+        <h3 id="jacob-title">Jacob, Khelebar i Źródło</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=a1e8fad8117da2c3" alt="Jacob, Khelebar i Źródło">
+        </div>
+        <p>Jeśli oszczędzisz Źródło, zadanie zostanie oznaczone jako nieudane. Możesz później wrócić i zabić Źródło, by ukończyć zadanie. Przy wyborze zakończenia gra potraktuje to jako zabicie strażnika. Nagrodę w wysokości 600 punktów doświadczenia otrzymasz tylko przy pierwszym wyborze.</p>
+        <h3 id="wards-title">Khelebar: Zachodnia Straż</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=fefd4bbf7b9f9cf2" alt="Khelebar: Zachodnia Straż">
+        </div>
+        <h3 id="dwarves-title">Ekspedycja krasnoludów, pradawny smok i Kuźnia Dusz</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=9cf87c7b51374e22" alt="Ekspedycja krasnoludów, pradawny smok i Kuźnia Dusz">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

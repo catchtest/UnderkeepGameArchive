@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1264" height="1050" viewBox="0 0 1264 1050" role="img" aria-labelledby="title" lang="pl">
+  <title id="title">Ścieżki do zakończeń</title>
+  <style>
+    :root { background: #131d24; }
+    text { font: 16px "Segoe UI", "Microsoft JhengHei UI", sans-serif; fill: #dce4e7; text-anchor: middle; }
+    .paths { fill: none; stroke: #91a7a0; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+    .branch { stroke-dasharray: 4 4; }
+    .nodes rect { fill: #1e2b33; stroke: #50646b; }
+    .hub rect { fill: #283a40; stroke: #839d99; }
+    .hub text:first-of-type, .decision text { font-weight: 600; }
+    .nodes .decision rect { fill: #19272e; stroke: #96b2ae; stroke-dasharray: 3 3; }
+    .nodes .goal rect { fill: #39342b; stroke: #e5bb70; stroke-width: 1.5; }
+    .goal text:first-of-type { fill: #f0ce91; font-weight: 600; }
+    .labels rect { fill: #15222a; stroke: #486169; }
+    .labels text, .nodes .detail { font-size: 14px; fill: #c2d0d2; }
+  
+  .flow-copy {
+    display: flex; flex-direction: column; justify-content: center;
+    height: 100%; box-sizing: border-box; padding: 0 8px;
+    color: #dce4e7; font: 16px/18px "Segoe UI", "Microsoft JhengHei UI", sans-serif;
+    text-align: center; overflow-wrap: anywhere;
+  }
+  .flow-copy .detail { color: #c2d0d2; font-size: 14px; }
+  .hub .flow-copy > :first-child, .decision .flow-copy > * { font-weight: 600; }
+  .goal .flow-copy > :first-child { color: #f0ce91; font-weight: 600; }
+  .labels .flow-copy { padding: 0; color: #c2d0d2; font-size: 14px; line-height: 16px; }
+  .flow-label {
+    box-sizing: border-box; min-height: 24px; padding: 3px 7px;
+    border: 1px solid #486169; border-radius: 12px; background: #15222a;
+  }
+</style>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#36434a" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#91a7a0" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots)" />
+  <g class="paths">
+    <path id="L_top_guardians_0" d="M364.032 84 V127.037" />
+    <path id="L_guardians_battle_0" d="M293.248 209.037 V243.757 H251.536 V475.282" />
+    <path id="L_guardians_choice_0" d="M438.608 209.037 V253.037 H726.8 V297.037" />
+    <path id="L_choice_battle_0" d="M678.768 357.037 V417.419 H336.224 V475.282" />
+    <path id="L_choice_ally_0" d="M747.024 357.037 V420.349 H948 V464.349" />
+    <path id="L_battle_weapon_0" d="M290.72 535.415 V591.392" />
+    <path id="L_weapon_collapse_0" d="M236.368 673.392 V723.027 H150.416 V821.308" />
+    <path id="L_weapon_below_0" d="M345.072 673.392 V724.354 H447.456 V811.741" />
+    <path id="L_below_party_0" d="M447.456 893.741 V939.519" />
+    <path id="L_ally_mage_0" d="M893.648 546.349 V569.235 H755.872 V811.741" />
+    <path id="L_ally_best_0" d="M1003.616 546.349 V569.235 H1088.304 V811.741" />
+  </g>
+  <g class="labels">
+    <g>
+      <foreignObject x="182.648" y="327.60499999999996" width="137.776" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Zginął co najmniej jeden strażnik</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="528.984" y="213.037" width="107.44" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Wszyscy przeżyli</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="425.968" y="377.419" width="163.056" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Odmów lub dobądź broni</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="793.16" y="380.349" width="108.704" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Zgódź się</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="100.416" y="727.741" width="100" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Nie</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="397.456" y="725.061" width="100" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Tak</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="665.496" y="652.361" width="180.752" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Zredukuj zdrowie Torrena do 0</div></div></div></foreignObject></g>
+    <g>
+      <foreignObject x="969.488" y="652.361" width="237.632" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Użyj zdolności „Pchnięcie Pustki”,</div>
+      <div>by wepchnąć żywego Torrena w portal</div></div></div></foreignObject></g>
+  </g>
+  <g class="nodes">
+    <g id="top" class="hub">
+      <rect x="230.048" y="24" width="267.968" height="60.000" rx="6" /><foreignObject x="230.048" y="24" width="267.968" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Wieża Piętro 5: spotkaj Arcymaga z Underkeep</div></div></foreignObject></g>
+    <g id="guardians" class="decision">
+      <rect x="230.048" y="127.037" width="267.968" height="82.000" rx="10" /><foreignObject x="230.048" y="127.037" width="267.968" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Źródło, Stwór z Bagien, Smok</div>
+      <div>Czy cała trójka żyje?</div></div></foreignObject></g>
+    <g id="choice" class="decision">
+      <rect x="619.36" y="297.037" width="214.88" height="60.000" rx="10" /><foreignObject x="619.36" y="297.037" width="214.88" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Co odpowiesz arcymagowi?</div></div></foreignObject></g>
+    <g id="battle" class="hub">
+      <rect x="152.944" y="475.282" width="275.552" height="60.133" rx="6" /><foreignObject x="152.944" y="475.282" width="275.552" height="60.133"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Pokonaj arcymaga w walce</div></div></foreignObject></g>
+    <g id="ally" class="hub">
+      <rect x="791.264" y="464.349" width="313.472" height="82.000" rx="6" /><foreignObject x="791.264" y="464.349" width="313.472" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Arcymag otwiera przejście</div>
+      <div class="detail">Wróć do wejścia i zejdź do Torrena</div></div></foreignObject></g>
+    <g id="weapon" class="decision">
+      <rect x="171.904" y="591.392" width="237.632" height="82.000" rx="10" /><foreignObject x="171.904" y="591.392" width="237.632" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Rozmowa po walce</div>
+      <div>Masz broń „Rozjemca, Topór z Kuźni Dusz”?</div></div></foreignObject></g>
+    <g id="collapse">
+      <rect x="34.128" y="821.308" width="232.576" height="62.866" rx="6" /><foreignObject x="34.128" y="821.308" width="232.576" height="62.866"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Najgorsze zakończenie: wieża się wali</div></div></foreignObject></g>
+    <g id="below">
+      <rect x="316.632" y="811.741" width="261.648" height="82.000" rx="6" /><foreignObject x="316.632" y="811.741" width="261.648" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Wróć do wejścia i zejdź na dół</div>
+      <div class="detail">Torren: zabić/wepchnąć żywego</div></div></foreignObject></g>
+    <g id="party">
+      <rect x="309.048" y="939.519" width="276.816" height="82.000" rx="6" /><foreignObject x="309.048" y="939.519" width="276.816" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Zwykłe zakończenie A</div>
+      <div class="detail">Drużyna wchodzi do portalu, by go zapieczętować</div></div></foreignObject></g>
+    <g id="mage">
+      <rect x="625.68" y="811.741" width="260.384" height="82.000" rx="6" /><foreignObject x="625.68" y="811.741" width="260.384" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Zwykłe zakończenie B</div>
+      <div class="detail">Arcymag wchodzi do portalu, by go zapieczętować</div></div></foreignObject></g>
+    <g id="best" class="goal">
+      <rect x="948" y="811.741" width="280.608" height="82.000" rx="6" /><foreignObject x="948" y="811.741" width="280.608" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Najlepsze zakończenie</div>
+      <div class="detail">Arcymag pieczętuje portal od zewnątrz</div></div></foreignObject></g>
+  </g>
+</svg>

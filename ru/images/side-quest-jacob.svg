@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="777" height="668" viewBox="0 0 777 668" role="img" aria-labelledby="title" lang="ru">
+  <title id="title">Джейкоб, Келебар и Источник</title>
+  <style>
+    :root { background: #131d24; }
+    text { font: 16px "Segoe UI", "Microsoft JhengHei UI", sans-serif; fill: #dce4e7; text-anchor: middle; }
+    .paths { fill: none; stroke: #91a7a0; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+    .branch { stroke-dasharray: 4 4; }
+    .nodes rect { fill: #1e2b33; stroke: #50646b; }
+    .hub rect { fill: #283a40; stroke: #839d99; }
+    .hub text:first-of-type, .decision text { font-weight: 600; }
+    .nodes .decision rect { fill: #19272e; stroke: #96b2ae; stroke-dasharray: 3 3; }
+    .nodes .goal rect { fill: #39342b; stroke: #e5bb70; stroke-width: 1.5; }
+    .goal text:first-of-type { fill: #f0ce91; font-weight: 600; }
+    .labels rect { fill: #15222a; stroke: #486169; }
+    .labels text, .nodes .detail { font-size: 14px; fill: #c2d0d2; }
+  
+  .flow-copy {
+    display: flex; flex-direction: column; justify-content: center;
+    height: 100%; box-sizing: border-box; padding: 0 8px;
+    color: #dce4e7; font: 16px/18px "Segoe UI", "Microsoft JhengHei UI", sans-serif;
+    text-align: center; overflow-wrap: anywhere;
+  }
+  .flow-copy .detail { color: #c2d0d2; font-size: 14px; }
+  .hub .flow-copy > :first-child, .decision .flow-copy > * { font-weight: 600; }
+  .goal .flow-copy > :first-child { color: #f0ce91; font-weight: 600; }
+  .labels .flow-copy { padding: 0; color: #c2d0d2; font-size: 14px; line-height: 16px; }
+  .flow-label {
+    box-sizing: border-box; min-height: 24px; padding: 3px 7px;
+    border: 1px solid #486169; border-radius: 12px; background: #15222a;
+  }
+</style>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#36434a" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#91a7a0" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots)" />
+  <g transform="translate(-27 0)">
+    <g class="paths">
+      <path id="L_shack_rescue" d="M204 110.5 V194.73" />
+      <path id="L_chest_rescue" d="M549 95.5 V182.008 H256.5 V194.73" class="branch" />
+      <path id="L_rescue_visits" d="M204 276.73 V319.968" />
+      <path id="L_rescue_source" d="M309 235.73 H549 V347.302" />
+      <path id="L_source_kill" d="M519 429.302 V459.075 H420 V539.075" />
+      <path id="L_source_spare" d="M579 429.302 V459.075 H679.5 V539.075" />
+      <path id="L_spare_revisit_kill" class="branch" d="M679.5 621.075 V645.335 H420 V621.075" />
+    </g>
+    <g class="labels">
+      <g>
+        <foreignObject x="469.5" y="110.72999999999999" width="159" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>При спасении можно вернуть топор</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="363" y="455.075" width="114" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Убить: Источник</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="622.5" y="455.075" width="114" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>Пощадить: Источник</div></div></div></foreignObject></g>
+    </g>
+    <g class="nodes">
+      <g id="shack" class="hub">
+        <rect x="109.5" y="20.5" width="189" height="90.000" rx="6" /><foreignObject x="109.5" y="20.5" width="189" height="90"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Неприятности у хижины</div>
+        <div class="detail">Прочтите письмо и навестите Келебара</div></div></foreignObject></g>
+      <g id="rescue" class="hub">
+        <rect x="99" y="194.73" width="210" height="82.000" rx="6" /><foreignObject x="99" y="194.73" width="210" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Тени Юга</div>
+        <div class="detail">Освободите Джейкоба из камеры</div></div></foreignObject></g>
+      <g id="chest">
+        <rect x="396" y="35.5" width="306" height="60.000" rx="6" /><foreignObject x="396" y="35.5" width="306" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Лес Клыкорня: найдите «Ручной топор Джей»</div></div></foreignObject></g>
+      <g id="visits" class="goal">
+        <rect x="57" y="319.968" width="294" height="136.667" rx="6" /><foreignObject x="57" y="319.968" width="294" height="136.667"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>После спасения можно навестить каждого по отдельности</div>
+        <div class="detail">Келебар: Амулет мудреца</div>
+        <div class="detail">Джейкоб: Длинный лук Джейкоба</div>
+        <div class="detail">После гибели Источника Джейкоб даст «Оберег рейнджера»</div></div></foreignObject></g>
+      <g id="source" class="hub">
+        <rect x="433.5" y="347.302" width="231" height="82.000" rx="6" /><foreignObject x="433.5" y="347.302" width="231" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Сердце Источника</div>
+        <div class="detail">Покои Вечного Сна: исследуйте Источник</div></div></foreignObject></g>
+      <g id="kill" class="goal">
+        <rect x="336" y="539.075" width="168" height="82.000" rx="6" /><foreignObject x="336" y="539.075" width="168" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Задание выполнено</div>
+        <div class="detail">Можно доложить Келебару</div></div></foreignObject></g>
+      <g id="spare" class="goal">
+        <rect x="585" y="539.075" width="189" height="82.000" rx="6" /><foreignObject x="585" y="539.075" width="189" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>Задание провалено</div>
+        <div class="detail">Один страж пощажён</div></div></foreignObject></g>
+    </g>
+  </g>
+</svg>

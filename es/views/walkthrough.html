@@ -1,0 +1,61 @@
+<main class="book" tabindex="-1">
+  <header class="banner"><h1>Guía del juego</h1></header>
+  <section id="spoiler-notice" aria-labelledby="spoiler-title" hidden>
+    <h2 id="spoiler-title">Aviso de spoilers</h2>
+    <p>Esta guía revela las soluciones de los acertijos, las ramificaciones de la historia y los cuatro finales.</p>
+    <button type="button" id="reveal-walkthrough" aria-controls="walkthrough-content">Mostrar</button>
+  </section>
+  <div id="walkthrough-content" hidden>
+    <section class="walkthrough-flow" aria-labelledby="flow-title">
+      <div class="flow-heading">
+        <h2 id="flow-title" tabindex="-1">Trama principal</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="flow-viewport"> Tamaño real</label>
+      </div>
+      <div id="flow-viewport" class="flow-viewport" tabindex="0" role="region" aria-label="Diagrama de la historia principal">
+        <img loading="lazy" decoding="async" src="images/story-flow.svg?v=3a0ca4f72d957f08" alt="Diagrama de la historia principal">
+      </div>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="ending-title">
+      <div class="flow-heading">
+        <h2 id="ending-title">Rutas a los finales</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="ending-viewport"> Tamaño real</label>
+      </div>
+      <p>Sube desde la entrada de la torre hasta «Nivel 5 de la Torre» para encontrarte con el Archimago de Underkeep. El destino de los tres guardianes y las decisiones del grupo determinan cuál de los cuatro finales verás. Si los tres guardianes siguen vivos, pregunta qué sucede y qué debes hacer. Después, acepta ayudar al archimago.</p>
+      <div id="ending-viewport" class="flow-viewport" tabindex="0" role="region" aria-labelledby="ending-title">
+        <img loading="lazy" decoding="async" src="images/ending-flow.svg?v=eda9a59dc26b45db" alt="Rutas a los finales">
+      </div>
+      <p>Guarda la partida antes de hablar con el archimago. Si mataste a un guardián, carga una partida anterior a su muerte para aliarte con el archimago. La torre se derrumba si derrotas al archimago sin llevar «Partealmas, hacha de la Forja Profunda». Guarda otra partida antes de bajar. Una vez que llegues a la sala bajo la torre, no podrás volver a subir.</p>
+      <p>Equipa «Partealmas, hacha de la Forja Profunda» en un miembro del grupo con al menos 8 puntos de Fuerza. Colócate de modo que el portal abierto quede justo detrás de Torren Malik. Usa «Pulso vacío» para empujarlo vivo hasta la casilla de activación (-1, -12).</p>
+    </section>
+    <section class="walkthrough-flow" aria-labelledby="side-quest-title">
+      <div class="flow-heading">
+        <h2 id="side-quest-title">Misiones secundarias opcionales</h2>
+        <label class="flow-size"><input type="checkbox" checked aria-controls="side-quest-charts"> Tamaño real</label>
+      </div>
+      <div id="side-quest-charts">
+        <h3 id="mayor-title">Los tres encargos del alcalde Aldren</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mayor-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mayor.svg?v=4fac943016b3b5ce" alt="Los tres encargos del alcalde Aldren">
+        </div>
+        <h3 id="mushrooms-title">Barlo, los cinco hongos y el Soberrano, Última Corona del Pantano</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="mushrooms-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-mushrooms.svg?v=8c12b5062b8c870c" alt="Barlo, los cinco hongos y el Soberrano, Última Corona del Pantano">
+        </div>
+        <p>Para ofrecer sangre, elige la opción de diálogo de mago, mago de sangre u hombre babosa al hablar con el Soberrano. Acepta el contacto mental y acércate a la fuente.</p>
+        <h3 id="jacob-title">Jacob, Khelebar y la Fuente</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="jacob-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-jacob.svg?v=57d72cb925defb2d" alt="Jacob, Khelebar y la Fuente">
+        </div>
+        <p>Si perdonas a la Fuente, la misión figura como fallida. Puedes regresar y matarla para completar la misión. Su muerte contará como la de un guardián de cara al final. Los 600 puntos de experiencia se otorgan solo en la primera decisión.</p>
+        <h3 id="wards-title">Khelebar: Barrios del Oeste</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="wards-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-wards.svg?v=81a692c4cdf42476" alt="Khelebar: Barrios del Oeste">
+        </div>
+        <h3 id="dwarves-title">La expedición enana, el dragón antiguo y la Forja de Almas</h3>
+        <div class="flow-viewport" tabindex="0" role="region" aria-labelledby="dwarves-title">
+          <img loading="lazy" decoding="async" src="images/side-quest-dwarves.svg?v=4e0aa43ed6bbb09b" alt="La expedición enana, el dragón antiguo y la Forja de Almas">
+        </div>
+      </div>
+    </section>
+  </div>
+</main>

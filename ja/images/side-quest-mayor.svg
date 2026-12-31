@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="531" height="785" viewBox="0 0 531 785" role="img" aria-labelledby="title" lang="ja">
+  <title id="title">アルドレン村長の三つの依頼</title>
+  <style>
+    :root { background: #131d24; }
+    text { font: 16px "Segoe UI", "Microsoft JhengHei UI", sans-serif; fill: #dce4e7; text-anchor: middle; }
+    .paths { fill: none; stroke: #91a7a0; stroke-width: 1.7; stroke-linejoin: round; marker-end: url(#arrow); }
+    .branch { stroke-dasharray: 4 4; }
+    .nodes rect { fill: #1e2b33; stroke: #50646b; }
+    .hub rect { fill: #283a40; stroke: #839d99; }
+    .hub text:first-of-type, .decision text { font-weight: 600; }
+    .nodes .decision rect { fill: #19272e; stroke: #96b2ae; stroke-dasharray: 3 3; }
+    .nodes .goal rect { fill: #39342b; stroke: #e5bb70; stroke-width: 1.5; }
+    .goal text:first-of-type { fill: #f0ce91; font-weight: 600; }
+    .labels rect { fill: #15222a; stroke: #486169; }
+    .labels text, .nodes .detail { font-size: 14px; fill: #c2d0d2; }
+  
+  .flow-copy {
+    display: flex; flex-direction: column; justify-content: center;
+    height: 100%; box-sizing: border-box; padding: 0 8px;
+    color: #dce4e7; font: 16px/18px "Segoe UI", "Microsoft JhengHei UI", sans-serif;
+    text-align: center; overflow-wrap: anywhere;
+  }
+  .flow-copy .detail { color: #c2d0d2; font-size: 14px; }
+  .hub .flow-copy > :first-child, .decision .flow-copy > * { font-weight: 600; }
+  .goal .flow-copy > :first-child { color: #f0ce91; font-weight: 600; }
+  .labels .flow-copy { padding: 0; color: #c2d0d2; font-size: 14px; line-height: 16px; }
+  .flow-label {
+    box-sizing: border-box; min-height: 24px; padding: 3px 7px;
+    border: 1px solid #486169; border-radius: 12px; background: #15222a;
+  }
+</style>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#36434a" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#91a7a0" />
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots)" />
+  <g transform="translate(-19.5 0)">
+    <g class="paths">
+      <path id="L_miners_crystal" d="M285 102.5 V136.052" />
+      <path id="L_crystal_bells" d="M285 196.052 V284.052" />
+      <path id="L_bells_camp" d="M285 366.052 V398.481" />
+      <path id="L_camp_bracelet" d="M285 480.481 V568.481" />
+      <path id="L_bracelet_pupil" d="M285 650.481 V682.481" />
+    </g>
+    <g class="labels">
+      <g>
+        <foreignObject x="91.5" y="200.052" width="387" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>「ほかに手伝えることはあるか？」</div></div></div></foreignObject></g>
+      <g>
+        <foreignObject x="133.5" y="484.481" width="303" height="80"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div class="flow-label"><div>ほかに気がかりなことがないか聞く</div></div></div></foreignObject></g>
+    </g>
+    <g class="nodes">
+      <g id="miners" class="hub">
+        <rect x="64.5" y="20.5" width="441" height="82.000" rx="6" /><foreignObject x="64.5" y="20.5" width="441" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>北からの残響</div>
+        <div class="detail">村長から依頼を受け、四人の鉱夫を追って枯れ脈の鉱山へ向かう</div></div></foreignObject></g>
+      <g id="crystal">
+        <rect x="84" y="136.052" width="402" height="60.000" rx="6" /><foreignObject x="84" y="136.052" width="402" height="60"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>砕けし者を倒し、村に戻って鉱夫の行方を報告する</div></div></foreignObject></g>
+      <g id="bells" class="hub">
+        <rect x="127.5" y="284.052" width="315" height="82.000" rx="6" /><foreignObject x="127.5" y="284.052" width="315" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>アンダーキープの鐘</div>
+        <div class="detail">鐘が鳴ったら西門でオークを撃退する</div></div></foreignObject></g>
+      <g id="camp">
+        <rect x="49.5" y="398.481" width="471" height="82.000" rx="6" /><foreignObject x="49.5" y="398.481" width="471" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>村長の家に戻り、追跡の依頼を受ける</div>
+        <div class="detail">アンダーキープの根で山賊の頭領を倒し、村長に報告する</div></div></foreignObject></g>
+      <g id="bracelet" class="hub">
+        <rect x="106.5" y="568.481" width="357" height="82.000" rx="6" /><foreignObject x="106.5" y="568.481" width="357" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>遠吠えの途絶えた地</div>
+        <div class="detail">ケアリンの森の狼の巣穴の奥で腕輪を見つける</div></div></foreignObject></g>
+      <g id="pupil" class="goal">
+        <rect x="94.5" y="682.481" width="381" height="82.000" rx="6" /><foreignObject x="94.5" y="682.481" width="381" height="82"><div xmlns="http://www.w3.org/1999/xhtml" class="flow-copy"><div>追憶のアミュレットを村長に返す</div>
+        <div class="detail">訓練する仲間を選ぶと、その仲間がスキルポイントを1得る</div></div></foreignObject></g>
+    </g>
+  </g>
+</svg>
